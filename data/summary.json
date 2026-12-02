@@ -1,0 +1,36 @@
+{
+ "n_nodes": 39,
+ "all4_frac_median": 0.0957,
+ "baseline_word_support_median": 0.5046,
+ "name_support_median_named": 0.5729,
+ "name_support_median_all": 0.5665,
+ "counts": {
+  "strong": 17,
+  "weak_named": 18,
+  "nameless": 4
+ },
+ "groups": {
+  "hatch_high": {
+   "n": 15,
+   "top_taster_share_t_median": 0.703,
+   "top_country_share_t_median": 0.553
+  },
+  "hatch_low": {
+   "n": 13,
+   "top_taster_share_t_median": 0.337,
+   "top_country_share_t_median": 0.638
+  },
+  "middle": {
+   "n": 11,
+   "top_taster_share_t_median": 0.347,
+   "top_country_share_t_median": 0.629
+  }
+ },
+ "group_def": "hatch_high: hatch_frac >= 0.85, hatch_low: < 0.04 (exp1 hatched share, tau 0.5)",
+ "labels_with_synonym_words": [
+  "1 grigio-gris-pinot-pear",
+  "2 zin-zinfandel-sirah-petit",
+  "3 chardonnay-pineapple-buttered-chard",
+  "16 cab-cabernet-blackberry-currant"
+ ]
+}

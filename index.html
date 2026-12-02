@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Labelpolis</title>
+<style>
+  :root { --line: #ddd; --text: #222; --muted: #777; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--text); background: #fff; }
+  body { min-width: 1200px; }
+  #app { display: grid; height: 100vh; grid-template-rows: 1fr; }   /* v5e H: 머리 설명 띠 삭제 */
+  #main { display: grid; grid-template-columns: 68% 32%; min-height: 0; }
+  #right { display: grid; grid-template-rows: 40% 60%; min-height: 0; border-left: 1px solid var(--line); }
+  #details { overflow-y: auto; min-height: 0; border-top: 1px solid var(--line); }
+  #details .cols { grid-template-columns: 1fr; gap: 4px; }   /* 오른쪽 열이 좁아 한 열로 */
+  #details .panel { height: 640px; border-right: none; border-bottom: 1px solid var(--line); overflow: hidden; }
+  #details #v4 { height: 360px; }
+  /* v5e U4: 구성(V4) 패널 접기 — 기본 접힘, 제목 클릭으로 펼침 */
+  #details #v4.collapsed { height: 30px; }
+  #v4.collapsed > :not(h2) { display: none; }
+  #v4 h2.fold { pointer-events: auto; cursor: pointer; color: #444; }
+  /* v5e U4: V3 엄격화 작은 막대 · 접힌 대표 리뷰 */
+  /* v5-final-7 A: τ 막대 = 4열 격자(τ | 막대 | 수 (비율) | 적중률), 머리 줄이 열 위에 */
+  .detail .strict .sgrid { display: grid; grid-template-columns: auto minmax(40px, 1fr) auto; column-gap: 8px; row-gap: 3px; align-items: center; }
+  .detail .strict .sgrid span { white-space: nowrap; }
+  .detail .strict .srow { display: contents; cursor: default; }      /* v5-final-9 A: 행 = 호버 툴팁 단위 */
+  .detail .strict .sh { font-size: 10px; color: #777; text-align: right; }
+  .detail .strict .tr { position: relative; height: 9px; background: #eee; }
+  .detail .strict .br { position: absolute; left: 0; top: 0; bottom: 0; }
+  .detail .strict .tr.gone { background: #fff; border: 1px dashed #ccc; }
+  .detail .strict .v1 { text-align: right; color: #222; }
+  .detail .strict .key { color: #444; margin: 2px 0; }
+  .detail .strict .key svg, .lines-legend svg { vertical-align: -2px; }
+  .detail details > summary { cursor: pointer; font-weight: 600; color: var(--muted); margin: 6px 0 2px; list-style: none; }
+  .detail details > summary::-webkit-details-marker { display: none; }
+  #map { position: relative; overflow: hidden; }
+  .seg { margin-right: 5px; white-space: nowrap; }      /* v5-final-3: Clear selection 버튼이 1200에서 한 줄에 들어가게 간격 축소 */
+  .seg-label { color: #555; }
+  .seg button, .toggles .reset { font: inherit; font-size: 11px; padding: 1px 6px; border: 1px solid #bbb; background: #fff; color: #333; cursor: pointer; margin-left: -1px; }
+  .seg button.on { background: #333; color: #fff; border-color: #333; }
+  .toggles .reset { margin-left: 10px; border-radius: 3px; }
+  /* v5-final-3 1: Clear selection — 선택 없으면 회색 비활성, 있으면 진한 테두리 */
+  .toggles .clearbtn { margin-left: 6px; }
+  .toggles .clearbtn:not(:disabled) { border: 1.5px solid #222; color: #111; font-weight: 600; padding: 0 6px; }
+  .toggles .clearbtn:disabled { color: #aaa; border-color: #ddd; cursor: default; }
+  .lines-legend { position: absolute; left: 10px; bottom: 8px; z-index: 2; background: #fff;   /* v5-final-4: 불투명 — 뒤 지도 점이 비쳐 '회색 조각'으로 보였음 */
+    padding: 5px 7px; font-size: 10.5px; color: #444; line-height: 1.6; max-width: 62%; border-radius: 3px; }
+  /* v5-final-3 4: 범례 2열 격자 — 왼쪽 줄 제목(78px, 굵게 #222 11px) · 오른쪽 항목(#444). 줄 사이 4px + 옅은 구분선 */
+  .lines-legend .legend-row { white-space: normal; display: grid; grid-template-columns: 78px minmax(0, 1fr); column-gap: 4px; align-items: center; }
+  .lines-legend .legend-row + .legend-row { border-top: 1px solid #eee; margin-top: 2px; padding-top: 2px; }
+  .lines-legend.apple .legend-row { border-top: none; margin-top: 0; padding-top: 0; }
+  .lines-legend .legend-row > .lg-title { font-size: 11px; font-weight: 700; color: #222; margin: 0; white-space: nowrap; }
+  .lines-legend .lg-items { min-width: 0; }
+  .lines-legend .lg-cat { font-weight: 700; margin-right: 6px; }
+  .lines-legend .legend-row.first { padding-right: 44px; }   /* 오른쪽 끝 Hide 자리 */
+  /* v5-final-4: Apple 화면은 Points 줄 하나만 보임 → 그 줄이 Hide 자리를 비움 (줄 수와 상관없이 보이는 첫 줄이 여백을 가짐) */
+  .lines-legend.apple .legend-row:not(.adapter-only) { padding-right: 44px; }
+  .lines-legend .width-row .lg-items { display: flex; align-items: center; flex-wrap: wrap; gap: 0 8px; }
+  .lines-legend .width-row svg { vertical-align: middle; }
+  .toggles .sep { color: #999; margin: 0 4px 0 1px; }
+  .lines-legend span.ln { margin-right: 9px; cursor: pointer; white-space: nowrap; }
+  .lines-legend span.ln i { display: inline-block; width: 16px; height: 4px; border-radius: 2px; margin-right: 3px; vertical-align: 2px; }
+  .lines-legend span.ln.on { font-weight: 700; text-decoration: underline; }
+  .lines-legend span.ln.dim { opacity: 0.35; }
+  .lines-legend .note { color: #444; }
+  .lines-legend .li { margin-right: 10px; }
+  .lines-legend span.ln.none { opacity: 0.35; }
+  .map .lines-legend svg { position: static; display: inline; vertical-align: -2px; }
+  .lines-legend .sw { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin: 0 3px 0 7px; }
+  #intro { font-size: 11.5px; color: #444; padding: 3px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #maps { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--line); min-height: 0; }
+  #panels { display: grid; grid-template-columns: 1fr 1.4fr 1fr; min-height: 0; }
+  .panel { position: relative; min-width: 0; min-height: 0; overflow: hidden; border-right: 1px solid var(--line); }
+  .panel:last-child { border-right: none; }
+  .panel h2 { position: absolute; top: 6px; left: 10px; margin: 0; font-size: 12px; font-weight: 600; color: var(--muted); z-index: 2; pointer-events: none; background: rgba(255,255,255,.85); padding: 1px 4px; }
+  .map canvas, .map svg { position: absolute; inset: 0; }
+  .placeholder { position: absolute; inset: 28px 10px 10px; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 12px; border: 1px dashed var(--line); }
+  .detail { position: absolute; inset: 26px 10px 8px; overflow: auto; font-size: 11px; line-height: 1.35; word-break: keep-all; }
+  .detail .hd { font-size: 13px; margin-bottom: 4px; }
+  .detail .v3sub { font-size: 10.5px; margin: -2px 0 3px; }
+  .detail .sub { margin: 6px 0 2px; font-weight: 600; color: var(--muted); }
+  /* v4-final-3: 격자 칸이 내용 폭으로 늘어나 패널 밖으로 잘리던 문제 → 칸 최소 폭 0 */
+  .detail .cols { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 14px; }
+  .detail .cols > *, .detail .col { min-width: 0; }
+  .detail .note { color: var(--muted); }
+  .detail .spec { margin-top: 4px; }
+  /* 숫자 열 = 고정폭 3.5em 오른쪽 정렬, 막대가 그만큼 줄어듦 */
+  .row { display: grid; grid-template-columns: minmax(70px, 38%) minmax(0, 1fr) 3.5em; align-items: center; gap: 6px; height: 15px; }
+  .row > * { min-width: 0; }
+  .row .lb { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .row.strong .lb, .row.strong .vl { font-weight: 700; }
+  .row .tr { position: relative; height: 9px; background: #eee; }
+  .row .br { position: absolute; left: 0; top: 0; bottom: 0; background: #999; }
+  .row.strong .br { background: #555; }
+  .row .mk { position: absolute; top: -3px; bottom: -3px; width: 0; border-left: 1.5px solid #444; }
+  .row .vl { text-align: right; white-space: nowrap; }
+  .prow { display: grid; grid-template-columns: minmax(70px, 34%) 1fr 62px; align-items: center; gap: 6px; height: 19px; }
+  .prow .lb { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .prow .trs { display: flex; flex-direction: column; gap: 2px; }
+  .prow .tr { position: relative; height: 6px; background: #eee; }
+  .prow .br { position: absolute; left: 0; top: 0; bottom: 0; background: #777; }
+  .prow .tr.second .br { background: repeating-linear-gradient(90deg, #999 0 4px, #fff 4px 6px); }
+  .row .mk.dash { border-left: 1.5px dashed #444; }
+  .prow .mk { position: absolute; top: -1px; bottom: -1px; width: 0; border-left: 1.5px solid #444; }
+  .prow .vls { font-size: 10px; text-align: right; white-space: nowrap; }
+  .map { background: #fff; }
+  .map > h2 { background: none; }
+  .map::before { content: ""; position: absolute; left: 0; right: 0; top: 43px; border-top: 1px solid #eee; z-index: 2; }
+  .toggles { position: absolute; top: 23px; left: 10px; right: auto; white-space: nowrap; z-index: 3; font-size: 11px; color: #555; background: rgba(255,255,255,.85); padding: 1px 4px; }
+  .toggles label { margin-left: 8px; cursor: pointer; }
+  .toggles label.dis { color: #aaa; cursor: default; }
+  /* V3 빈 상태: 요약 통계를 위쪽에 붙이고 맨 위에 안내 한 줄 */
+  #v3 .placeholder { flex-direction: column; justify-content: flex-start; align-items: stretch; overflow: auto; padding: 8px 6px; word-break: keep-all; border: none; }
+  #v3 .placeholder .guide { color: #999; text-align: center; margin-bottom: 8px; }
+  /* v5-final-5 B: V3 빈 상태 = 구 확실성 목록 */
+  #v3 .placeholder { padding: 2px 4px; color: var(--text); font-size: 11px; }
+  .cert { --crow-h: 16px; }
+  .cert .chd { font-size: 13px; font-weight: 700; color: #222; }
+  .cert .cdesc { color: var(--muted); font-size: 10.5px; margin: 1px 0 4px; }
+  .cert .crow { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) 4.6em; column-gap: 6px; align-items: center; height: var(--crow-h); cursor: pointer; }
+  .cert .crow:hover { background: #f3f3f3; }
+  .cert .cn { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 11.5px; color: #222; }
+  .cert .csty { font-size: 9.5px; color: #777; font-weight: 400; font-style: normal; font-variant: normal; }
+  .cert .ctr { position: relative; height: min(9px, calc(var(--crow-h) - 4px)); background: #f0f0f0; }
+  .cert .ctr.gone { background: #fff; border: 1px dashed #ccc; }
+  .cert .cbr { position: absolute; left: 0; top: 0; bottom: 0; }
+  .cert .cvl { text-align: right; color: #444; font-variant-numeric: tabular-nums; }
+  .cert .cnone { margin-top: 6px; line-height: 1.7; }
+  .cert .cchip { display: inline-block; font-style: italic; color: #777; border: 1px solid #ddd; border-radius: 8px; padding: 0 5px; margin: 0 3px 0 0; line-height: 1.35; cursor: pointer; white-space: nowrap; }
+  .cert .cchip:hover { border-color: #777; color: #333; }
+  .detail .vstyle { font-size: 10.5px; margin: -2px 0 3px; }
+  .lines-legend, .legend { word-break: keep-all; }
+  .lines-legend .li { white-space: nowrap; }
+  /* v5-final-5 A: 출처 부제 견본 (이름 + 아래 8.5px 회색) */
+  .lines-legend .stylesw { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; line-height: 1; }
+  .lines-legend .stylesw .ssub { font-size: 8.5px; color: #777; margin-top: 1px; }
+  .lines-legend span.ln.none { cursor: default; }
+  /* v5d U2: 범례 접기 토글 — 펼친 상태에서는 상자 밖 오른쪽 위(상자 크기를 바꾸지 않음), 접으면 이 한 줄만 */
+  .lines-legend .lg-toggle { position: absolute; right: 7px; top: 5px; font-size: 10.5px; color: #444; line-height: 1.6; cursor: pointer; white-space: nowrap; user-select: none; }
+  .lines-legend.collapsed > .legend-row { display: none; }
+  .lines-legend.collapsed .lg-toggle { position: static; padding: 0; background: none; }
+  /* v5-final-3 5: 툴팁은 마우스를 받지 않음 — 커서가 이전 툴팁 위에 내려앉으면 지도가 mouseleave를 받아 새 툴팁이 안 뜨던 문제 */
+  /* v5-final-9 C: 툴팁은 body 바로 아래 fixed (js/tooltip.js) — 패널 overflow에 잘리지 않고 모든 패널·구분선 위 */
+  .ftip { pointer-events: none; position: fixed; z-index: 1000; display: none; max-width: 280px; font-size: 11px; line-height: 1.35; background: #fff; border: 1px solid #bbb; padding: 5px 7px; box-shadow: 0 1px 4px rgba(0,0,0,.15); word-break: keep-all; }
+  .ftip .meta { color: var(--muted); }
+  /* 칩: 줄바꿈 허용 (긴 "공유 → a, b, c" 칩이 패널을 넘지 않게) */
+  .chip { display: inline-block; border: 1px solid #bbb; border-radius: 8px; padding: 0 5px; font-size: 10px; color: #333; white-space: normal; overflow-wrap: anywhere; max-width: 100%; min-width: 0; }
+  .wrow { margin-bottom: 3px; }
+  .wrow .wlab { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 4px; min-width: 0; }
+  .wrow .wlab > * { min-width: 0; }
+  .wrow .row { grid-template-columns: 0 minmax(0, 1fr) 3.5em; }
+  .rev { margin: 3px 0 5px; }
+  .rev .meta { color: var(--muted); }
+  .rev .txt { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .selnote { position: absolute; right: 10px; top: 5px; bottom: auto; max-width: 48%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 11px; background: rgba(255,255,255,.9); padding: 1px 4px; z-index: 2; display: none; pointer-events: none; }
+  #status { position: fixed; left: 0; right: 0; bottom: 0; height: 18px; padding: 2px 8px; font-size: 11px; color: var(--muted); background: #fafafa; border-top: 1px solid var(--line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: none; }
+  body.debug #app { height: calc(100vh - 18px); }   /* 디버그 줄은 패널과 겹치지 않는 별도 줄 */
+  body.debug #status { display: block; }
+  .clearsel { position: absolute; top: 5px; z-index: 3; font-size: 11px; color: #111; text-decoration: underline; cursor: pointer; display: none; }
+  .legend { position: absolute; left: 10px; bottom: 6px; z-index: 2; font-size: 10px; color: #444; background: rgba(255,255,255,.85); padding: 4px; line-height: 1.5; pointer-events: none; max-width: 66%; }
+  .legend > div { white-space: nowrap; width: max-content; }
+  .map .legend svg { position: static; display: inline; vertical-align: -1px; }
+  .legend > div:last-child { white-space: nowrap; }
+  .legend .sw { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin: 0 3px 0 7px; vertical-align: 0; }
+  .legend .sw:first-of-type { margin-left: 0; }
+  .legend .bx { display: inline-block; width: 16px; height: 9px; border: 1px solid #ccc; margin: 0 2px 0 6px; vertical-align: -1px; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="main">
+    <div id="map" class="panel map"><h2></h2></div>
+    <div id="right">
+      <div id="v2" class="panel"><h2></h2></div>
+      <div id="details">
+        <div id="v3" class="panel"><h2></h2><div class="placeholder"></div></div>
+        <div id="v4" class="panel collapsed"><h2 class="fold"><span class="t"></span> <span class="caret">▸</span></h2><div class="placeholder"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="status">loading…</div>
+<script src="js/d3.v7.min.js"></script>
+<script src="js/strings.js"></script>
+<script src="js/tooltip.js"></script>
+<script src="js/data.js"></script>
+<script src="js/palette.js"></script>
+<script src="js/roadmap.js"></script>
+<script src="js/v2.js"></script>
+<script src="js/detail.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

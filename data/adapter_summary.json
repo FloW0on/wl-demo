@@ -1,0 +1,821 @@
+{
+ "compare_medians": {
+  "all4_frac_excl_fallback": 0.0822,
+  "all4_frac_incl_fallback": 0.0957,
+  "apple_top1_hit_excl_fallback": 0.8359,
+  "apple_top1_hit_incl_fallback": 0.8724,
+  "apple_best_hit_excl_fallback": 0.922,
+  "apple_best_hit_incl_fallback": 0.9241,
+  "node_hit_excl_fallback": 0.5729,
+  "node_hit_incl_fallback": 0.5729,
+  "node_hit_nomerge_excl_fallback": 0.5121,
+  "node_hit_nomerge_incl_fallback": 0.5121,
+  "apple_top1_distinct_excl_fallback": 1.0,
+  "apple_top1_distinct_incl_fallback": 1.0,
+  "distinctiveness_excl_fallback": 0.0,
+  "distinctiveness_incl_fallback": 0.0,
+  "apple_top1_precision_excl_fallback": 0.2305,
+  "apple_top1_precision_incl_fallback": 0.1133,
+  "apple_best_precision_excl_fallback": 0.0837,
+  "apple_best_precision_incl_fallback": 0.079,
+  "node_precision_excl_fallback": 0.134,
+  "node_precision_incl_fallback": 0.1154,
+  "apple_top1_lift_excl_fallback": 13.033,
+  "apple_top1_lift_incl_fallback": 8.511,
+  "apple_best_lift_excl_fallback": 8.207,
+  "apple_best_lift_incl_fallback": 8.077,
+  "node_lift_excl_fallback": 11.258,
+  "node_lift_incl_fallback": 8.511
+ },
+ "median_check": {
+  "new_node_hit_median_rows": [
+   [
+    18,
+    "blackberry",
+    0.5729
+   ]
+  ],
+  "old_name_support_median_rows": [
+   [
+    18,
+    "blackberry",
+    0.5729
+   ]
+  ]
+ },
+ "l2_coverage": {
+  "clustered_point_frac": 0.5281,
+  "in_any_rect_frac": 0.5077,
+  "noise_in_rect_frac": 0.1553,
+  "noise_share_of_in_rect": 0.1444,
+  "cluster_points_in_own_rect": 0.8148
+ },
+ "apple_top1_quality": {
+  "format_n": 10,
+  "format": [
+   "19 nose",
+   "20 nose",
+   "21 nose",
+   "27 palate",
+   "28 aromas",
+   "30 wine",
+   "31 wine",
+   "33 wine",
+   "37 wine",
+   "38 wine"
+  ],
+  "generic_n": 2,
+  "generic": [
+   "24 cherry (25%)",
+   "32 black (18%)"
+  ],
+  "format_or_generic_n": 12,
+  "apple_top1_in_other_labels_n_of_39": 22,
+  "node_in_other_labels_n_of_35": 12
+ },
+ "hypothesis_reviewer_idiom": {
+  "21 lead": {
+   "top_taster": "Kerin O’Keefe",
+   "top_taster_share_t": 0.3955,
+   "taster_countries": 1,
+   "top_country": "Italy",
+   "top_country_share_t": 0.3955,
+   "diag_diff": 0.0,
+   "left2": [
+    [
+     "fruit aromas lead",
+     3
+    ],
+    [
+     "berry aromas lead",
+     3
+    ],
+    [
+     "and menthol lead",
+     3
+    ],
+    [
+     "of game lead",
+     2
+    ],
+    [
+     "menthol aromas lead",
+     2
+    ]
+   ],
+   "right2": [
+    [
+     "lead the nose",
+     93
+    ],
+    [
+     "lead coconut vanilla",
+     1
+    ],
+    [
+     "lead buttered red",
+     1
+    ],
+    [
+     "leads and on",
+     1
+    ],
+    [
+     "leading to a",
+     1
+    ]
+   ]
+  },
+  "26 yellow": {
+   "top_taster": "Kerin O’Keefe",
+   "top_taster_share_t": 0.8434,
+   "taster_countries": 1,
+   "top_country": "Italy",
+   "top_country_share_t": 0.8434,
+   "diag_diff": 0.0,
+   "left2": [
+    [
+     "aromas of yellow",
+     15
+    ],
+    [
+     "palate offers yellow",
+     3
+    ],
+    [
+     "flower and yellow",
+     3
+    ],
+    [
+     "of ripe yellow",
+     2
+    ],
+    [
+     "herb and yellow",
+     2
+    ]
+   ],
+   "right2": [
+    [
+     "yellow stone fruit",
+     10
+    ],
+    [
+     "yellow apple and",
+     7
+    ],
+    [
+     "yellow wild flower",
+     4
+    ],
+    [
+     "yellow spring flowers",
+     4
+    ],
+    [
+     "yellow flower and",
+     3
+    ]
+   ]
+  },
+  "27 alongside": {
+   "top_taster": "Kerin O’Keefe",
+   "top_taster_share_t": 0.8232,
+   "taster_countries": 1,
+   "top_country": "Italy",
+   "top_country_share_t": 0.8232,
+   "diag_diff": 0.0,
+   "left2": [
+    [
+     "and tobacco alongside",
+     12
+    ],
+    [
+     "and licorice alongside",
+     11
+    ],
+    [
+     "and clove alongside",
+     10
+    ],
+    [
+     "star anise alongside",
+     9
+    ],
+    [
+     "baking spice alongside",
+     7
+    ]
+   ],
+   "right2": [
+    [
+     "alongside bracing tannins",
+     13
+    ],
+    [
+     "alongside velvety tannins",
+     10
+    ],
+    [
+     "alongside fresh acidity",
+     10
+    ],
+    [
+     "alongside bright acidity",
+     10
+    ],
+    [
+     "alongside polished tannins",
+     9
+    ]
+   ]
+  },
+  "34 age": {
+   "top_taster": "Roger Voss",
+   "top_taster_share_t": 0.8684,
+   "taster_countries": 5,
+   "top_country": "France",
+   "top_country_share_t": 0.7895,
+   "diag_diff": 0.0789,
+   "left2": [
+    [
+     "not for aging",
+     10
+    ],
+    [
+     "needs to age",
+     5
+    ],
+    [
+     "the wood aging",
+     5
+    ],
+    [
+     "wine for aging",
+     4
+    ],
+    [
+     "from wood aging",
+     4
+    ]
+   ],
+   "right2": [
+    [
+     "aging",
+     12
+    ],
+    [
+     "age drink from",
+     7
+    ],
+    [
+     "age so drink",
+     4
+    ],
+    [
+     "age a few",
+     3
+    ],
+    [
+     "aging drink from",
+     3
+    ]
+   ]
+  },
+  "35 years": {
+   "top_taster": "Roger Voss",
+   "top_taster_share_t": 0.8529,
+   "taster_countries": 5,
+   "top_country": "France",
+   "top_country_share_t": 0.5809,
+   "diag_diff": 0.272,
+   "left2": [
+    [
+     "for 34 years",
+     11
+    ],
+    [
+     "for 23 years",
+     11
+    ],
+    [
+     "for 45 years",
+     5
+    ],
+    [
+     "over many years",
+     4
+    ],
+    [
+     "for several years",
+     4
+    ]
+   ],
+   "right2": [
+    [
+     "years",
+     86
+    ],
+    [
+     "years in the",
+     6
+    ],
+    [
+     "years at least",
+     4
+    ],
+    [
+     "years or more",
+     3
+    ],
+    [
+     "years to develop",
+     3
+    ]
+   ]
+  }
+ },
+ "display_category_counts": {
+  "variety": 14,
+  "place": 0,
+  "designation": 3,
+  "descriptor": 18,
+  "fallback": 4
+ },
+ "all4_frac_median": 0.0957,
+ "node_support_median_excl_fallback": 0.5729,
+ "fallback_count": 4,
+ "generic_threshold": 0.15,
+ "format_words": [
+  "wine",
+  "nose",
+  "palate",
+  "aromas",
+  "flavors",
+  "finish",
+  "drink"
+ ],
+ "manual_synonyms": {
+  "grigio": "pinot gris",
+  "gris": "pinot gris"
+ },
+ "node_category_counts": {
+  "designation": 3,
+  "variety": 14,
+  "descriptor": 22
+ },
+ "node_rule_counts": {
+  "owned": 33,
+  "fallback": 4,
+  "lowest": 1,
+  "tie-lift": 1
+ },
+ "fallback_nodes": [
+  "19 cherry",
+  "32 black",
+  "33 tannins",
+  "38 black"
+ ],
+ "same_as_previous_v1b_term": 27,
+ "same_as_previous_v1b_display": 23,
+ "word_role_counts": {
+  "node": 39,
+  "edge": 52,
+  "dropped": 54
+ },
+ "dropped_reason_counts": {
+  "형식어": 36,
+  "일반어": 22
+ },
+ "merged_words": [
+  "0: sample+barrel → barrel sample",
+  "1: grigio/gris+pinot → pinot gris",
+  "2: zin/zinfandel → zinfandel",
+  "2: sirah+petit → petite sirah",
+  "3: chardonnay/chard → chardonnay",
+  "4: blanc+sauvignon → sauvignon blanc",
+  "10: noir+pinot → pinot noir",
+  "13: cru+grand → grand cru",
+  "15: cabernet+sauvignon → cabernet sauvignon",
+  "16: cab/cabernet → cabernet sauvignon"
+ ],
+ "graph": {
+  "edges": 32,
+  "density": 0.0432,
+  "isolated": [
+   2,
+   4,
+   6,
+   13,
+   14,
+   19,
+   27,
+   30,
+   31,
+   32,
+   33,
+   36,
+   37,
+   38
+  ],
+  "degree_hist": {
+   "0": 14,
+   "1": 8,
+   "2": 3,
+   "3": 8,
+   "4": 4,
+   "5": 2
+  },
+  "components": 19,
+  "largest_component": 11,
+  "to_node": 18,
+  "shared": 14
+ },
+ "graph_isolated_names": [
+  "2 zinfandel",
+  "4 sauvignon blanc",
+  "6 rose",
+  "13 grand cru",
+  "14 sangiovese",
+  "19 cherry",
+  "27 alongside",
+  "30 apricot",
+  "31 crisp",
+  "32 black",
+  "33 tannins",
+  "36 red",
+  "37 bodied",
+  "38 black"
+ ],
+ "compare_previous": {
+  "exp3_taste_density": 0.6,
+  "exp3b_taste_density": 0.042,
+  "exp3b_after_cleanup_edges": 22
+ },
+ "edge_words_top10": [
+  [
+   "blackberry",
+   6
+  ],
+  [
+   "berry",
+   6
+  ],
+  [
+   "wood",
+   3
+  ],
+  [
+   "blend",
+   3
+  ],
+  [
+   "cabernet sauvignon",
+   3
+  ],
+  [
+   "age",
+   3
+  ],
+  [
+   "apple",
+   3
+  ],
+  [
+   "pear",
+   1
+  ],
+  [
+   "pineapple",
+   1
+  ],
+  [
+   "syrah",
+   1
+  ]
+ ],
+ "dist2d": {
+  "median": 2.11,
+  "q10": 0.95,
+  "q90": 5.15,
+  "max": 9.19
+ },
+ "generic_sweep": {
+  "10%": {
+   "edges": 13,
+   "density": 0.0175,
+   "components": 28,
+   "to_node": 9,
+   "shared": 4,
+   "isolated_n": 21,
+   "fallback_nodes": 8
+  },
+  "15%": {
+   "edges": 32,
+   "density": 0.0432,
+   "components": 19,
+   "to_node": 18,
+   "shared": 14,
+   "isolated_n": 14,
+   "fallback_nodes": 4
+  },
+  "20%": {
+   "edges": 41,
+   "density": 0.0553,
+   "components": 16,
+   "to_node": 24,
+   "shared": 17,
+   "isolated_n": 12,
+   "fallback_nodes": 2
+  }
+ },
+ "rects": {
+  "rect_5_95": {
+   "overlapping_pairs": 5,
+   "pairs_total": 741,
+   "overlap_over_smaller_median": 0.068,
+   "area_median": 0.384,
+   "union_area_covered_by_2plus": 0.009
+  },
+  "rect_0_100": {
+   "overlapping_pairs": 18,
+   "pairs_total": 741,
+   "overlap_over_smaller_median": 0.125,
+   "area_median": 0.704,
+   "union_area_covered_by_2plus": 0.037
+  },
+  "area_ratio_0_100_over_5_95_median": 1.85
+ },
+ "manual_type": {
+  "rose": "variety",
+  "blend": "designation"
+ },
+ "node_rule": "ownership",
+ "rule_changes_vs_distinct": [
+  {
+   "cluster": 8,
+   "apple_label": "syrah-blackberry-pepper-black",
+   "distinct_rule": "pepper",
+   "ownership_rule": "syrah"
+  },
+  {
+   "cluster": 11,
+   "apple_label": "pinot-cola-cherry-silky",
+   "distinct_rule": "cola",
+   "ownership_rule": "silky"
+  },
+  {
+   "cluster": 15,
+   "apple_label": "cabernet-sauvignon-merlot-blend",
+   "distinct_rule": "merlot",
+   "ownership_rule": "blend"
+  },
+  {
+   "cluster": 16,
+   "apple_label": "cab-cabernet-blackberry-currant",
+   "distinct_rule": "currant",
+   "ownership_rule": "cabernet sauvignon"
+  },
+  {
+   "cluster": 18,
+   "apple_label": "blackberry-wine-age-tannins",
+   "distinct_rule": "age",
+   "ownership_rule": "blackberry"
+  },
+  {
+   "cluster": 25,
+   "apple_label": "apple-aromas-citrus-lime",
+   "distinct_rule": "lime",
+   "ownership_rule": "apple"
+  }
+ ],
+ "zero_weight_edges": [],
+ "paired_vs_apple_top1": {
+  "n": 35,
+  "precision": {
+   "node_higher": 11,
+   "same": 13,
+   "apple_higher": 11,
+   "node_higher_clusters": [
+    0,
+    4,
+    5,
+    13,
+    26,
+    27,
+    28,
+    30,
+    31,
+    35,
+    37
+   ],
+   "same_clusters": [
+    6,
+    7,
+    8,
+    9,
+    12,
+    14,
+    18,
+    22,
+    23,
+    25,
+    29,
+    34,
+    36
+   ],
+   "apple_higher_clusters": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    15,
+    16,
+    17,
+    20,
+    21,
+    24
+   ],
+   "wilcoxon_p_excl_ties": 0.9224,
+   "n_pairs_tested": 22
+  },
+  "recall": {
+   "node_higher": 5,
+   "same": 14,
+   "apple_higher": 16,
+   "node_higher_clusters": [
+    1,
+    2,
+    3,
+    10,
+    16
+   ],
+   "same_clusters": [
+    0,
+    6,
+    7,
+    8,
+    9,
+    12,
+    14,
+    18,
+    22,
+    23,
+    25,
+    29,
+    34,
+    36
+   ],
+   "apple_higher_clusters": [
+    4,
+    5,
+    11,
+    13,
+    15,
+    17,
+    20,
+    21,
+    24,
+    26,
+    27,
+    28,
+    30,
+    31,
+    35,
+    37
+   ],
+   "wilcoxon_p_excl_ties": 0.0055,
+   "n_pairs_tested": 21
+  },
+  "by_reason": {
+   "merge": {
+    "clusters": [
+     "0 sample→barrel sample",
+     "1 grigio→pinot gris",
+     "2 zin→zinfandel",
+     "3 chardonnay→chardonnay",
+     "4 blanc→sauvignon blanc",
+     "10 noir→pinot noir",
+     "13 cru→grand cru",
+     "16 cab→cabernet sauvignon"
+    ],
+    "recall_up": 5,
+    "recall_down": 2,
+    "precision_up": 3,
+    "precision_down": 5
+   },
+   "other": {
+    "clusters": [
+     "5 viognier→roussanne",
+     "26 white→yellow",
+     "35 age→years"
+    ],
+    "recall_up": 0,
+    "recall_down": 3,
+    "precision_up": 3,
+    "precision_down": 0
+   },
+   "same": {
+    "clusters": [
+     "6 rose→rose",
+     "7 grenache→grenache",
+     "8 syrah→syrah",
+     "9 merlot→merlot",
+     "12 malbec→malbec",
+     "14 sangiovese→sangiovese",
+     "18 blackberry→blackberry",
+     "22 pineapple→pineapple",
+     "23 riesling→riesling",
+     "25 apple→apple",
+     "29 plum→plum",
+     "34 age→age",
+     "36 red→red"
+    ],
+    "recall_up": 0,
+    "recall_down": 0,
+    "precision_up": 0,
+    "precision_down": 0
+   },
+   "ownership": {
+    "clusters": [
+     "11 pinot→silky (소유: 10)",
+     "15 cabernet→blend (소유: 16)",
+     "17 cabernet→cassis (소유: 16)"
+    ],
+    "recall_up": 0,
+    "recall_down": 3,
+    "precision_up": 0,
+    "precision_down": 3
+   },
+   "top1-dropped": {
+    "clusters": [
+     "20 nose→citrus",
+     "21 nose→lead",
+     "24 cherry→soft",
+     "27 palate→alongside",
+     "28 aromas→berry",
+     "30 wine→apricot",
+     "31 wine→crisp",
+     "37 wine→bodied"
+    ],
+    "recall_up": 0,
+    "recall_down": 8,
+    "precision_up": 5,
+    "precision_down": 3
+   }
+  }
+ },
+ "lines": {
+  "n": 17,
+  "by_category": {
+   "descriptor": 12,
+   "designation": 1,
+   "variety": 4
+  },
+  "length_hist": {
+   "2": 10,
+   "3": 5,
+   "4": 2
+  },
+  "branches": [],
+  "stations_without_line": [
+   "2 zinfandel",
+   "4 sauvignon blanc",
+   "6 rose",
+   "13 grand cru",
+   "14 sangiovese",
+   "19 cherry",
+   "27 alongside",
+   "30 apricot",
+   "31 crisp",
+   "32 black",
+   "33 tannins",
+   "36 red",
+   "37 bodied",
+   "38 black"
+  ],
+  "top_transfer_stations": [
+   [
+    "17 cassis",
+    3
+   ],
+   [
+    "16 cabernet sauvignon",
+    3
+   ],
+   [
+    "25 apple",
+    3
+   ],
+   [
+    "22 pineapple",
+    3
+   ],
+   [
+    "15 blend",
+    3
+   ]
+  ]
+ }
+}

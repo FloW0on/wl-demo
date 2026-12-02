@@ -1,0 +1,5575 @@
+[
+ {
+  "cluster": 0,
+  "cx": -2.596890926361084,
+  "cy": 7.288532257080078,
+  "n": 290,
+  "size_level": 2,
+  "name": "barrel sample",
+  "display_name": "barrel sample",
+  "type": "other",
+  "term": "E:barrel sample",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.8724,
+  "rep_support": 0.8724,
+  "lift": 102.236,
+  "concentration": 0.9883,
+  "baseline_label": "sample-barrel-wood-wine",
+  "all4_frac": 0.1931,
+  "hatch_frac": 0.0,
+  "title_missing_share": 0.7517,
+  "countries_top5": [
+   {
+    "value": "France",
+    "share": 0.9828
+   },
+   {
+    "value": "US",
+    "share": 0.0172
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.9583
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0278
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.0139
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.7931
+   },
+   {
+    "value": "Bordeaux-style White Blend",
+    "share": 0.1897
+   },
+   {
+    "value": "Pinot Noir",
+    "share": 0.0069
+   },
+   {
+    "value": "Syrah",
+    "share": 0.0069
+   },
+   {
+    "value": "Chardonnay",
+    "share": 0.0034
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 10305,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Bordeaux-style Red Blend",
+    "text": "89–91. Barrel sample. This is a concentrated wine that's very full in the mouth and shows its structure right up front. It has acidity and some juiciness, but the fruit is still very suppressed by the"
+   },
+   {
+    "id": 6156,
+    "taster": null,
+    "country": "France",
+    "variety": "Bordeaux-style Red Blend",
+    "text": "91–93. Barrel sample. A finely tannic wine, this is the second vintage release since Château Haut-Brion's owner took over and renamed the estate. The wine is darkly textured, very firm and concentrate"
+   },
+   {
+    "id": 24264,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Bordeaux-style Red Blend",
+    "text": "92–94. Barrel sample. A solid effort, this is a wine with great fruit and firm structure to support it. Ripe and full in the mouth, it's a firm and complex wine with a delicious juicy aftertaste."
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "sample",
+    "stem": "sampl",
+    "support": 0.8724,
+    "synonym_of": []
+   },
+   {
+    "word": "barrel",
+    "stem": "barrel",
+    "support": 0.8828,
+    "synonym_of": []
+   },
+   {
+    "word": "wood",
+    "stem": "wood",
+    "support": 0.2586,
+    "synonym_of": []
+   },
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.831,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.9583,
+  "top_country_t": "France",
+  "top_country_share_t": 0.9583,
+  "shade_center": 0.9221,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 1,
+  "cx": 10.65069580078125,
+  "cy": 4.871572971343994,
+  "n": 207,
+  "size_level": 1,
+  "name": "pinot gris",
+  "display_name": "pinot gris",
+  "type": "variety",
+  "term": "E:pinot gris",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.9227,
+  "rep_support": 0.9227,
+  "lift": 114.385,
+  "concentration": 0.7893,
+  "baseline_label": "grigio-gris-pinot-pear",
+  "all4_frac": 0.0048,
+  "hatch_frac": 0.0,
+  "title_missing_share": 0.4783,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.4683
+   },
+   {
+    "value": "Italy",
+    "share": 0.3659
+   },
+   {
+    "value": "France",
+    "share": 0.0634
+   },
+   {
+    "value": "New Zealand",
+    "share": 0.039
+   },
+   {
+    "value": "Germany",
+    "share": 0.0341
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Paul Gregutt",
+    "share": 0.4058
+   },
+   {
+    "value": "Anna Lee C. Iijima",
+    "share": 0.1304
+   },
+   {
+    "value": "Roger Voss",
+    "share": 0.1014
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.087
+   },
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.0725
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Pinot Grigio",
+    "share": 0.4686
+   },
+   {
+    "value": "Pinot Gris",
+    "share": 0.3961
+   },
+   {
+    "value": "White Blend",
+    "share": 0.0435
+   },
+   {
+    "value": "Pinot Blanc",
+    "share": 0.0097
+   },
+   {
+    "value": "Prosecco",
+    "share": 0.0097
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 28459,
+    "taster": null,
+    "country": "Italy",
+    "variety": "Pinot Grigio",
+    "text": "Malpelo is a ramato-style Pinot Grigio (which means it sports a copperish color) with a cool glass closure that has done a good job of locking in the wine's fresh fragrances of citrus, rose, peach and"
+   },
+   {
+    "id": 15622,
+    "taster": null,
+    "country": "Italy",
+    "variety": "Pinot Grigio",
+    "text": "This fresh and food-friendly Pinot Grigio opens with delicate floral notes of white rose and almond blossom followed by exotic fruit and citrus. The balanced acidity would pair with chicken salad and "
+   },
+   {
+    "id": 27773,
+    "taster": "Paul Gregutt",
+    "country": "US",
+    "variety": "Pinot Gris",
+    "text": "Salty is not a common descriptor for Pinot Gris, but appropriate here. Crisp apple, Asian pear, unripe peach, a dusting of cinnamon, and some slightly bitter skin flavors combine here; the acids rule."
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "grigio",
+    "stem": "grigio",
+    "support": 0.5121,
+    "synonym_of": [
+     "gris"
+    ]
+   },
+   {
+    "word": "gris",
+    "stem": "gri",
+    "support": 0.4783,
+    "synonym_of": [
+     "grigio"
+    ]
+   },
+   {
+    "word": "pinot",
+    "stem": "pinot",
+    "support": 0.9614,
+    "synonym_of": []
+   },
+   {
+    "word": "pear",
+    "stem": "pear",
+    "support": 0.2609,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Paul Gregutt",
+  "top_taster_share_t": 0.4058,
+  "top_country_t": "US",
+  "top_country_share_t": 0.6377,
+  "shade_center": 0.9238,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 2,
+  "cx": 4.806180000305176,
+  "cy": 17.118772506713867,
+  "n": 499,
+  "size_level": 3,
+  "name": "zin",
+  "display_name": "zin",
+  "type": "variety",
+  "term": "E:zinfandel",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.8176,
+  "rep_support": 0.8176,
+  "lift": 46.021,
+  "concentration": 0.7655,
+  "baseline_label": "zin-zinfandel-sirah-petit",
+  "all4_frac": 0.002,
+  "hatch_frac": 0.0,
+  "title_missing_share": 0.5451,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.9599
+   },
+   {
+    "value": "Austria",
+    "share": 0.0281
+   },
+   {
+    "value": "Israel",
+    "share": 0.004
+   },
+   {
+    "value": "Italy",
+    "share": 0.004
+   },
+   {
+    "value": "Portugal",
+    "share": 0.002
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Virginie Boone",
+    "share": 0.5455
+   },
+   {
+    "value": "Matt Kettmann",
+    "share": 0.1545
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.1182
+   },
+   {
+    "value": "Jim Gordon",
+    "share": 0.1
+   },
+   {
+    "value": "Roger Voss",
+    "share": 0.0364
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Zinfandel",
+    "share": 0.6974
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.1042
+   },
+   {
+    "value": "Petite Sirah",
+    "share": 0.0902
+   },
+   {
+    "value": "Zweigelt",
+    "share": 0.024
+   },
+   {
+    "value": "Syrah",
+    "share": 0.016
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 13015,
+    "taster": null,
+    "country": "US",
+    "variety": "Merlot",
+    "text": "More like Zin than Merlot, a peppery, full-bodied wine with some ripe to overripe blackberry, cassis and raisin flavors. But even if it's not particularly varietal, it's a pretty good wine, with a lon"
+   },
+   {
+    "id": 3428,
+    "taster": null,
+    "country": "US",
+    "variety": "Zinfandel",
+    "text": "This wine shows the rustic, wild side of Zin, with briary flavors of freshly picked blackberries, cherries and raspberries and exotic notes of tar, licorice, cola, pepper and pine. The dry, dusty tann"
+   },
+   {
+    "id": 482,
+    "taster": "Jim Gordon",
+    "country": "US",
+    "variety": "Red Blend",
+    "text": "More of a Zinfandel than a red blend, this has plenty of flavor and more tannin than usual. Containing 40% Petite Sirah, it offers a surplus of juicy plum and black cherry flavors, good balance and ju"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "zin",
+    "stem": "zin",
+    "support": 0.485,
+    "synonym_of": [
+     "zinfandel"
+    ]
+   },
+   {
+    "word": "zinfandel",
+    "stem": "zinfandel",
+    "support": 0.3908,
+    "synonym_of": [
+     "zin"
+    ]
+   },
+   {
+    "word": "sirah",
+    "stem": "sirah",
+    "support": 0.2405,
+    "synonym_of": []
+   },
+   {
+    "word": "petit",
+    "stem": "petit",
+    "support": 0.2445,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Virginie Boone",
+  "top_taster_share_t": 0.5455,
+  "top_country_t": "US",
+  "top_country_share_t": 0.9273,
+  "shade_center": 0.9599,
+  "top_taster_countries": 1,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 3,
+  "cx": 9.608857154846191,
+  "cy": 7.436553001403809,
+  "n": 1076,
+  "size_level": 3,
+  "name": "chardonnay",
+  "display_name": "chardonnay",
+  "type": "variety",
+  "term": "E:chardonnay",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.9507,
+  "rep_support": 0.9507,
+  "lift": 20.086,
+  "concentration": 0.7204,
+  "baseline_label": "chardonnay-pineapple-buttered-chard",
+  "all4_frac": 0.0019,
+  "hatch_frac": 0.0,
+  "title_missing_share": 0.5446,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.6735
+   },
+   {
+    "value": "Italy",
+    "share": 0.0698
+   },
+   {
+    "value": "France",
+    "share": 0.0549
+   },
+   {
+    "value": "Australia",
+    "share": 0.0465
+   },
+   {
+    "value": "Chile",
+    "share": 0.0335
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Paul Gregutt",
+    "share": 0.1958
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.1294
+   },
+   {
+    "value": "Roger Voss",
+    "share": 0.1259
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.1154
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.1119
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Chardonnay",
+    "share": 0.8671
+   },
+   {
+    "value": "White Blend",
+    "share": 0.0428
+   },
+   {
+    "value": "Pinot Noir",
+    "share": 0.0158
+   },
+   {
+    "value": "Sparkling Blend",
+    "share": 0.0121
+   },
+   {
+    "value": "Champagne Blend",
+    "share": 0.0074
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 2839,
+    "taster": null,
+    "country": "US",
+    "variety": "Chardonnay",
+    "text": "Made in the drier, leaner, earthier and more Chablisian style that's increasingly popular, this Chardonnay is a natural for food pairings, such as shellfish. It's a minerally wine, with elegant citrus"
+   },
+   {
+    "id": 12172,
+    "taster": null,
+    "country": "US",
+    "variety": "Chardonnay",
+    "text": "Packs plenty of punch into an inexpensive, everyday Chardonnay. With brisk, tangy acidity, it offers rich, appealing flavors of pineapples, green apples, vanilla and sweet, creamy butter."
+   },
+   {
+    "id": 10915,
+    "taster": null,
+    "country": "Australia",
+    "variety": "Chardonnay",
+    "text": "Redolent with melon and pineapple, this medium-bodied unoaked Chardonnay is simple, fruity and clean, with a tart, citrusy finish. Drink now."
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "chardonnay",
+    "stem": "chardonnay",
+    "support": 0.8355,
+    "synonym_of": [
+     "chard"
+    ]
+   },
+   {
+    "word": "pineapple",
+    "stem": "pineappl",
+    "support": 0.2537,
+    "synonym_of": []
+   },
+   {
+    "word": "buttered",
+    "stem": "butter",
+    "support": 0.1775,
+    "synonym_of": []
+   },
+   {
+    "word": "chard",
+    "stem": "chard",
+    "support": 0.1375,
+    "synonym_of": [
+     "chardonnay"
+    ]
+   }
+  ],
+  "top_taster_t": "Paul Gregutt",
+  "top_taster_share_t": 0.1958,
+  "top_country_t": "US",
+  "top_country_share_t": 0.5175,
+  "shade_center": 0.9846,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 4,
+  "cx": 8.315998077392578,
+  "cy": 5.824398994445801,
+  "n": 518,
+  "size_level": 3,
+  "name": "sauvignon blanc",
+  "display_name": "sauvignon blanc",
+  "type": "variety",
+  "term": "E:sauvignon blanc",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.7529,
+  "rep_support": 0.7529,
+  "lift": 47.352,
+  "concentration": 0.8176,
+  "baseline_label": "blanc-sauvignon-semillon-grapefruit",
+  "all4_frac": 0.0058,
+  "hatch_frac": 0.135,
+  "title_missing_share": 0.5232,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.4633
+   },
+   {
+    "value": "France",
+    "share": 0.1448
+   },
+   {
+    "value": "New Zealand",
+    "share": 0.1332
+   },
+   {
+    "value": "Italy",
+    "share": 0.056
+   },
+   {
+    "value": "Chile",
+    "share": 0.0521
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.2698
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.164
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.1376
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.127
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0794
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Sauvignon Blanc",
+    "share": 0.6274
+   },
+   {
+    "value": "White Blend",
+    "share": 0.083
+   },
+   {
+    "value": "Bordeaux-style White Blend",
+    "share": 0.0502
+   },
+   {
+    "value": "Sauvignon",
+    "share": 0.0463
+   },
+   {
+    "value": "Chardonnay",
+    "share": 0.0386
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 23320,
+    "taster": null,
+    "country": "France",
+    "variety": "White Blend",
+    "text": "The Le Mas, or “little farm,” is 80% Sauv Blanc with 15% Viognier and 5% Vermentino. There's a nice chalky note to the bouquet along with hints of sweet pea, lavender and stone fruit that continue thr"
+   },
+   {
+    "id": 27310,
+    "taster": null,
+    "country": "US",
+    "variety": "Sauvignon Blanc",
+    "text": "A nice, drily crisp Sauvignon Blanc that needs food to show it off. It's tart now, with Meyer lemon and pink grapefruit flavors and a steely, minerally undertow. Feels elegant and clean. Nice with bru"
+   },
+   {
+    "id": 8648,
+    "taster": null,
+    "country": "Argentina",
+    "variety": "Sauvignon Blanc",
+    "text": "For Argentine Sauvignon Blanc, Toso's version is nice. There's light green-apple aromas in front of green melon and grapefruit flavors. Finishes fairly full and grabby, with likable flavors. Not to be"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "blanc",
+    "stem": "blanc",
+    "support": 0.8359,
+    "synonym_of": []
+   },
+   {
+    "word": "sauvignon",
+    "stem": "sauvignon",
+    "support": 0.8475,
+    "synonym_of": []
+   },
+   {
+    "word": "semillon",
+    "stem": "semillon",
+    "support": 0.1293,
+    "synonym_of": []
+   },
+   {
+    "word": "grapefruit",
+    "stem": "grapefruit",
+    "support": 0.1892,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.2698,
+  "top_country_t": "US",
+  "top_country_share_t": 0.3439,
+  "shade_center": 0.8096,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 5,
+  "cx": 10.180715560913086,
+  "cy": 8.99381160736084,
+  "n": 190,
+  "size_level": 1,
+  "name": "roussanne",
+  "display_name": "roussanne",
+  "type": "variety",
+  "term": "E:roussanne",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.3895,
+  "rep_support": 0.3895,
+  "lift": 120.456,
+  "concentration": 0.7629,
+  "baseline_label": "viognier-roussanne-marsanne-blend",
+  "all4_frac": 0.0947,
+  "hatch_frac": 0.0,
+  "title_missing_share": 0.5211,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.7684
+   },
+   {
+    "value": "France",
+    "share": 0.0947
+   },
+   {
+    "value": "Australia",
+    "share": 0.0632
+   },
+   {
+    "value": "Italy",
+    "share": 0.0263
+   },
+   {
+    "value": "South Africa",
+    "share": 0.0158
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Matt Kettmann",
+    "share": 0.25
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.1944
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.1667
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.1528
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.1111
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Viognier",
+    "share": 0.4263
+   },
+   {
+    "value": "Rhône-style White Blend",
+    "share": 0.2579
+   },
+   {
+    "value": "White Blend",
+    "share": 0.1316
+   },
+   {
+    "value": "Roussanne",
+    "share": 0.0526
+   },
+   {
+    "value": "Syrah",
+    "share": 0.0368
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 26548,
+    "taster": "Paul Gregutt",
+    "country": "US",
+    "variety": "Rhône-style White Blend",
+    "text": "The new vintage of Ambiance is again a blend of Viognier, Roussanne, Marsanne and Grenache Blanc, from a trio of excellent vineyards. At first firm and phenolic, it opens up gracefully, with vivid fla"
+   },
+   {
+    "id": 1694,
+    "taster": "Sean P. Sullivan",
+    "country": "US",
+    "variety": "Rhône-style White Blend",
+    "text": "A blend of Roussanne, Marsanne and Viognier, this wine offers restrained aromas of spice, almond and flowers. The palate shows a good sense of texture and tension as well as length."
+   },
+   {
+    "id": 25054,
+    "taster": "Matt Kettmann",
+    "country": "US",
+    "variety": "Rhône-style White Blend",
+    "text": "A blend of 34% Viognier, 27% Grenache Blanc, 22% Marsanne and 17% Roussanne, this bottling is clean and light on the nose, with dried white flowers, ripe apples, Asian pear and a wet river -tone touch"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "viognier",
+    "stem": "viognier",
+    "support": 0.7842,
+    "synonym_of": []
+   },
+   {
+    "word": "roussanne",
+    "stem": "roussann",
+    "support": 0.3895,
+    "synonym_of": []
+   },
+   {
+    "word": "marsanne",
+    "stem": "marsann",
+    "support": 0.2105,
+    "synonym_of": []
+   },
+   {
+    "word": "blend",
+    "stem": "blend",
+    "support": 0.3789,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Matt Kettmann",
+  "top_taster_share_t": 0.25,
+  "top_country_t": "US",
+  "top_country_share_t": 0.7639,
+  "shade_center": 0.4488,
+  "top_taster_countries": 2,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 6,
+  "cx": 9.125850677490234,
+  "cy": 12.92501449584961,
+  "n": 377,
+  "size_level": 2,
+  "name": "rosé",
+  "display_name": "rosé",
+  "type": "variety",
+  "term": "E:rose",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.7454,
+  "rep_support": 0.7454,
+  "lift": 54.011,
+  "concentration": 0.6787,
+  "baseline_label": "rose-strawberry-color-pink",
+  "all4_frac": 0.0239,
+  "hatch_frac": 0.17,
+  "title_missing_share": 0.4005,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.3554
+   },
+   {
+    "value": "France",
+    "share": 0.321
+   },
+   {
+    "value": "Italy",
+    "share": 0.122
+   },
+   {
+    "value": "Spain",
+    "share": 0.0504
+   },
+   {
+    "value": "Portugal",
+    "share": 0.0424
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.3179
+   },
+   {
+    "value": "Anna Lee C. Iijima",
+    "share": 0.1128
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.1026
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.0769
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0769
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Rosé",
+    "share": 0.5332
+   },
+   {
+    "value": "Pinot Noir",
+    "share": 0.0955
+   },
+   {
+    "value": "Champagne Blend",
+    "share": 0.0637
+   },
+   {
+    "value": "Sparkling Blend",
+    "share": 0.0504
+   },
+   {
+    "value": "Gewürztraminer",
+    "share": 0.0318
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 13741,
+    "taster": null,
+    "country": "US",
+    "variety": "Rosé",
+    "text": "Delicious in cherries, raspberries and vanilla, with subtle herb flavors, this blush is dry, crisp and balanced. It's really a lovely rosé that will be versatile at the table."
+   },
+   {
+    "id": 17632,
+    "taster": null,
+    "country": "Italy",
+    "variety": "Brachetto",
+    "text": "This is a sweet, rosé -colored sparkling wine (made from the Brachetto grape) with bright aromas of wild berry and peach. This particular wine also boasts soft foaming and a playful touch of ripe cher"
+   },
+   {
+    "id": 2114,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Rosé",
+    "text": "An attractively fragrant rosé, this is very crisp and clean. It has lively raspberry and red currant flavors that are lightly touched by a herb note. A bright finish completes this refreshing wine."
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "rose",
+    "stem": "rose",
+    "support": 0.8966,
+    "synonym_of": []
+   },
+   {
+    "word": "strawberry",
+    "stem": "strawberri",
+    "support": 0.2706,
+    "synonym_of": []
+   },
+   {
+    "word": "color",
+    "stem": "color",
+    "support": 0.2918,
+    "synonym_of": []
+   },
+   {
+    "word": "pink",
+    "stem": "pink",
+    "support": 0.1512,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.3179,
+  "top_country_t": "US",
+  "top_country_share_t": 0.4154,
+  "shade_center": 0.8471,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 7,
+  "cx": 5.27854061126709,
+  "cy": 15.184574127197266,
+  "n": 421,
+  "size_level": 2,
+  "name": "mourvedre",
+  "display_name": "mourvedre",
+  "type": "variety",
+  "term": "E:mourvedre",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.3967,
+  "rep_support": 0.3967,
+  "lift": 45.421,
+  "concentration": 0.6374,
+  "baseline_label": "grenache-mourvedre-syrah-blend",
+  "all4_frac": 0.2138,
+  "hatch_frac": 0.335,
+  "title_missing_share": 0.3848,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.6746
+   },
+   {
+    "value": "France",
+    "share": 0.2185
+   },
+   {
+    "value": "Australia",
+    "share": 0.0475
+   },
+   {
+    "value": "Spain",
+    "share": 0.0238
+   },
+   {
+    "value": "South Africa",
+    "share": 0.0143
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Matt Kettmann",
+    "share": 0.2329
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.2146
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.1689
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.1142
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0822
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Rhône-style Red Blend",
+    "share": 0.3919
+   },
+   {
+    "value": "Rosé",
+    "share": 0.1401
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.1116
+   },
+   {
+    "value": "Grenache",
+    "share": 0.095
+   },
+   {
+    "value": "G-S-M",
+    "share": 0.0451
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 15957,
+    "taster": null,
+    "country": "France",
+    "variety": "Red Blend",
+    "text": "A Grenache, Syrah, Mourvèdre blend that has good points, like its hickory nose, tight structure and decent country fruit but also some weak notes like saucy flavors, heavy tannins and a grapy, grippy "
+   },
+   {
+    "id": 1649,
+    "taster": "Joe Czerwinski",
+    "country": "France",
+    "variety": "Rosé",
+    "text": "This blend of 50% Grenache, 25% Syrah and 25% Mourvèdre is reasonably light in body. The notes of crushed stone, berries, citrus and spice pick up a hint of brine on the palate, then finish tart and c"
+   },
+   {
+    "id": 15295,
+    "taster": null,
+    "country": "US",
+    "variety": "Rhône-style Red Blend",
+    "text": "Light in color, this immediately appealing blend of 57% Grenache, 38% Syrah and 5% Mourvèdre offers aromas of coffee, smoke, dried herbs and peppery spices. It's rich and sensuous in feel, coating the"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "grenache",
+    "stem": "grenach",
+    "support": 0.772,
+    "synonym_of": []
+   },
+   {
+    "word": "mourvedre",
+    "stem": "mourvedr",
+    "support": 0.3967,
+    "synonym_of": []
+   },
+   {
+    "word": "syrah",
+    "stem": "syrah",
+    "support": 0.4964,
+    "synonym_of": []
+   },
+   {
+    "word": "blend",
+    "stem": "blend",
+    "support": 0.601,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Matt Kettmann",
+  "top_taster_share_t": 0.2329,
+  "top_country_t": "US",
+  "top_country_share_t": 0.6758,
+  "shade_center": 0.3772,
+  "top_taster_countries": 2,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 8,
+  "cx": 3.956944704055786,
+  "cy": 15.34280014038086,
+  "n": 436,
+  "size_level": 3,
+  "name": "syrah",
+  "display_name": "syrah",
+  "type": "variety",
+  "term": "E:syrah",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.9885,
+  "rep_support": 0.9885,
+  "lift": 20.958,
+  "concentration": 0.3046,
+  "baseline_label": "syrah-blackberry-pepper-black",
+  "all4_frac": 0.1009,
+  "hatch_frac": 0.0,
+  "title_missing_share": 0.5642,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.7431
+   },
+   {
+    "value": "Chile",
+    "share": 0.0619
+   },
+   {
+    "value": "Italy",
+    "share": 0.055
+   },
+   {
+    "value": "France",
+    "share": 0.0298
+   },
+   {
+    "value": "New Zealand",
+    "share": 0.0206
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Paul Gregutt",
+    "share": 0.3171
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.1545
+   },
+   {
+    "value": "Matt Kettmann",
+    "share": 0.1301
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.1057
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.0813
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Syrah",
+    "share": 0.867
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0459
+   },
+   {
+    "value": "Rhône-style Red Blend",
+    "share": 0.0183
+   },
+   {
+    "value": "Shiraz",
+    "share": 0.0115
+   },
+   {
+    "value": "Rosé",
+    "share": 0.0092
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 3079,
+    "taster": null,
+    "country": "US",
+    "variety": "Syrah",
+    "text": "This Syrah is exceptionally rich with flavors of cherries, blackberries, mocha and smoked meat, all touched with a hint of oak. It's tannins and acids provide excellent structure. A deliciously comple"
+   },
+   {
+    "id": 27403,
+    "taster": null,
+    "country": "US",
+    "variety": "Syrah",
+    "text": "You want lush, plush and opulent in your California Syrah? Here you go. It's soft and intricate, with lacy tannins framing complex flavors of blackberries, black cherries, bacon, black pepper, anise a"
+   },
+   {
+    "id": 5575,
+    "taster": null,
+    "country": "US",
+    "variety": "Syrah",
+    "text": "A great find from the Livermore Valley, whose pockets of coolness lend complexity to the valley's wines, this Syrah is delicate and lively, feminine in style with subtle fruit and sage notes and nicel"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "syrah",
+    "stem": "syrah",
+    "support": 0.9885,
+    "synonym_of": []
+   },
+   {
+    "word": "blackberry",
+    "stem": "blackberri",
+    "support": 0.3922,
+    "synonym_of": []
+   },
+   {
+    "word": "pepper",
+    "stem": "pepper",
+    "support": 0.2752,
+    "synonym_of": []
+   },
+   {
+    "word": "black",
+    "stem": "black",
+    "support": 0.328,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Paul Gregutt",
+  "top_taster_share_t": 0.3171,
+  "top_country_t": "US",
+  "top_country_share_t": 0.6504,
+  "shade_center": 0.9914,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 9,
+  "cx": 1.7192881107330322,
+  "cy": 15.163193702697754,
+  "n": 353,
+  "size_level": 2,
+  "name": "merlot",
+  "display_name": "merlot",
+  "type": "variety",
+  "term": "E:merlot",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.9858,
+  "rep_support": 0.9858,
+  "lift": 21.778,
+  "concentration": 0.2563,
+  "baseline_label": "merlot-cherry-tannins-black",
+  "all4_frac": 0.0822,
+  "hatch_frac": 0.0,
+  "title_missing_share": 0.5609,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.6884
+   },
+   {
+    "value": "France",
+    "share": 0.1105
+   },
+   {
+    "value": "Italy",
+    "share": 0.068
+   },
+   {
+    "value": "Chile",
+    "share": 0.0312
+   },
+   {
+    "value": "Argentina",
+    "share": 0.0255
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Paul Gregutt",
+    "share": 0.3367
+   },
+   {
+    "value": "Roger Voss",
+    "share": 0.2857
+   },
+   {
+    "value": "Anna Lee C. Iijima",
+    "share": 0.0918
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.0714
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.0612
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Merlot",
+    "share": 0.8215
+   },
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.0878
+   },
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.0227
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0198
+   },
+   {
+    "value": "Sangiovese",
+    "share": 0.0142
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 2192,
+    "taster": null,
+    "country": "Italy",
+    "variety": "Merlot",
+    "text": "This easy Poggio Stella Merlot is redolent of black cherry, mature raspberry and currants. It's aged in oak casks for six months to add a playful touch of spice and toast. Pair this well-priced Italia"
+   },
+   {
+    "id": 12910,
+    "taster": null,
+    "country": "US",
+    "variety": "Merlot",
+    "text": "This gets the job done with direct cherry, chocolate and root beer flavors and a veneer of smoky oak. Finishing soft and a little sweet, this Merlot straddles the line between everyday and fancy."
+   },
+   {
+    "id": 11004,
+    "taster": "Paul Gregutt",
+    "country": "US",
+    "variety": "Merlot",
+    "text": "Henry estate, Scott Henry explains, “is more Alsace/Burgundy country, but we feel we are on the ragged edge of pulling these Bordeaux guys off.” A fair and candid assessment. This is a lean, but not t"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "merlot",
+    "stem": "merlot",
+    "support": 0.9858,
+    "synonym_of": []
+   },
+   {
+    "word": "cherry",
+    "stem": "cherri",
+    "support": 0.5694,
+    "synonym_of": []
+   },
+   {
+    "word": "tannins",
+    "stem": "tannin",
+    "support": 0.4306,
+    "synonym_of": []
+   },
+   {
+    "word": "black",
+    "stem": "black",
+    "support": 0.2833,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Paul Gregutt",
+  "top_taster_share_t": 0.3367,
+  "top_country_t": "US",
+  "top_country_share_t": 0.5306,
+  "shade_center": 0.993,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 10,
+  "cx": 12.383504867553711,
+  "cy": 6.081796169281006,
+  "n": 594,
+  "size_level": 3,
+  "name": "pinot noir",
+  "display_name": "pinot noir",
+  "type": "variety",
+  "term": "E:pinot noir",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.9949,
+  "rep_support": 0.9949,
+  "lift": 21.427,
+  "concentration": 0.4243,
+  "baseline_label": "noir-pinot-cherry-silky",
+  "all4_frac": 0.1801,
+  "hatch_frac": 0.032,
+  "title_missing_share": 0.5051,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.7306
+   },
+   {
+    "value": "France",
+    "share": 0.0842
+   },
+   {
+    "value": "New Zealand",
+    "share": 0.0808
+   },
+   {
+    "value": "Germany",
+    "share": 0.0202
+   },
+   {
+    "value": "Austria",
+    "share": 0.0202
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.227
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.2147
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.1534
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.1227
+   },
+   {
+    "value": "Anna Lee C. Iijima",
+    "share": 0.0982
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Pinot Noir",
+    "share": 0.8805
+   },
+   {
+    "value": "Champagne Blend",
+    "share": 0.0219
+   },
+   {
+    "value": "Spätburgunder",
+    "share": 0.0135
+   },
+   {
+    "value": "Sparkling Blend",
+    "share": 0.0118
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0118
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 15127,
+    "taster": null,
+    "country": "Australia",
+    "variety": "Pinot Noir",
+    "text": "Tim Knappstein's decision to focus on the Adelaide Hills bears fruit in this terrific-value Pinot Noir. The aromas and flavors are a colorful mélange of beets, black cherries and purple heirloom tomat"
+   },
+   {
+    "id": 2035,
+    "taster": null,
+    "country": "US",
+    "variety": "Pinot Noir",
+    "text": "This is the tightest, most tannic and ageworthy of Siduri's 2007 Pinot Noirs. It's a huge wine, with a wealth of exotic berry, leather, teriyaki beef, Dr. Pepper, mocha and Asian spice flavors that fi"
+   },
+   {
+    "id": 12928,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Pinot Noir-Gamay",
+    "text": "Blending Pinot Noir and Gamay, this wine comes from a new Burgundy-wide appellation that can include fruit from Beaujolais. It's a style of wine that needs to be drunk young and fruity, with black che"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "noir",
+    "stem": "noir",
+    "support": 0.9697,
+    "synonym_of": []
+   },
+   {
+    "word": "pinot",
+    "stem": "pinot",
+    "support": 0.9949,
+    "synonym_of": []
+   },
+   {
+    "word": "cherry",
+    "stem": "cherri",
+    "support": 0.6599,
+    "synonym_of": []
+   },
+   {
+    "word": "silky",
+    "stem": "silki",
+    "support": 0.2256,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.227,
+  "top_country_t": "US",
+  "top_country_share_t": 0.546,
+  "shade_center": 0.9949,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 11,
+  "cx": 12.328720092773438,
+  "cy": 5.124427318572998,
+  "n": 407,
+  "size_level": 2,
+  "name": "pinot",
+  "display_name": "pinot",
+  "type": "variety",
+  "term": "E:pinot noir",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.9533,
+  "rep_support": 0.9533,
+  "lift": 20.531,
+  "concentration": 0.2785,
+  "baseline_label": "pinot-cola-cherry-silky",
+  "all4_frac": 0.113,
+  "hatch_frac": 0.0,
+  "title_missing_share": 0.5749,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.8354
+   },
+   {
+    "value": "New Zealand",
+    "share": 0.0688
+   },
+   {
+    "value": "Chile",
+    "share": 0.0295
+   },
+   {
+    "value": "South Africa",
+    "share": 0.0295
+   },
+   {
+    "value": "France",
+    "share": 0.0098
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Paul Gregutt",
+    "share": 0.382
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.1798
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.1236
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0787
+   },
+   {
+    "value": "Matt Kettmann",
+    "share": 0.0562
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Pinot Noir",
+    "share": 0.9582
+   },
+   {
+    "value": "Pinotage",
+    "share": 0.0221
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0074
+   },
+   {
+    "value": "Port",
+    "share": 0.0025
+   },
+   {
+    "value": "Chardonnay",
+    "share": 0.0025
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 1044,
+    "taster": null,
+    "country": "New Zealand",
+    "variety": "Pinot Noir",
+    "text": "Brancott's top-of-line Pinot boasts a sappy, creamy texture, combining herbal notes with bright cherry fruit, then adding cola and plum bass notes. It's an approachable, drink-now style, one that ends"
+   },
+   {
+    "id": 9024,
+    "taster": null,
+    "country": "US",
+    "variety": "Pinot Noir",
+    "text": "Combines a delicate, floral lightness with a potent intricacy to produce a wine of vast intellectual interest. Dry and somewhat tannic, and crisp in tangy acidity, this small-production Pinot features"
+   },
+   {
+    "id": 18279,
+    "taster": null,
+    "country": "US",
+    "variety": "Pinot Noir",
+    "text": "Old Pinot aroma, a little stale, with raspberry candy and smoky, vanilla oak. In the mouth, rather too old, dry and brittle, with the fruit fading and a hint of vinegar. Praiseworthy but past its prim"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "pinot",
+    "stem": "pinot",
+    "support": 0.9607,
+    "synonym_of": []
+   },
+   {
+    "word": "cola",
+    "stem": "cola",
+    "support": 0.2948,
+    "synonym_of": []
+   },
+   {
+    "word": "cherry",
+    "stem": "cherri",
+    "support": 0.683,
+    "synonym_of": []
+   },
+   {
+    "word": "silky",
+    "stem": "silki",
+    "support": 0.2555,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Paul Gregutt",
+  "top_taster_share_t": 0.382,
+  "top_country_t": "US",
+  "top_country_share_t": 0.7303,
+  "shade_center": 0.9628,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 12,
+  "cx": 4.197927951812744,
+  "cy": 13.75107479095459,
+  "n": 184,
+  "size_level": 1,
+  "name": "malbec",
+  "display_name": "malbec",
+  "type": "variety",
+  "term": "E:malbec",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.9946,
+  "rep_support": 0.9946,
+  "lift": 56.403,
+  "concentration": 0.3459,
+  "baseline_label": "malbec-berry-flavors-aromas",
+  "all4_frac": 0.2065,
+  "hatch_frac": 0.0,
+  "title_missing_share": 0.4457,
+  "countries_top5": [
+   {
+    "value": "Argentina",
+    "share": 0.5761
+   },
+   {
+    "value": "US",
+    "share": 0.2283
+   },
+   {
+    "value": "France",
+    "share": 0.1141
+   },
+   {
+    "value": "Chile",
+    "share": 0.0761
+   },
+   {
+    "value": "Australia",
+    "share": 0.0054
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Michael Schachner",
+    "share": 0.6837
+   },
+   {
+    "value": "Roger Voss",
+    "share": 0.1633
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0918
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.0306
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.0204
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Malbec",
+    "share": 0.8804
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0652
+   },
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.0109
+   },
+   {
+    "value": "Rosé",
+    "share": 0.0109
+   },
+   {
+    "value": "Malbec-Merlot",
+    "share": 0.0054
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 26980,
+    "taster": "Paul Gregutt",
+    "country": "US",
+    "variety": "Red Blend",
+    "text": "With each successive vintage, winemaker Gus Janeway has slowly but surely moved this wine to 100% Malbec. It's a bold step, because pure varietal wines do not have the advantage of filling in holes wi"
+   },
+   {
+    "id": 15766,
+    "taster": "Michael Schachner",
+    "country": "Argentina",
+    "variety": "Malbec",
+    "text": "With little luster in the glass, this mild mossy-smelling Patagonian Malbec is saturated and pinching on the palate, with clamping tannins. Chunky incongruous berry flavors end full but rough, with a "
+   },
+   {
+    "id": 18898,
+    "taster": null,
+    "country": "Argentina",
+    "variety": "Malbec",
+    "text": "This is an admirable aged Malbec, but it's definitely tannic and tough. The nose is hard and rubbery, with tire, mushroom, graphite and black cherry aromas. Feels tight as nails, with burnt caramel, t"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "malbec",
+    "stem": "malbec",
+    "support": 0.9946,
+    "synonym_of": []
+   },
+   {
+    "word": "berry",
+    "stem": "berri",
+    "support": 0.337,
+    "synonym_of": []
+   },
+   {
+    "word": "flavors",
+    "stem": "flavor",
+    "support": 0.7011,
+    "synonym_of": []
+   },
+   {
+    "word": "aromas",
+    "stem": "aroma",
+    "support": 0.4728,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Michael Schachner",
+  "top_taster_share_t": 0.6837,
+  "top_country_t": "Argentina",
+  "top_country_share_t": 0.5918,
+  "shade_center": 0.9965,
+  "top_taster_countries": 11,
+  "top_taster_countries_ge5pct": 3
+ },
+ {
+  "cluster": 13,
+  "cx": 1.5372787714004517,
+  "cy": 7.782782077789307,
+  "n": 167,
+  "size_level": 1,
+  "name": "grand cru",
+  "display_name": "grand cru",
+  "type": "other",
+  "term": "E:grand cru",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.2216,
+  "rep_support": 0.2216,
+  "lift": 127.821,
+  "concentration": 0.7115,
+  "baseline_label": "cru-grand-premier-wine",
+  "all4_frac": 0.0359,
+  "hatch_frac": 0.563,
+  "title_missing_share": 0.2874,
+  "countries_top5": [
+   {
+    "value": "France",
+    "share": 0.9281
+   },
+   {
+    "value": "Italy",
+    "share": 0.0299
+   },
+   {
+    "value": "US",
+    "share": 0.018
+   },
+   {
+    "value": "Chile",
+    "share": 0.012
+   },
+   {
+    "value": "Portugal",
+    "share": 0.006
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.9322
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.0254
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0169
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0169
+   },
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.0085
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Chardonnay",
+    "share": 0.3772
+   },
+   {
+    "value": "Gamay",
+    "share": 0.1976
+   },
+   {
+    "value": "Pinot Noir",
+    "share": 0.1976
+   },
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.0479
+   },
+   {
+    "value": "Syrah",
+    "share": 0.0359
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 23436,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Pinot Gris",
+    "text": "The granite soil of the Brand Grand Cru vineyard has produced a strongly structured wine that also has richness and ripe fruits. Off dry, it has a hint of honey as well as yellow fruits and pears. The"
+   },
+   {
+    "id": 3875,
+    "taster": null,
+    "country": "Portugal",
+    "variety": "Portuguese Red",
+    "text": "Smooth and rich, this is full of generous, opulent black-fruit flavors. This second wine from the legendary Vesuvio estate is a grand cru in its own right—powerful, structured and full of extremely ri"
+   },
+   {
+    "id": 19380,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Pinot Gris",
+    "text": "Zind-Humbrecht owns some great Grand Cru vineyards, perhaps none more so than the Clos Saint Urbain. This luscious, rich, sweet wine shows both power and intensity without losing any sense of structur"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "cru",
+    "stem": "cru",
+    "support": 0.6946,
+    "synonym_of": []
+   },
+   {
+    "word": "grand",
+    "stem": "grand",
+    "support": 0.2754,
+    "synonym_of": []
+   },
+   {
+    "word": "premier",
+    "stem": "premier",
+    "support": 0.2335,
+    "synonym_of": []
+   },
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.8563,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.9322,
+  "top_country_t": "France",
+  "top_country_share_t": 0.9576,
+  "shade_center": 0.3018,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 14,
+  "cx": 6.760812759399414,
+  "cy": 6.747602462768555,
+  "n": 678,
+  "size_level": 3,
+  "name": "sangiovese",
+  "display_name": "sangiovese",
+  "type": "variety",
+  "term": "E:sangiovese",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.354,
+  "rep_support": 0.354,
+  "lift": 22.643,
+  "concentration": 0.5117,
+  "baseline_label": "sangiovese-aromas-italy-opens",
+  "all4_frac": 0.0,
+  "hatch_frac": 0.31,
+  "title_missing_share": 0.4853,
+  "countries_top5": [
+   {
+    "value": "Italy",
+    "share": 0.9056
+   },
+   {
+    "value": "US",
+    "share": 0.0752
+   },
+   {
+    "value": "Greece",
+    "share": 0.0103
+   },
+   {
+    "value": "Argentina",
+    "share": 0.0029
+   },
+   {
+    "value": "France",
+    "share": 0.0029
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.8251
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0601
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.0546
+   },
+   {
+    "value": "Susan Kostrzewa",
+    "share": 0.0164
+   },
+   {
+    "value": "Roger Voss",
+    "share": 0.0109
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Red Blend",
+    "share": 0.2935
+   },
+   {
+    "value": "Sangiovese",
+    "share": 0.1799
+   },
+   {
+    "value": "White Blend",
+    "share": 0.0693
+   },
+   {
+    "value": "Nero d'Avola",
+    "share": 0.0487
+   },
+   {
+    "value": "Garganega",
+    "share": 0.0398
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 24626,
+    "taster": "Virginie Boone",
+    "country": "US",
+    "variety": "Sangiovese",
+    "text": "This 100% Sangiovese from this Sierra Foothills Sangiovese specialist has a giant mouthfeel, full of plummy and earthy dark cherry and caramel molasses. As big as the wine is, the tannins are softened"
+   },
+   {
+    "id": 26248,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Sangiovese",
+    "text": "This 100% Sangiovese opens with aromas of scorched earth, stewed prune and clove. The forward palate offers ripe black cherry, ground black pepper, anise and tobacco alongside assertive but fine-grain"
+   },
+   {
+    "id": 20308,
+    "taster": null,
+    "country": "Italy",
+    "variety": "Sangiovese",
+    "text": "Il 500 is a small-format dry red wine made with Sangiovese grapes from the Romagna area of central Italy. The wine shows a clean, bright quality of fruit with fresh aromas of cherry, blackberry and wh"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "sangiovese",
+    "stem": "sangioves",
+    "support": 0.354,
+    "synonym_of": []
+   },
+   {
+    "word": "aromas",
+    "stem": "aroma",
+    "support": 0.4912,
+    "synonym_of": []
+   },
+   {
+    "word": "italy",
+    "stem": "itali",
+    "support": 0.1239,
+    "synonym_of": []
+   },
+   {
+    "word": "opens",
+    "stem": "open",
+    "support": 0.2124,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Kerin O’Keefe",
+  "top_taster_share_t": 0.8251,
+  "top_country_t": "Italy",
+  "top_country_share_t": 0.8415,
+  "shade_center": 0.468,
+  "top_taster_countries": 1,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 15,
+  "cx": 2.4918153285980225,
+  "cy": 14.01785945892334,
+  "n": 1271,
+  "size_level": 3,
+  "name": "petit verdot",
+  "display_name": "petit verdot",
+  "type": "variety",
+  "term": "E:petit verdot",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.2085,
+  "rep_support": 0.2085,
+  "lift": 16.951,
+  "concentration": 0.7182,
+  "baseline_label": "cabernet-sauvignon-merlot-blend",
+  "all4_frac": 0.2974,
+  "hatch_frac": 0.346,
+  "title_missing_share": 0.4146,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.6129
+   },
+   {
+    "value": "Italy",
+    "share": 0.1849
+   },
+   {
+    "value": "France",
+    "share": 0.0566
+   },
+   {
+    "value": "Chile",
+    "share": 0.0315
+   },
+   {
+    "value": "Australia",
+    "share": 0.0212
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Virginie Boone",
+    "share": 0.2363
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.1624
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.1367
+   },
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.1206
+   },
+   {
+    "value": "Roger Voss",
+    "share": 0.0965
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Red Blend",
+    "share": 0.3839
+   },
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.2699
+   },
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.1566
+   },
+   {
+    "value": "Merlot",
+    "share": 0.026
+   },
+   {
+    "value": "Meritage",
+    "share": 0.0205
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 26159,
+    "taster": "Lauren Buzzeo",
+    "country": "South Africa",
+    "variety": "Bordeaux-style Red Blend",
+    "text": "Winemaker: Kevin Arnold. A Bordeaux-style blend of 70% Cabernet Sauvignon, 23% Cabernet Franc and 7% Petit Verdot, this is quite toasty and spicy upfront, with pronounced notes of baked mulberry, boys"
+   },
+   {
+    "id": 19467,
+    "taster": "Sean P. Sullivan",
+    "country": "US",
+    "variety": "Cabernet Sauvignon",
+    "text": "Blended with a whopping 15% Petit Verdot, this wine offers locked-up aromas of pencil lead, floral notes, plum and dark fruit. The palate is packed with fruit and herb flavors that intertwine through "
+   },
+   {
+    "id": 13182,
+    "taster": null,
+    "country": "US",
+    "variety": "Petit Verdot",
+    "text": "This 100% Petit Verdot introduces itself with rich, extracted fruit, in the way of blackberry and blueberry jam and sweet red currants. Juicy fruit and ample doses of new French oak lend a spicy sweet"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "cabernet",
+    "stem": "cabernet",
+    "support": 0.9024,
+    "synonym_of": []
+   },
+   {
+    "word": "sauvignon",
+    "stem": "sauvignon",
+    "support": 0.8159,
+    "synonym_of": []
+   },
+   {
+    "word": "merlot",
+    "stem": "merlot",
+    "support": 0.5303,
+    "synonym_of": []
+   },
+   {
+    "word": "blend",
+    "stem": "blend",
+    "support": 0.6263,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Virginie Boone",
+  "top_taster_share_t": 0.2363,
+  "top_country_t": "US",
+  "top_country_share_t": 0.6286,
+  "shade_center": 0.3656,
+  "top_taster_countries": 1,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 16,
+  "cx": 2.6907639503479004,
+  "cy": 12.467015266418457,
+  "n": 344,
+  "size_level": 2,
+  "name": "cabernet",
+  "display_name": "cabernet",
+  "type": "variety",
+  "term": "E:cabernet sauvignon",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.9331,
+  "rep_support": 0.9331,
+  "lift": 12.134,
+  "concentration": 0.1391,
+  "baseline_label": "cab-cabernet-blackberry-currant",
+  "all4_frac": 0.0029,
+  "hatch_frac": 0.0,
+  "title_missing_share": 0.6308,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.8866
+   },
+   {
+    "value": "Australia",
+    "share": 0.0465
+   },
+   {
+    "value": "Chile",
+    "share": 0.0233
+   },
+   {
+    "value": "Argentina",
+    "share": 0.0203
+   },
+   {
+    "value": "France",
+    "share": 0.0116
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Virginie Boone",
+    "share": 0.2558
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.2093
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.1163
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.1163
+   },
+   {
+    "value": "Jim Gordon",
+    "share": 0.093
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.9099
+   },
+   {
+    "value": "Cabernet Franc",
+    "share": 0.0407
+   },
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.0145
+   },
+   {
+    "value": "Meritage",
+    "share": 0.0087
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0087
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 6417,
+    "taster": null,
+    "country": "US",
+    "variety": "Cabernet Sauvignon",
+    "text": "Absolutely delicious Cabernet, with rich tannins framing impeccably ripe, jammy cassis and chocolate fruit that's well oaked. The tannins are a wonder, thick and soft and sweet. This is New World Cabe"
+   },
+   {
+    "id": 12975,
+    "taster": null,
+    "country": "US",
+    "variety": "Cabernet Sauvignon",
+    "text": "This is Hess's less-expensive Cabernet, nearly always quite good, rarely great. It's rich in blackberries, currants, mocha, Graham crackers and oak, soft in acidity and smooth in tannins. But it's not"
+   },
+   {
+    "id": 833,
+    "taster": null,
+    "country": "US",
+    "variety": "Cabernet Sauvignon",
+    "text": "Ripe, soft and polished, this is one of those Cabernets that feels fancy and upscale in the mouth. Mainly that comes from the quality of the tannins, which are refined and sweet, and the flavors, whic"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "cab",
+    "stem": "cab",
+    "support": 0.4273,
+    "synonym_of": [
+     "cabernet"
+    ]
+   },
+   {
+    "word": "cabernet",
+    "stem": "cabernet",
+    "support": 0.5727,
+    "synonym_of": [
+     "cab"
+    ]
+   },
+   {
+    "word": "blackberry",
+    "stem": "blackberri",
+    "support": 0.4971,
+    "synonym_of": []
+   },
+   {
+    "word": "currant",
+    "stem": "currant",
+    "support": 0.3459,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Virginie Boone",
+  "top_taster_share_t": 0.2558,
+  "top_country_t": "US",
+  "top_country_share_t": 0.5814,
+  "shade_center": 0.9294,
+  "top_taster_countries": 1,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 17,
+  "cx": 2.3386573791503906,
+  "cy": 12.79059886932373,
+  "n": 158,
+  "size_level": 1,
+  "name": "cabernet",
+  "display_name": "cabernet · vineyard",
+  "type": "variety",
+  "term": "E:cabernet sauvignon",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.9304,
+  "rep_support": 0.9304,
+  "lift": 12.099,
+  "concentration": 0.0637,
+  "baseline_label": "cabernet-blackberry-currant-cassis",
+  "all4_frac": 0.0063,
+  "hatch_frac": 0.0,
+  "title_missing_share": 0.5633,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.8481
+   },
+   {
+    "value": "Australia",
+    "share": 0.057
+   },
+   {
+    "value": "Italy",
+    "share": 0.0253
+   },
+   {
+    "value": "France",
+    "share": 0.0253
+   },
+   {
+    "value": "Chile",
+    "share": 0.019
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Virginie Boone",
+    "share": 0.2941
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.1471
+   },
+   {
+    "value": "Roger Voss",
+    "share": 0.1176
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.1176
+   },
+   {
+    "value": "Jim Gordon",
+    "share": 0.0882
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.8797
+   },
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.0443
+   },
+   {
+    "value": "Cabernet Franc",
+    "share": 0.0316
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0063
+   },
+   {
+    "value": "Cabernet Franc-Cabernet Sauvignon",
+    "share": 0.0063
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 2536,
+    "taster": null,
+    "country": "Israel",
+    "variety": "Cabernet Sauvignon",
+    "text": "Sourced from the Moshav Alma Vineyard located 624 meters above sea level, this Cab is balanced but concentrated with strong notes of black raspberry, plum and cherry laced with vanilla-driven oak and "
+   },
+   {
+    "id": 10087,
+    "taster": "Jim Gordon",
+    "country": "US",
+    "variety": "Cabernet Sauvignon",
+    "text": "The aromas and flavors of this medium-bodied Cabernet recall a spiced, mulled wine. It smells like cloves, cinnamon and nutmeg, and tastes like dark grapes and orange zest."
+   },
+   {
+    "id": 8376,
+    "taster": null,
+    "country": "Australia",
+    "variety": "Cabernet Sauvignon-Merlot",
+    "text": "This is the flagship red from Cullen's Wilyabrup vineyards in Margaret River. A classic blend of Cabernet and Merlot, aged for 18 months in wood, it has huge, ripe fruit, along with elegance. Flavors "
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "cabernet",
+    "stem": "cabernet",
+    "support": 0.9241,
+    "synonym_of": []
+   },
+   {
+    "word": "blackberry",
+    "stem": "blackberri",
+    "support": 0.4367,
+    "synonym_of": []
+   },
+   {
+    "word": "currant",
+    "stem": "currant",
+    "support": 0.2975,
+    "synonym_of": []
+   },
+   {
+    "word": "cassis",
+    "stem": "cassi",
+    "support": 0.2152,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Virginie Boone",
+  "top_taster_share_t": 0.2941,
+  "top_country_t": "US",
+  "top_country_share_t": 0.7059,
+  "shade_center": 0.9271,
+  "top_taster_countries": 1,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 18,
+  "cx": 3.129718065261841,
+  "cy": 10.348773956298828,
+  "n": 288,
+  "size_level": 1,
+  "name": "blackberry",
+  "display_name": "blackberry",
+  "type": "other",
+  "term": "blackberri",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.5729,
+  "rep_support": 0.5729,
+  "lift": 4.932,
+  "concentration": 0.0473,
+  "baseline_label": "blackberry-wine-age-tannins",
+  "all4_frac": 0.1076,
+  "hatch_frac": 0.618,
+  "title_missing_share": 0.4826,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.566
+   },
+   {
+    "value": "France",
+    "share": 0.2535
+   },
+   {
+    "value": "Portugal",
+    "share": 0.0833
+   },
+   {
+    "value": "Australia",
+    "share": 0.0347
+   },
+   {
+    "value": "Italy",
+    "share": 0.0208
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.547
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.1709
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.1538
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0427
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.0256
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.1806
+   },
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.1806
+   },
+   {
+    "value": "Pinot Noir",
+    "share": 0.1424
+   },
+   {
+    "value": "Syrah",
+    "share": 0.0938
+   },
+   {
+    "value": "Portuguese Red",
+    "share": 0.0486
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 1059,
+    "taster": null,
+    "country": "US",
+    "variety": "Zinfandel",
+    "text": "The cool vintage has given this wine lots of perky acidity and dry tannins as well as an earthy, mushroomy quality to the blackberry and cherry flavors. Probably best enjoyed soon, but give it a decan"
+   },
+   {
+    "id": 15789,
+    "taster": null,
+    "country": "France",
+    "variety": "Bordeaux-style Red Blend",
+    "text": "This is a finely balanced wine. With its tannins so well integrated with the blackberry fruit, it is going to be a juicy while structured wine. The dry core is likely to open up as it develops. Drink "
+   },
+   {
+    "id": 12651,
+    "taster": null,
+    "country": "US",
+    "variety": "Cabernet Sauvignon",
+    "text": "Still gritty in tannins at nearly four years of age, but very rich in fruit, showing concentrated blackberry, currant, cassis and mineral flavors, accented with sweet, smoky cedar wood. The mouthfeel "
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "blackberry",
+    "stem": "blackberri",
+    "support": 0.5729,
+    "synonym_of": []
+   },
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.8507,
+    "synonym_of": []
+   },
+   {
+    "word": "age",
+    "stem": "age",
+    "support": 0.2743,
+    "synonym_of": []
+   },
+   {
+    "word": "tannins",
+    "stem": "tannin",
+    "support": 0.4097,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.547,
+  "top_country_t": "France",
+  "top_country_share_t": 0.453,
+  "shade_center": 0.5903,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 19,
+  "cx": 6.202136993408203,
+  "cy": 10.005500793457031,
+  "n": 421,
+  "size_level": 2,
+  "name": "wine",
+  "display_name": "",
+  "type": "other",
+  "term": "wine",
+  "confidence": "weak",
+  "nameless": true,
+  "support": 0.9311,
+  "rep_support": 0.9311,
+  "lift": 1.822,
+  "concentration": 0.0256,
+  "baseline_label": "nose-palate-wine-cherry",
+  "all4_frac": 0.19,
+  "hatch_frac": 0.855,
+  "title_missing_share": 0.4632,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.3753
+   },
+   {
+    "value": "Italy",
+    "share": 0.1496
+   },
+   {
+    "value": "Spain",
+    "share": 0.114
+   },
+   {
+    "value": "Chile",
+    "share": 0.0713
+   },
+   {
+    "value": "France",
+    "share": 0.0594
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Matt Kettmann",
+    "share": 0.3103
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.1724
+   },
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.1034
+   },
+   {
+    "value": "Anne Krebiehl MW",
+    "share": 0.0887
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.0887
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Pinot Noir",
+    "share": 0.1164
+   },
+   {
+    "value": "Chardonnay",
+    "share": 0.0903
+   },
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.0808
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0689
+   },
+   {
+    "value": "Sangiovese",
+    "share": 0.0546
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 17254,
+    "taster": null,
+    "country": "Spain",
+    "variety": "Red Blend",
+    "text": "For the most part this is a full-bodied, full-fruited wine that has what it takes to win people over. The nose is full of cherry, plum, licorice and coconut, while the palate is bright and ripe. It's "
+   },
+   {
+    "id": 189,
+    "taster": null,
+    "country": "Italy",
+    "variety": "Sangiovese",
+    "text": "The nose is rich and opulent, but it is also very ripe—just shy of too ripe. Thick and broad aromas of black cherry essence, smoked ham, leather, tobacco and beet root are direct and generous. The win"
+   },
+   {
+    "id": 18414,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Primitivo",
+    "text": "Earthy aromas of leather, game, meat juices and mature black-skinned fruit lead the nose on this hefty wine. The palate offers sawdust, licorice, prune and espresso but not enough fruit richness to su"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "nose",
+    "stem": "nose",
+    "support": 0.9762,
+    "synonym_of": []
+   },
+   {
+    "word": "palate",
+    "stem": "palat",
+    "support": 0.601,
+    "synonym_of": []
+   },
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.9311,
+    "synonym_of": []
+   },
+   {
+    "word": "cherry",
+    "stem": "cherri",
+    "support": 0.342,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Matt Kettmann",
+  "top_taster_share_t": 0.3103,
+  "top_country_t": "US",
+  "top_country_share_t": 0.4877,
+  "shade_center": null,
+  "top_taster_countries": 2,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 20,
+  "cx": 8.54294490814209,
+  "cy": 10.739673614501953,
+  "n": 297,
+  "size_level": 2,
+  "name": "lemon",
+  "display_name": "lemon",
+  "type": "other",
+  "term": "lemon",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.2694,
+  "rep_support": 0.2694,
+  "lift": 4.276,
+  "concentration": 0.0423,
+  "baseline_label": "nose-palate-apple-citrus",
+  "all4_frac": 0.0808,
+  "hatch_frac": 0.976,
+  "title_missing_share": 0.3367,
+  "countries_top5": [
+   {
+    "value": "France",
+    "share": 0.1852
+   },
+   {
+    "value": "Italy",
+    "share": 0.1616
+   },
+   {
+    "value": "US",
+    "share": 0.1448
+   },
+   {
+    "value": "Austria",
+    "share": 0.1212
+   },
+   {
+    "value": "Spain",
+    "share": 0.1145
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Anne Krebiehl MW",
+    "share": 0.3777
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.2287
+   },
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.1755
+   },
+   {
+    "value": "Alexander Peartree",
+    "share": 0.0638
+   },
+   {
+    "value": "Matt Kettmann",
+    "share": 0.0426
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Chardonnay",
+    "share": 0.1717
+   },
+   {
+    "value": "Riesling",
+    "share": 0.1481
+   },
+   {
+    "value": "Sauvignon Blanc",
+    "share": 0.1111
+   },
+   {
+    "value": "Sparkling Blend",
+    "share": 0.0707
+   },
+   {
+    "value": "White Blend",
+    "share": 0.0606
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 21643,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Sparkling Blend",
+    "text": "Aromas of dried yellow fruit, candied citrus zest and a whiff of oak lead the nose. The palate offers toasted bread crust, candied lemon drop, walnut and ripe golden apple alongside bright acidity and"
+   },
+   {
+    "id": 17031,
+    "taster": "Alexander Peartree",
+    "country": "US",
+    "variety": "Riesling",
+    "text": "While the nose is focused on delicate lemon, apple and talc aromas, the juicy palate brings peach and crunchy red apple-skin flavors. Off dry in style, with vibrant acidity, this is a well-balanced of"
+   },
+   {
+    "id": 16392,
+    "taster": "Anna Lee C. Iijima",
+    "country": "US",
+    "variety": "Seyval Blanc",
+    "text": "While pressed apple notes seem savory on the nose, the palate of this dry Seyval Blanc is surprisingly fresh boasting a delicate honeydew flavor. There's not a lot of concentration or power, but it's "
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "nose",
+    "stem": "nose",
+    "support": 0.963,
+    "synonym_of": []
+   },
+   {
+    "word": "palate",
+    "stem": "palat",
+    "support": 0.7205,
+    "synonym_of": []
+   },
+   {
+    "word": "apple",
+    "stem": "appl",
+    "support": 0.3434,
+    "synonym_of": []
+   },
+   {
+    "word": "citrus",
+    "stem": "citru",
+    "support": 0.3502,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Anne Krebiehl MW",
+  "top_taster_share_t": 0.3777,
+  "top_country_t": "France",
+  "top_country_share_t": 0.2447,
+  "shade_center": 0.3139,
+  "top_taster_countries": 3,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 21,
+  "cx": 8.253738403320312,
+  "cy": 11.771360397338867,
+  "n": 414,
+  "size_level": 2,
+  "name": "lead",
+  "display_name": "lead",
+  "type": "other",
+  "term": "lead",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.2585,
+  "rep_support": 0.2585,
+  "lift": 6.294,
+  "concentration": 0.0869,
+  "baseline_label": "nose-palate-lead-berry",
+  "all4_frac": 0.1014,
+  "hatch_frac": 0.99,
+  "title_missing_share": 0.442,
+  "countries_top5": [
+   {
+    "value": "Italy",
+    "share": 0.3068
+   },
+   {
+    "value": "Spain",
+    "share": 0.1715
+   },
+   {
+    "value": "US",
+    "share": 0.1618
+   },
+   {
+    "value": "Argentina",
+    "share": 0.1063
+   },
+   {
+    "value": "Chile",
+    "share": 0.1039
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.3955
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.3136
+   },
+   {
+    "value": "Matt Kettmann",
+    "share": 0.1136
+   },
+   {
+    "value": "Anne Krebiehl MW",
+    "share": 0.0727
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0273
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Red Blend",
+    "share": 0.1256
+   },
+   {
+    "value": "Nebbiolo",
+    "share": 0.0966
+   },
+   {
+    "value": "Sangiovese",
+    "share": 0.0845
+   },
+   {
+    "value": "Tempranillo",
+    "share": 0.0773
+   },
+   {
+    "value": "Malbec",
+    "share": 0.07
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 29487,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Red Blend",
+    "text": "Aromas of stewed prune, tobacco, resin and menthol lead the noses. The full-bodied, one-dimensional palate is rather evolved, offering raisin and clove alongside close-grained but not very persistent "
+   },
+   {
+    "id": 26758,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Nebbiolo",
+    "text": "Intense aromas of dried rose, leather, truffle and crushed berry lead the nose. The ripe, forward palate offers crushed black cherry, wild raspberry, cinnamon white pepper and sage alongside chewy tan"
+   },
+   {
+    "id": 18153,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Sangiovese",
+    "text": "Aromas of grilled porcini mushroom, scorched earth, dark spice and a whiff of crushed herb lead the nose. The brawny palate offers dried cherry, vanilla, prune and a hint of licorice alongside a backb"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "nose",
+    "stem": "nose",
+    "support": 0.9903,
+    "synonym_of": []
+   },
+   {
+    "word": "palate",
+    "stem": "palat",
+    "support": 0.7005,
+    "synonym_of": []
+   },
+   {
+    "word": "lead",
+    "stem": "lead",
+    "support": 0.2585,
+    "synonym_of": []
+   },
+   {
+    "word": "berry",
+    "stem": "berri",
+    "support": 0.3309,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Kerin O’Keefe",
+  "top_taster_share_t": 0.3955,
+  "top_country_t": "Italy",
+  "top_country_share_t": 0.3955,
+  "shade_center": 0.1706,
+  "top_taster_countries": 1,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 22,
+  "cx": 7.03712272644043,
+  "cy": 10.555821418762207,
+  "n": 223,
+  "size_level": 1,
+  "name": "pineapple",
+  "display_name": "pineapple",
+  "type": "other",
+  "term": "pineappl",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.296,
+  "rep_support": 0.296,
+  "lift": 8.353,
+  "concentration": 0.0621,
+  "baseline_label": "pineapple-flavors-sweet-apple",
+  "all4_frac": 0.009,
+  "hatch_frac": 0.363,
+  "title_missing_share": 0.6143,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.6099
+   },
+   {
+    "value": "France",
+    "share": 0.148
+   },
+   {
+    "value": "Argentina",
+    "share": 0.0493
+   },
+   {
+    "value": "Austria",
+    "share": 0.0404
+   },
+   {
+    "value": "Australia",
+    "share": 0.0314
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.3469
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.2857
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.1429
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0816
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.0612
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Chardonnay",
+    "share": 0.4664
+   },
+   {
+    "value": "Sauvignon Blanc",
+    "share": 0.1076
+   },
+   {
+    "value": "Riesling",
+    "share": 0.0762
+   },
+   {
+    "value": "Sparkling Blend",
+    "share": 0.0538
+   },
+   {
+    "value": "Pinot Grigio",
+    "share": 0.0359
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 16818,
+    "taster": null,
+    "country": "US",
+    "variety": "Chardonnay",
+    "text": "Simple, with fruit punch-sweet pineapple and lemon flavors. High acidity makes it a little sour."
+   },
+   {
+    "id": 1008,
+    "taster": null,
+    "country": "US",
+    "variety": "Sauvignon Blanc",
+    "text": "Bright mix of pineapple, citrus, green berries, etc. with a yeasty, pleasing grassiness. A good follow up to the 2003, with precision and power."
+   },
+   {
+    "id": 27846,
+    "taster": null,
+    "country": "US",
+    "variety": "Chardonnay",
+    "text": "Sweet in oak and simple, with jammy apricot, pineapple and gingerbread flavors."
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "pineapple",
+    "stem": "pineappl",
+    "support": 0.296,
+    "synonym_of": []
+   },
+   {
+    "word": "flavors",
+    "stem": "flavor",
+    "support": 0.7444,
+    "synonym_of": []
+   },
+   {
+    "word": "sweet",
+    "stem": "sweet",
+    "support": 0.3004,
+    "synonym_of": []
+   },
+   {
+    "word": "apple",
+    "stem": "appl",
+    "support": 0.2556,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.3469,
+  "top_country_t": "France",
+  "top_country_share_t": 0.2449,
+  "shade_center": 0.3561,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 23,
+  "cx": 9.041975021362305,
+  "cy": 9.769699096679688,
+  "n": 223,
+  "size_level": 1,
+  "name": "riesling",
+  "display_name": "riesling",
+  "type": "variety",
+  "term": "E:riesling",
+  "confidence": "strong",
+  "nameless": false,
+  "support": 0.9372,
+  "rep_support": 0.9372,
+  "lift": 50.752,
+  "concentration": 0.3773,
+  "baseline_label": "riesling-lime-lemon-dry",
+  "all4_frac": 0.1121,
+  "hatch_frac": 0.009,
+  "title_missing_share": 0.4215,
+  "countries_top5": [
+   {
+    "value": "Germany",
+    "share": 0.435
+   },
+   {
+    "value": "US",
+    "share": 0.3587
+   },
+   {
+    "value": "Australia",
+    "share": 0.0762
+   },
+   {
+    "value": "Austria",
+    "share": 0.0448
+   },
+   {
+    "value": "France",
+    "share": 0.0404
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Anna Lee C. Iijima",
+    "share": 0.6532
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.1129
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0968
+   },
+   {
+    "value": "Roger Voss",
+    "share": 0.0565
+   },
+   {
+    "value": "Anne Krebiehl MW",
+    "share": 0.0484
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Riesling",
+    "share": 0.9552
+   },
+   {
+    "value": "Rieslaner",
+    "share": 0.0045
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0045
+   },
+   {
+    "value": "White Riesling",
+    "share": 0.0045
+   },
+   {
+    "value": "Grüner Veltliner",
+    "share": 0.0045
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 21750,
+    "taster": "Anna Lee C. Iijima",
+    "country": "Germany",
+    "variety": "Riesling",
+    "text": "Savory whiffs of nuts and mineral convey elegance to ripe white peach and grapefruit aromas on this off-dry Riesling. Easy-drinking in style, it's pleasantly tart, finishing on a sweet, lingering kiss"
+   },
+   {
+    "id": 10061,
+    "taster": "Joe Czerwinski",
+    "country": "New Zealand",
+    "variety": "Riesling",
+    "text": "Plump and slightly sweet, this late-harvest Riesling comes in at 10% alcohol—something along the lines of a rich spätlese in terms of its alcohol-acid-sugar balance. Notes of pineapple and crushed sto"
+   },
+   {
+    "id": 22613,
+    "taster": "Anna Lee C. Iijima",
+    "country": "US",
+    "variety": "Riesling",
+    "text": "Cascades of fresh white grapefruit and pineapple take center stage in this invigorating dry Riesling. Nimble-footed and delicate in texture, it extends long on a rippling mineral undertone. Drink now "
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "riesling",
+    "stem": "riesl",
+    "support": 0.9372,
+    "synonym_of": []
+   },
+   {
+    "word": "lime",
+    "stem": "lime",
+    "support": 0.3274,
+    "synonym_of": []
+   },
+   {
+    "word": "lemon",
+    "stem": "lemon",
+    "support": 0.287,
+    "synonym_of": []
+   },
+   {
+    "word": "dry",
+    "stem": "dri",
+    "support": 0.5157,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Anna Lee C. Iijima",
+  "top_taster_share_t": 0.6532,
+  "top_country_t": "Germany",
+  "top_country_share_t": 0.4677,
+  "shade_center": 0.9582,
+  "top_taster_countries": 11,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 24,
+  "cx": 6.160226345062256,
+  "cy": 11.546589851379395,
+  "n": 383,
+  "size_level": 2,
+  "name": "cherry",
+  "display_name": "",
+  "type": "other",
+  "term": "cherri",
+  "confidence": "weak",
+  "nameless": true,
+  "support": 0.5274,
+  "rep_support": 0.5274,
+  "lift": 2.133,
+  "concentration": 0.0272,
+  "baseline_label": "cherry-flavors-soft-sweet",
+  "all4_frac": 0.0496,
+  "hatch_frac": 0.264,
+  "title_missing_share": 0.6606,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.7337
+   },
+   {
+    "value": "France",
+    "share": 0.0731
+   },
+   {
+    "value": "Italy",
+    "share": 0.0444
+   },
+   {
+    "value": "Portugal",
+    "share": 0.0339
+   },
+   {
+    "value": "Australia",
+    "share": 0.0235
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Paul Gregutt",
+    "share": 0.3857
+   },
+   {
+    "value": "Roger Voss",
+    "share": 0.1714
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.1
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.0857
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.0857
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Pinot Noir",
+    "share": 0.2742
+   },
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.1279
+   },
+   {
+    "value": "Merlot",
+    "share": 0.0705
+   },
+   {
+    "value": "Syrah",
+    "share": 0.0574
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0548
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 16545,
+    "taster": null,
+    "country": "US",
+    "variety": "Syrah",
+    "text": "Dull and vegetal, with modest cherry flavors. But the texture is smooth and the finish is dry."
+   },
+   {
+    "id": 1982,
+    "taster": null,
+    "country": "US",
+    "variety": "Zinfandel",
+    "text": "Raw in the mouth, with green, stemmy tannins and a chlorophyll taste to the berry-cherry flavors. So it's not quite ripe. But it's dry and okay with barbecue."
+   },
+   {
+    "id": 22789,
+    "taster": null,
+    "country": "US",
+    "variety": "Syrah",
+    "text": "This is smooth and full, and has got the requisite black cherry fruit, some lemon rind and pineapple peeking through the acids. In the finish are suggestions, just a lick, of tobacco, wild cherry, may"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "cherry",
+    "stem": "cherri",
+    "support": 0.5274,
+    "synonym_of": []
+   },
+   {
+    "word": "flavors",
+    "stem": "flavor",
+    "support": 0.6815,
+    "synonym_of": []
+   },
+   {
+    "word": "soft",
+    "stem": "soft",
+    "support": 0.1958,
+    "synonym_of": []
+   },
+   {
+    "word": "sweet",
+    "stem": "sweet",
+    "support": 0.201,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Paul Gregutt",
+  "top_taster_share_t": 0.3857,
+  "top_country_t": "US",
+  "top_country_share_t": 0.5714,
+  "shade_center": null,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 25,
+  "cx": 7.9815568923950195,
+  "cy": 9.96823501586914,
+  "n": 487,
+  "size_level": 3,
+  "name": "apple",
+  "display_name": "apple",
+  "type": "other",
+  "term": "appl",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.5133,
+  "rep_support": 0.5133,
+  "lift": 5.108,
+  "concentration": 0.0829,
+  "baseline_label": "apple-aromas-citrus-lime",
+  "all4_frac": 0.0144,
+  "hatch_frac": 0.897,
+  "title_missing_share": 0.3039,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.2957
+   },
+   {
+    "value": "Spain",
+    "share": 0.1992
+   },
+   {
+    "value": "Italy",
+    "share": 0.1006
+   },
+   {
+    "value": "Argentina",
+    "share": 0.0862
+   },
+   {
+    "value": "Chile",
+    "share": 0.0821
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Michael Schachner",
+    "share": 0.3827
+   },
+   {
+    "value": "Matt Kettmann",
+    "share": 0.1759
+   },
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.0864
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.0833
+   },
+   {
+    "value": "Anne Krebiehl MW",
+    "share": 0.071
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Chardonnay",
+    "share": 0.2505
+   },
+   {
+    "value": "Riesling",
+    "share": 0.1068
+   },
+   {
+    "value": "Sauvignon Blanc",
+    "share": 0.0965
+   },
+   {
+    "value": "Sparkling Blend",
+    "share": 0.0842
+   },
+   {
+    "value": "Albariño",
+    "share": 0.0472
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 13648,
+    "taster": "Michael Schachner",
+    "country": "Spain",
+    "variety": "Sparkling Blend",
+    "text": "Mellow yeasty apple aromas suggest good things to come. This feels full, easygoing and good. Toasty apple and spice notes control the flavor profile, while this finishes with an overall sense of compl"
+   },
+   {
+    "id": 6536,
+    "taster": null,
+    "country": "Spain",
+    "variety": "Macabeo",
+    "text": "Radiator dust, lees and vanilla cookie aromas precede a chunky flat palate. Flavors of lime, melon and apple are as basic as it gets, while the finish is bland except for a hint of pithy bitterness."
+   },
+   {
+    "id": 25017,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Sparkling Blend",
+    "text": "This has aromas and flavors of yellow apple, citrus zest, bread crust and a buttery note. Small vigorous bubbles provide the backdrop while a bitter walnut flavor marks the finish."
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "apple",
+    "stem": "appl",
+    "support": 0.5133,
+    "synonym_of": []
+   },
+   {
+    "word": "aromas",
+    "stem": "aroma",
+    "support": 0.6817,
+    "synonym_of": []
+   },
+   {
+    "word": "citrus",
+    "stem": "citru",
+    "support": 0.3265,
+    "synonym_of": []
+   },
+   {
+    "word": "lime",
+    "stem": "lime",
+    "support": 0.2177,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Michael Schachner",
+  "top_taster_share_t": 0.3827,
+  "top_country_t": "US",
+  "top_country_share_t": 0.3364,
+  "shade_center": 0.4801,
+  "top_taster_countries": 11,
+  "top_taster_countries_ge5pct": 3
+ },
+ {
+  "cluster": 26,
+  "cx": 8.120193481445312,
+  "cy": 9.36015510559082,
+  "n": 211,
+  "size_level": 1,
+  "name": "spring",
+  "display_name": "spring",
+  "type": "other",
+  "term": "spring",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.2322,
+  "rep_support": 0.2322,
+  "lift": 46.757,
+  "concentration": 0.3289,
+  "baseline_label": "white-yellow-flower-pear",
+  "all4_frac": 0.0427,
+  "hatch_frac": 1.0,
+  "title_missing_share": 0.1991,
+  "countries_top5": [
+   {
+    "value": "Italy",
+    "share": 0.8009
+   },
+   {
+    "value": "US",
+    "share": 0.0711
+   },
+   {
+    "value": "Austria",
+    "share": 0.0284
+   },
+   {
+    "value": "France",
+    "share": 0.0237
+   },
+   {
+    "value": "Germany",
+    "share": 0.0142
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.8434
+   },
+   {
+    "value": "Anne Krebiehl MW",
+    "share": 0.0422
+   },
+   {
+    "value": "Anna Lee C. Iijima",
+    "share": 0.0241
+   },
+   {
+    "value": "Matt Kettmann",
+    "share": 0.0241
+   },
+   {
+    "value": "Lauren Buzzeo",
+    "share": 0.0181
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Glera",
+    "share": 0.1137
+   },
+   {
+    "value": "White Blend",
+    "share": 0.0853
+   },
+   {
+    "value": "Pinot Grigio",
+    "share": 0.0758
+   },
+   {
+    "value": "Garganega",
+    "share": 0.0616
+   },
+   {
+    "value": "Turbiana",
+    "share": 0.0616
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 15570,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Glera",
+    "text": "Delicate scents of spring blossom and white stone fruit lead the way. The slightly off-dry linear palate shows finesse and freshness, offering white peach, pear and green apple set against crisp acidi"
+   },
+   {
+    "id": 10046,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Grillo",
+    "text": "Fun and refreshing, this opens with aromas of spring wild flower, white stone fruit and a hint of citrus. The vibrant palate doles out white peach, green apple and lemon zest alongside bright acidity "
+   },
+   {
+    "id": 24279,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Turbiana",
+    "text": "This opens with pretty aromas of orchard fruit and a tinge of spring blossom. The juicy palate delivers tropical fruit, white peach and citrus alongside bright acidity. A light mineral note marks the "
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "white",
+    "stem": "white",
+    "support": 0.5498,
+    "synonym_of": []
+   },
+   {
+    "word": "yellow",
+    "stem": "yellow",
+    "support": 0.3744,
+    "synonym_of": []
+   },
+   {
+    "word": "flower",
+    "stem": "flower",
+    "support": 0.4502,
+    "synonym_of": []
+   },
+   {
+    "word": "pear",
+    "stem": "pear",
+    "support": 0.4028,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Kerin O’Keefe",
+  "top_taster_share_t": 0.8434,
+  "top_country_t": "Italy",
+  "top_country_share_t": 0.8434,
+  "shade_center": 0.1996,
+  "top_taster_countries": 1,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 27,
+  "cx": 7.322834491729736,
+  "cy": 12.993402481079102,
+  "n": 565,
+  "size_level": 3,
+  "name": "alongside",
+  "display_name": "alongside",
+  "type": "other",
+  "term": "alongsid",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.3681,
+  "rep_support": 0.3681,
+  "lift": 11.258,
+  "concentration": 0.212,
+  "baseline_label": "palate-alongside-tannins-aromas",
+  "all4_frac": 0.308,
+  "hatch_frac": 0.936,
+  "title_missing_share": 0.2389,
+  "countries_top5": [
+   {
+    "value": "Italy",
+    "share": 0.754
+   },
+   {
+    "value": "US",
+    "share": 0.1133
+   },
+   {
+    "value": "Argentina",
+    "share": 0.0283
+   },
+   {
+    "value": "Spain",
+    "share": 0.0248
+   },
+   {
+    "value": "France",
+    "share": 0.0159
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.8232
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.0484
+   },
+   {
+    "value": "Matt Kettmann",
+    "share": 0.0315
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.0266
+   },
+   {
+    "value": "Anna Lee C. Iijima",
+    "share": 0.0169
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Nebbiolo",
+    "share": 0.246
+   },
+   {
+    "value": "Sangiovese",
+    "share": 0.1912
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.1876
+   },
+   {
+    "value": "Pinot Noir",
+    "share": 0.0425
+   },
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.0425
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 22701,
+    "taster": null,
+    "country": "Italy",
+    "variety": "Red Blend",
+    "text": "Dense and hearty, this has subtle aromas of stewed prune, espresso and French oak. The brawny palate offers blackberry extract, licorice, ground pepper and the heat of evident alcohol alongside tightl"
+   },
+   {
+    "id": 4294,
+    "taster": null,
+    "country": "Italy",
+    "variety": "Nebbiolo",
+    "text": "Bright and elegant, this opens with aromas of violet and wild berry. The linear palate offers wild red cherry, crushed strawberry, white pepper and a mineral note alongside fresh acidity and supple ta"
+   },
+   {
+    "id": 1720,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Nebbiolo",
+    "text": "Initially closed, this eventually offers alluring aromas of toasted hazelnut, exotic spice, steeped plum and nutmeg. The chewy palate offers juicy Marasca cherry, baking spice, vanilla and a hint of c"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "palate",
+    "stem": "palat",
+    "support": 0.9239,
+    "synonym_of": []
+   },
+   {
+    "word": "alongside",
+    "stem": "alongsid",
+    "support": 0.3681,
+    "synonym_of": []
+   },
+   {
+    "word": "tannins",
+    "stem": "tannin",
+    "support": 0.7593,
+    "synonym_of": []
+   },
+   {
+    "word": "aromas",
+    "stem": "aroma",
+    "support": 0.7717,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Kerin O’Keefe",
+  "top_taster_share_t": 0.8232,
+  "top_country_t": "Italy",
+  "top_country_share_t": 0.8232,
+  "shade_center": 0.3857,
+  "top_taster_countries": 1,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 28,
+  "cx": 6.3408050537109375,
+  "cy": 12.524619102478027,
+  "n": 316,
+  "size_level": 2,
+  "name": "herbal",
+  "display_name": "herbal",
+  "type": "other",
+  "term": "herbal",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.212,
+  "rep_support": 0.212,
+  "lift": 5.024,
+  "concentration": 0.0529,
+  "baseline_label": "aromas-berry-finish-black",
+  "all4_frac": 0.0665,
+  "hatch_frac": 1.0,
+  "title_missing_share": 0.3481,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.2658
+   },
+   {
+    "value": "Spain",
+    "share": 0.2627
+   },
+   {
+    "value": "Argentina",
+    "share": 0.1772
+   },
+   {
+    "value": "Chile",
+    "share": 0.1392
+   },
+   {
+    "value": "Italy",
+    "share": 0.0601
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Michael Schachner",
+    "share": 0.5909
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.1111
+   },
+   {
+    "value": "Matt Kettmann",
+    "share": 0.0556
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0505
+   },
+   {
+    "value": "Jim Gordon",
+    "share": 0.0303
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.1297
+   },
+   {
+    "value": "Tempranillo",
+    "share": 0.1234
+   },
+   {
+    "value": "Malbec",
+    "share": 0.0981
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0981
+   },
+   {
+    "value": "Pinot Noir",
+    "share": 0.0601
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 12433,
+    "taster": "Michael Schachner",
+    "country": "Argentina",
+    "variety": "Cabernet Sauvignon-Shiraz",
+    "text": "Charred, leathery aromas include popcorn and black fruits. This is angular and high in acidity, while the flavors run salty and rubbery, with black-fruit notes. A strained, lightly herbal finish taste"
+   },
+   {
+    "id": 13862,
+    "taster": "Michael Schachner",
+    "country": "Spain",
+    "variety": "Tempranillo",
+    "text": "Leathery aromas come with notes of tobacco, vanilla and raw red fruits. This feels hard and clampy, while flavors of stalky, herbal, roasted berry fruits finish briny and tough in feel."
+   },
+   {
+    "id": 11935,
+    "taster": "Michael Schachner",
+    "country": "Chile",
+    "variety": "Carmenère",
+    "text": "Wild berry and spice aromas are herbal. This is not that lively in feel, with herbal blue-fruit flavors of blackberry and juniper. This is more green on the finish, which is modestly structured."
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "aromas",
+    "stem": "aroma",
+    "support": 0.7437,
+    "synonym_of": []
+   },
+   {
+    "word": "berry",
+    "stem": "berri",
+    "support": 0.3956,
+    "synonym_of": []
+   },
+   {
+    "word": "finish",
+    "stem": "finish",
+    "support": 0.6234,
+    "synonym_of": []
+   },
+   {
+    "word": "black",
+    "stem": "black",
+    "support": 0.3987,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Michael Schachner",
+  "top_taster_share_t": 0.5909,
+  "top_country_t": "US",
+  "top_country_share_t": 0.3131,
+  "shade_center": 0.1962,
+  "top_taster_countries": 11,
+  "top_taster_countries_ge5pct": 3
+ },
+ {
+  "cluster": 29,
+  "cx": 6.418389320373535,
+  "cy": 13.101163864135742,
+  "n": 295,
+  "size_level": 2,
+  "name": "plum",
+  "display_name": "plum",
+  "type": "other",
+  "term": "plum",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.922,
+  "rep_support": 0.922,
+  "lift": 8.511,
+  "concentration": 0.0837,
+  "baseline_label": "plum-aromas-berry-finish",
+  "all4_frac": 0.3017,
+  "hatch_frac": 0.993,
+  "title_missing_share": 0.339,
+  "countries_top5": [
+   {
+    "value": "Spain",
+    "share": 0.2746
+   },
+   {
+    "value": "Chile",
+    "share": 0.1966
+   },
+   {
+    "value": "Argentina",
+    "share": 0.1864
+   },
+   {
+    "value": "US",
+    "share": 0.1492
+   },
+   {
+    "value": "Italy",
+    "share": 0.0644
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Michael Schachner",
+    "share": 0.7031
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.0677
+   },
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.0521
+   },
+   {
+    "value": "Lauren Buzzeo",
+    "share": 0.0365
+   },
+   {
+    "value": "Matt Kettmann",
+    "share": 0.0312
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.1119
+   },
+   {
+    "value": "Tempranillo",
+    "share": 0.1051
+   },
+   {
+    "value": "Malbec",
+    "share": 0.1017
+   },
+   {
+    "value": "Pinot Noir",
+    "share": 0.0847
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.0746
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 2664,
+    "taster": "Michael Schachner",
+    "country": "Uruguay",
+    "variety": "Tannat-Syrah",
+    "text": "Baked, earthy berry and herbal aromas turn murky and suggest animal as this breathes. A wiry, pulling palate with clipped acidity and hard tannins tastes of tart plum, tomato, herbs and grass. While t"
+   },
+   {
+    "id": 5555,
+    "taster": "Michael Schachner",
+    "country": "Chile",
+    "variety": "Pinot Noir",
+    "text": "Granular aromas of latex, plum and animal lead to a choppy piercing high-acid palate. Dilute flavors of generic berry fruits are candied on one hand and tart and weedy on the other."
+   },
+   {
+    "id": 13867,
+    "taster": "Michael Schachner",
+    "country": "Chile",
+    "variety": "Merlot",
+    "text": "Volatile aromas include pie cherry and red plum. In the mouth, this is choppy and aggressive. Herbal red-fruit flavors are woody but also green, while an herbal, oak-driven finish is brisk and edgy."
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "plum",
+    "stem": "plum",
+    "support": 0.922,
+    "synonym_of": []
+   },
+   {
+    "word": "aromas",
+    "stem": "aroma",
+    "support": 0.7763,
+    "synonym_of": []
+   },
+   {
+    "word": "berry",
+    "stem": "berri",
+    "support": 0.4068,
+    "synonym_of": []
+   },
+   {
+    "word": "finish",
+    "stem": "finish",
+    "support": 0.7153,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Michael Schachner",
+  "top_taster_share_t": 0.7031,
+  "top_country_t": "Spain",
+  "top_country_share_t": 0.2917,
+  "shade_center": 0.9623,
+  "top_taster_countries": 11,
+  "top_taster_countries_ge5pct": 3
+ },
+ {
+  "cluster": 30,
+  "cx": 5.6999711990356445,
+  "cy": 8.27566909790039,
+  "n": 552,
+  "size_level": 3,
+  "name": "apricot",
+  "display_name": "apricot",
+  "type": "other",
+  "term": "apricot",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.2065,
+  "rep_support": 0.2065,
+  "lift": 6.271,
+  "concentration": 0.1154,
+  "baseline_label": "wine-peach-honey-apricot",
+  "all4_frac": 0.0127,
+  "hatch_frac": 0.87,
+  "title_missing_share": 0.4257,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.4846
+   },
+   {
+    "value": "France",
+    "share": 0.1742
+   },
+   {
+    "value": "Italy",
+    "share": 0.0853
+   },
+   {
+    "value": "Austria",
+    "share": 0.0508
+   },
+   {
+    "value": "Germany",
+    "share": 0.0417
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.2368
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.1767
+   },
+   {
+    "value": "Jim Gordon",
+    "share": 0.1729
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0789
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.0752
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Chardonnay",
+    "share": 0.192
+   },
+   {
+    "value": "Riesling",
+    "share": 0.1322
+   },
+   {
+    "value": "Sauvignon Blanc",
+    "share": 0.1304
+   },
+   {
+    "value": "White Blend",
+    "share": 0.0616
+   },
+   {
+    "value": "Gewürztraminer",
+    "share": 0.0417
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 26805,
+    "taster": "Anna Lee C. Iijima",
+    "country": "Germany",
+    "variety": "Riesling",
+    "text": "Smoke and dusty mineral notes juxtapose ripe, sweet peach and apricot flavors in this fruity but complex wine. It's as savory as it is sweet, accented by spicy notes of saffron and bee pollen. The fin"
+   },
+   {
+    "id": 1186,
+    "taster": null,
+    "country": "Austria",
+    "variety": "White Blend",
+    "text": "Sweet and rich, but not as nuanced as Feiler-Artinger's more expensive Essenz bottling, this is still an excellent dessert wine. Dried apricot and pineapple flavors turn a bit caramelly on the finish."
+   },
+   {
+    "id": 5729,
+    "taster": "Sean P. Sullivan",
+    "country": "US",
+    "variety": "Riesling",
+    "text": "Coming in at 159g/L residual sugar, this wine is über-aromatic, with notes of dried apricot, pineapple, flowers, and honey, showing layer of complexity. Given the richness of the aromas, the palate is"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.9638,
+    "synonym_of": []
+   },
+   {
+    "word": "peach",
+    "stem": "peach",
+    "support": 0.3424,
+    "synonym_of": []
+   },
+   {
+    "word": "honey",
+    "stem": "honey",
+    "support": 0.25,
+    "synonym_of": []
+   },
+   {
+    "word": "apricot",
+    "stem": "apricot",
+    "support": 0.2065,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.2368,
+  "top_country_t": "US",
+  "top_country_share_t": 0.5526,
+  "shade_center": 0.2153,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 31,
+  "cx": 4.669518947601318,
+  "cy": 8.21043872833252,
+  "n": 628,
+  "size_level": 3,
+  "name": "crisp",
+  "display_name": "crisp",
+  "type": "other",
+  "term": "crisp",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.3296,
+  "rep_support": 0.3296,
+  "lift": 3.198,
+  "concentration": 0.0669,
+  "baseline_label": "wine-crisp-acidity-fruity",
+  "all4_frac": 0.0557,
+  "hatch_frac": 0.898,
+  "title_missing_share": 0.3901,
+  "countries_top5": [
+   {
+    "value": "France",
+    "share": 0.4331
+   },
+   {
+    "value": "US",
+    "share": 0.2818
+   },
+   {
+    "value": "Portugal",
+    "share": 0.1465
+   },
+   {
+    "value": "Italy",
+    "share": 0.0366
+   },
+   {
+    "value": "Austria",
+    "share": 0.035
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.7032
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.1124
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0605
+   },
+   {
+    "value": "Jim Gordon",
+    "share": 0.0432
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0259
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Chardonnay",
+    "share": 0.199
+   },
+   {
+    "value": "Sauvignon Blanc",
+    "share": 0.121
+   },
+   {
+    "value": "Portuguese White",
+    "share": 0.0748
+   },
+   {
+    "value": "Riesling",
+    "share": 0.0605
+   },
+   {
+    "value": "Rosé",
+    "share": 0.0541
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 25008,
+    "taster": null,
+    "country": "US",
+    "variety": "Syrah",
+    "text": "The most important aspect of this wine is acidity. Without it, it would be just another mushy, chocolate- and blackberry-flavored wine. With the crispness, it achieves real balance, and lets the palat"
+   },
+   {
+    "id": 3721,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Sauvignon Blanc",
+    "text": "A ripe currant- and lime-flavored wine, this is rounded and soft. This full-bodied wine fills the mouth but maintains its delicate crispness. There are good bright highlights of green fruits and fresh"
+   },
+   {
+    "id": 26547,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Chardonnay",
+    "text": "Fresh and brightly crisp, this is a light and fruity wine. Full of acidity, juicy apples and with a lemon zest texture, it is ready to drink."
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.9873,
+    "synonym_of": []
+   },
+   {
+    "word": "crisp",
+    "stem": "crisp",
+    "support": 0.3296,
+    "synonym_of": []
+   },
+   {
+    "word": "acidity",
+    "stem": "acid",
+    "support": 0.4968,
+    "synonym_of": []
+   },
+   {
+    "word": "fruity",
+    "stem": "fruiti",
+    "support": 0.2404,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.7032,
+  "top_country_t": "France",
+  "top_country_share_t": 0.5274,
+  "shade_center": 0.3659,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 32,
+  "cx": 2.79091739654541,
+  "cy": 9.410470008850098,
+  "n": 344,
+  "size_level": 2,
+  "name": "dense",
+  "display_name": "dense",
+  "type": "other",
+  "term": "dens",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.218,
+  "rep_support": 0.218,
+  "lift": 5.162,
+  "concentration": 0.0592,
+  "baseline_label": "black-wine-tannins-fruit",
+  "all4_frac": 0.3721,
+  "hatch_frac": 0.858,
+  "title_missing_share": 0.3081,
+  "countries_top5": [
+   {
+    "value": "France",
+    "share": 0.5669
+   },
+   {
+    "value": "Portugal",
+    "share": 0.2064
+   },
+   {
+    "value": "US",
+    "share": 0.1715
+   },
+   {
+    "value": "Italy",
+    "share": 0.0145
+   },
+   {
+    "value": "Australia",
+    "share": 0.0087
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.8502
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.0485
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0352
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0264
+   },
+   {
+    "value": "Jim Gordon",
+    "share": 0.0176
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.3488
+   },
+   {
+    "value": "Portuguese Red",
+    "share": 0.1599
+   },
+   {
+    "value": "Pinot Noir",
+    "share": 0.1076
+   },
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.064
+   },
+   {
+    "value": "Malbec",
+    "share": 0.0494
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 16921,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Malbec",
+    "text": "This is a dense, concentrated and oak-aged wine with delicious, juicy black fruits as well as elegant tannins and acidity. That makes for a wine that's balanced, developing well in its richness. Drink"
+   },
+   {
+    "id": 25974,
+    "taster": "Roger Voss",
+    "country": "Portugal",
+    "variety": "Portuguese Red",
+    "text": "Darkly rich, this is a smooth, sophisticated wine that packs a punch of tannin under all its opulent black fruit. From a single parcel of the La Rosa vineyard named for the intense heat there in summe"
+   },
+   {
+    "id": 22657,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Bordeaux-style Red Blend",
+    "text": "Dense, yes, but this is also a handsome wine that balances complex tannins with pure black currant fruits that shine. This biodynamic wine has a generous, full and rich feel, ripe with just a touch of"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "black",
+    "stem": "black",
+    "support": 0.7151,
+    "synonym_of": []
+   },
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.9564,
+    "synonym_of": []
+   },
+   {
+    "word": "tannins",
+    "stem": "tannin",
+    "support": 0.6512,
+    "synonym_of": []
+   },
+   {
+    "word": "fruit",
+    "stem": "fruit",
+    "support": 0.7267,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.8502,
+  "top_country_t": "France",
+  "top_country_share_t": 0.6167,
+  "shade_center": 0.2339,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 33,
+  "cx": 3.141650438308716,
+  "cy": 8.634459495544434,
+  "n": 158,
+  "size_level": 1,
+  "name": "wood",
+  "display_name": "wood",
+  "type": "other",
+  "term": "wood",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.2152,
+  "rep_support": 0.2152,
+  "lift": 4.228,
+  "concentration": 0.0223,
+  "baseline_label": "wine-drink-fruit-tannins",
+  "all4_frac": 0.3228,
+  "hatch_frac": 1.0,
+  "title_missing_share": 0.2658,
+  "countries_top5": [
+   {
+    "value": "France",
+    "share": 0.6899
+   },
+   {
+    "value": "Portugal",
+    "share": 0.1646
+   },
+   {
+    "value": "US",
+    "share": 0.1013
+   },
+   {
+    "value": "Austria",
+    "share": 0.0316
+   },
+   {
+    "value": "New Zealand",
+    "share": 0.0063
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.887
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0696
+   },
+   {
+    "value": "Jim Gordon",
+    "share": 0.0174
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0087
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.0087
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.2848
+   },
+   {
+    "value": "Pinot Noir",
+    "share": 0.2405
+   },
+   {
+    "value": "Portuguese Red",
+    "share": 0.1076
+   },
+   {
+    "value": "Gamay",
+    "share": 0.0759
+   },
+   {
+    "value": "Chardonnay",
+    "share": 0.0506
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 28280,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Bordeaux-style Red Blend",
+    "text": "The wine has too much wood. Tannins and spice as well as toast are present, but not enough fruit."
+   },
+   {
+    "id": 28004,
+    "taster": "Roger Voss",
+    "country": "Portugal",
+    "variety": "Portuguese Red",
+    "text": "This wine is all fruit, ripe and full in the mouth. Touches of wood aging have given an extra dimension to the berry fruits and bright acidity. It's ready to drink."
+   },
+   {
+    "id": 28546,
+    "taster": "Roger Voss",
+    "country": "Portugal",
+    "variety": "Portuguese Red",
+    "text": "New wood and vanilla show strongly over the red-berry fruits. This wine has attractive tannins and acidity, balanced to give a fruity while structured character. Produced by the cooperative of Vila Re"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.981,
+    "synonym_of": []
+   },
+   {
+    "word": "drink",
+    "stem": "drink",
+    "support": 0.5886,
+    "synonym_of": []
+   },
+   {
+    "word": "fruit",
+    "stem": "fruit",
+    "support": 0.7468,
+    "synonym_of": []
+   },
+   {
+    "word": "tannins",
+    "stem": "tannin",
+    "support": 0.5823,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.887,
+  "top_country_t": "France",
+  "top_country_share_t": 0.7304,
+  "shade_center": 0.2022,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 34,
+  "cx": 2.719015598297119,
+  "cy": 8.58179759979248,
+  "n": 188,
+  "size_level": 1,
+  "name": "age",
+  "display_name": "age",
+  "type": "other",
+  "term": "age",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.6543,
+  "rep_support": 0.6543,
+  "lift": 6.715,
+  "concentration": 0.0421,
+  "baseline_label": "age-wine-drink-wood",
+  "all4_frac": 0.0957,
+  "hatch_frac": 1.0,
+  "title_missing_share": 0.367,
+  "countries_top5": [
+   {
+    "value": "France",
+    "share": 0.6277
+   },
+   {
+    "value": "US",
+    "share": 0.1543
+   },
+   {
+    "value": "Portugal",
+    "share": 0.0957
+   },
+   {
+    "value": "Austria",
+    "share": 0.0372
+   },
+   {
+    "value": "Italy",
+    "share": 0.0213
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.8684
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0351
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0263
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.0175
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.0175
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.1968
+   },
+   {
+    "value": "Pinot Noir",
+    "share": 0.1596
+   },
+   {
+    "value": "Chardonnay",
+    "share": 0.0638
+   },
+   {
+    "value": "Gamay",
+    "share": 0.0585
+   },
+   {
+    "value": "Portuguese Red",
+    "share": 0.0585
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 10937,
+    "taster": null,
+    "country": "Portugal",
+    "variety": "Portuguese Red",
+    "text": "A warm, southern feeling wine, it has herbs, spice and rich tannins as well as a crisper feel of acidity. Fruity, full of black currant and red berry fruits, forward and ripe. It's not for aging."
+   },
+   {
+    "id": 676,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Pinot Noir",
+    "text": "With a fine balance between some rigorous tannins and a more generous black-fruit character, this is a wine both to appreciate now and to age. The wine is perfumed, with spice from the wood aging and "
+   },
+   {
+    "id": 13366,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Bordeaux-style Red Blend",
+    "text": "Spice and wood aromas show on this still-structured wine. It has fresh acidity, red berries and tight tannins that are still developing. The wine is light and fruity while also having enough structure"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "age",
+    "stem": "age",
+    "support": 0.6543,
+    "synonym_of": []
+   },
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.9255,
+    "synonym_of": []
+   },
+   {
+    "word": "drink",
+    "stem": "drink",
+    "support": 0.5532,
+    "synonym_of": []
+   },
+   {
+    "word": "wood",
+    "stem": "wood",
+    "support": 0.2234,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.8684,
+  "top_country_t": "France",
+  "top_country_share_t": 0.7895,
+  "shade_center": 0.6589,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 35,
+  "cx": 2.355299234390259,
+  "cy": 8.62846851348877,
+  "n": 273,
+  "size_level": 1,
+  "name": "years",
+  "display_name": "years",
+  "type": "other",
+  "term": "year",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.6777,
+  "rep_support": 0.6777,
+  "lift": 8.231,
+  "concentration": 0.0749,
+  "baseline_label": "age-years-wine-wood",
+  "all4_frac": 0.1209,
+  "hatch_frac": 0.956,
+  "title_missing_share": 0.4579,
+  "countries_top5": [
+   {
+    "value": "France",
+    "share": 0.4982
+   },
+   {
+    "value": "Portugal",
+    "share": 0.1905
+   },
+   {
+    "value": "US",
+    "share": 0.1575
+   },
+   {
+    "value": "Austria",
+    "share": 0.0586
+   },
+   {
+    "value": "Italy",
+    "share": 0.0293
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.8529
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0588
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0441
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.0221
+   },
+   {
+    "value": "Lauren Buzzeo",
+    "share": 0.0074
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Pinot Noir",
+    "share": 0.1905
+   },
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.1282
+   },
+   {
+    "value": "Portuguese Red",
+    "share": 0.0989
+   },
+   {
+    "value": "Chardonnay",
+    "share": 0.0916
+   },
+   {
+    "value": "Riesling",
+    "share": 0.0513
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 20508,
+    "taster": null,
+    "country": "Portugal",
+    "variety": "Portuguese Red",
+    "text": "A big, powerful wine that lives up to its Grande Reserva designation. With solid black fruits and equally solid, firm tannins, the wine is structured and rich at the same time. Expect this impressive "
+   },
+   {
+    "id": 25343,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Gamay",
+    "text": "Produced from vines that are up to 40 years old, this is a firmly structured wine. Concentration and dry tannins come from some firm extraction. The fruit though is ripe and juicy, showing red-berry f"
+   },
+   {
+    "id": 3824,
+    "taster": null,
+    "country": "US",
+    "variety": "Pinot Noir",
+    "text": "Too young now, a tight wine whose oak, acidity, alcohol and fruit are all over the place. The cherry, currant, cola, beef jerky and Asian spice flavors are quite intricate and delicious. There's a dry"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "age",
+    "stem": "age",
+    "support": 0.7216,
+    "synonym_of": []
+   },
+   {
+    "word": "years",
+    "stem": "year",
+    "support": 0.6777,
+    "synonym_of": []
+   },
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.967,
+    "synonym_of": []
+   },
+   {
+    "word": "wood",
+    "stem": "wood",
+    "support": 0.2418,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.8529,
+  "top_country_t": "France",
+  "top_country_share_t": 0.5809,
+  "shade_center": 0.7071,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 36,
+  "cx": 3.7451705932617188,
+  "cy": 8.732625961303711,
+  "n": 496,
+  "size_level": 3,
+  "name": "red",
+  "display_name": "red",
+  "type": "other",
+  "term": "red",
+  "confidence": "weak",
+  "nameless": false,
+  "support": 0.5665,
+  "rep_support": 0.5665,
+  "lift": 4.107,
+  "concentration": 0.0679,
+  "baseline_label": "red-wine-fruit-tannins",
+  "all4_frac": 0.1815,
+  "hatch_frac": 0.917,
+  "title_missing_share": 0.4335,
+  "countries_top5": [
+   {
+    "value": "France",
+    "share": 0.4718
+   },
+   {
+    "value": "US",
+    "share": 0.2621
+   },
+   {
+    "value": "Portugal",
+    "share": 0.1512
+   },
+   {
+    "value": "Italy",
+    "share": 0.0343
+   },
+   {
+    "value": "Austria",
+    "share": 0.0282
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Roger Voss",
+    "share": 0.7566
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.0899
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0749
+   },
+   {
+    "value": "Jim Gordon",
+    "share": 0.0225
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0225
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Pinot Noir",
+    "share": 0.1552
+   },
+   {
+    "value": "Bordeaux-style Red Blend",
+    "share": 0.1149
+   },
+   {
+    "value": "Rosé",
+    "share": 0.1109
+   },
+   {
+    "value": "Portuguese Red",
+    "share": 0.0887
+   },
+   {
+    "value": "Gamay",
+    "share": 0.0806
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 26166,
+    "taster": "Roger Voss",
+    "country": "France",
+    "variety": "Rosé",
+    "text": "Laced with really crisp fruits and red-currant flavors, this is a brightly fruity wine. Lively and with a tight texture, this is ready to drink."
+   },
+   {
+    "id": 293,
+    "taster": null,
+    "country": "US",
+    "variety": "Red Blend",
+    "text": "Marked by firm tannins and a deep, brooding character, this dry red wine has juicy, intense flavors of blackberries and black pepper. It's a rustic wine, but in the best sense of an honest country sip"
+   },
+   {
+    "id": 29208,
+    "taster": null,
+    "country": "US",
+    "variety": "Zinfandel",
+    "text": "Good, everyday red for those who like their Zins briary, brambly and rustic. It's a soul food wine, whose berry-cherry flavors are just short of of raisiny. Not without its faults, but easy and gulpab"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "red",
+    "stem": "red",
+    "support": 0.5685,
+    "synonym_of": []
+   },
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.9738,
+    "synonym_of": []
+   },
+   {
+    "word": "fruit",
+    "stem": "fruit",
+    "support": 0.6956,
+    "synonym_of": []
+   },
+   {
+    "word": "tannins",
+    "stem": "tannin",
+    "support": 0.4698,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Roger Voss",
+  "top_taster_share_t": 0.7566,
+  "top_country_t": "France",
+  "top_country_share_t": 0.5693,
+  "shade_center": 0.6232,
+  "top_taster_countries": 5,
+  "top_taster_countries_ge5pct": 2
+ },
+ {
+  "cluster": 37,
+  "cx": 4.616536617279053,
+  "cy": 9.681143760681152,
+  "n": 209,
+  "size_level": 1,
+  "name": "bodied",
+  "display_name": "",
+  "type": "other",
+  "term": "bodi",
+  "confidence": "weak",
+  "nameless": true,
+  "support": 0.2679,
+  "rep_support": 0.2679,
+  "lift": 2.737,
+  "concentration": 0.0191,
+  "baseline_label": "wine-aromas-flavors-bodied",
+  "all4_frac": 0.1722,
+  "hatch_frac": 0.627,
+  "title_missing_share": 0.4163,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.6699
+   },
+   {
+    "value": "Italy",
+    "share": 0.067
+   },
+   {
+    "value": "Spain",
+    "share": 0.0574
+   },
+   {
+    "value": "France",
+    "share": 0.0526
+   },
+   {
+    "value": "Australia",
+    "share": 0.0335
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Jim Gordon",
+    "share": 0.3761
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.156
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.1284
+   },
+   {
+    "value": "Joe Czerwinski",
+    "share": 0.0734
+   },
+   {
+    "value": "Paul Gregutt",
+    "share": 0.0734
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Pinot Noir",
+    "share": 0.1962
+   },
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.1196
+   },
+   {
+    "value": "Chardonnay",
+    "share": 0.0909
+   },
+   {
+    "value": "Syrah",
+    "share": 0.0574
+   },
+   {
+    "value": "Zinfandel",
+    "share": 0.0431
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 28030,
+    "taster": null,
+    "country": "Italy",
+    "variety": "Sangiovese",
+    "text": "This is a full-bodied, bracing tart-cherry bomb with very attractive cedar, tobacco and graphite accents. Though it has a creamy texture, the wine sports high acidity that keeps the fruit very bright "
+   },
+   {
+    "id": 1714,
+    "taster": "Joe Czerwinski",
+    "country": "New Zealand",
+    "variety": "Syrah",
+    "text": "This is a medium-bodied, oak-inflected wine. Initial aromas of sun-warmed lumber and vanilla give way with air to scents of cola, earth and mocha. The overall impression is savory, especially on the l"
+   },
+   {
+    "id": 21252,
+    "taster": "Joe Czerwinski",
+    "country": "France",
+    "variety": "Syrah",
+    "text": "Cracked pepper and black olive aromas give this wine a savory cast, and they're followed up on the palate by hints of charred meat. It's medium-bodied and supple, with a soft, slightly diffuse finish "
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.9713,
+    "synonym_of": []
+   },
+   {
+    "word": "aromas",
+    "stem": "aroma",
+    "support": 0.5598,
+    "synonym_of": []
+   },
+   {
+    "word": "flavors",
+    "stem": "flavor",
+    "support": 0.622,
+    "synonym_of": []
+   },
+   {
+    "word": "bodied",
+    "stem": "bodi",
+    "support": 0.2679,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Jim Gordon",
+  "top_taster_share_t": 0.3761,
+  "top_country_t": "US",
+  "top_country_share_t": 0.7798,
+  "shade_center": null,
+  "top_taster_countries": 1,
+  "top_taster_countries_ge5pct": 1
+ },
+ {
+  "cluster": 38,
+  "cx": 4.741752624511719,
+  "cy": 9.973572731018066,
+  "n": 701,
+  "size_level": 3,
+  "name": "black",
+  "display_name": "",
+  "type": "other",
+  "term": "black",
+  "confidence": "weak",
+  "nameless": true,
+  "support": 0.3595,
+  "rep_support": 0.3595,
+  "lift": 2.048,
+  "concentration": 0.0479,
+  "baseline_label": "wine-cherry-aromas-black",
+  "all4_frac": 0.0984,
+  "hatch_frac": 0.668,
+  "title_missing_share": 0.388,
+  "countries_top5": [
+   {
+    "value": "US",
+    "share": 0.525
+   },
+   {
+    "value": "Italy",
+    "share": 0.2011
+   },
+   {
+    "value": "Spain",
+    "share": 0.0585
+   },
+   {
+    "value": "France",
+    "share": 0.0456
+   },
+   {
+    "value": "Australia",
+    "share": 0.0328
+   }
+  ],
+  "tasters_top5_taster_present": [
+   {
+    "value": "Jim Gordon",
+    "share": 0.2461
+   },
+   {
+    "value": "Virginie Boone",
+    "share": 0.1788
+   },
+   {
+    "value": "Kerin O’Keefe",
+    "share": 0.1451
+   },
+   {
+    "value": "Sean P. Sullivan",
+    "share": 0.1036
+   },
+   {
+    "value": "Michael Schachner",
+    "share": 0.0803
+   }
+  ],
+  "varieties_top5": [
+   {
+    "value": "Pinot Noir",
+    "share": 0.1655
+   },
+   {
+    "value": "Cabernet Sauvignon",
+    "share": 0.107
+   },
+   {
+    "value": "Red Blend",
+    "share": 0.067
+   },
+   {
+    "value": "Syrah",
+    "share": 0.0571
+   },
+   {
+    "value": "Sangiovese",
+    "share": 0.0556
+   }
+  ],
+  "rep_term_reviews": [
+   {
+    "id": 3702,
+    "taster": null,
+    "country": "Italy",
+    "variety": "Sangiovese Grosso",
+    "text": "Aromas of blackberry, plum cake, leather, Indian spice, crushed stone, black pepper and teriyaki sauce. The extraction is incredibly dense, making this wine almost above food pairing (try it with aged"
+   },
+   {
+    "id": 23685,
+    "taster": "Kerin O’Keefe",
+    "country": "Italy",
+    "variety": "Red Blend",
+    "text": "Multifaceted aromas of dark cherry, leather, pressed violet, iron, dark spice and a balsamic note take shape on this intriguing red. Despite its age, the wine still shows freshness, power and finesse,"
+   },
+   {
+    "id": 3040,
+    "taster": null,
+    "country": "US",
+    "variety": "Grenache",
+    "text": "Cherries of every kind—red, black, jam, pie—are the essence of flavor here, along with red licorice, cola and sandalwood. It's a nice, structurally interesting and bone dry wine, with firm tannins and"
+   }
+  ],
+  "baseline_words": [
+   {
+    "word": "wine",
+    "stem": "wine",
+    "support": 0.9486,
+    "synonym_of": []
+   },
+   {
+    "word": "cherry",
+    "stem": "cherri",
+    "support": 0.4565,
+    "synonym_of": []
+   },
+   {
+    "word": "aromas",
+    "stem": "aroma",
+    "support": 0.4879,
+    "synonym_of": []
+   },
+   {
+    "word": "black",
+    "stem": "black",
+    "support": 0.3595,
+    "synonym_of": []
+   }
+  ],
+  "top_taster_t": "Jim Gordon",
+  "top_taster_share_t": 0.2461,
+  "top_country_t": "US",
+  "top_country_share_t": 0.6503,
+  "shade_center": null,
+  "top_taster_countries": 1,
+  "top_taster_countries_ge5pct": 1
+ }
+]

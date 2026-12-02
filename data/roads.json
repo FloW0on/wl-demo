@@ -1,0 +1,4636 @@
+[
+ {
+  "family": "red_fruit",
+  "color_key": "red_fruit",
+  "lift_min": 1.5,
+  "support_min": 0.3,
+  "branches": [
+   {
+    "from": 6,
+    "to": 27,
+    "samples": [
+     {
+      "x": 9.1259,
+      "y": 12.925,
+      "strength": 2.289,
+      "weak": false
+     },
+     {
+      "x": 8.9954,
+      "y": 13.0886,
+      "strength": 2.493,
+      "weak": false
+     },
+     {
+      "x": 8.8703,
+      "y": 13.2175,
+      "strength": 2.64,
+      "weak": false
+     },
+     {
+      "x": 8.7503,
+      "y": 13.3147,
+      "strength": 2.759,
+      "weak": false
+     },
+     {
+      "x": 8.6351,
+      "y": 13.3832,
+      "strength": 2.817,
+      "weak": false
+     },
+     {
+      "x": 8.5245,
+      "y": 13.426,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 8.4183,
+      "y": 13.446,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 8.3162,
+      "y": 13.4463,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 8.2179,
+      "y": 13.4298,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 8.1233,
+      "y": 13.3996,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 8.0321,
+      "y": 13.3585,
+      "strength": 3.006,
+      "weak": false
+     },
+     {
+      "x": 7.9439,
+      "y": 13.3095,
+      "strength": 2.81,
+      "weak": false
+     },
+     {
+      "x": 7.8587,
+      "y": 13.2557,
+      "strength": 2.68,
+      "weak": false
+     },
+     {
+      "x": 7.7762,
+      "y": 13.2,
+      "strength": 2.546,
+      "weak": false
+     },
+     {
+      "x": 7.696,
+      "y": 13.1454,
+      "strength": 2.546,
+      "weak": false
+     },
+     {
+      "x": 7.618,
+      "y": 13.0949,
+      "strength": 2.444,
+      "weak": false
+     },
+     {
+      "x": 7.5419,
+      "y": 13.0515,
+      "strength": 2.32,
+      "weak": false
+     },
+     {
+      "x": 7.4676,
+      "y": 13.0181,
+      "strength": 2.163,
+      "weak": false
+     },
+     {
+      "x": 7.3946,
+      "y": 12.9978,
+      "strength": 2.201,
+      "weak": false
+     },
+     {
+      "x": 7.3228,
+      "y": 12.9934,
+      "strength": 2.026,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.25,
+    "same_reviewer": null,
+    "from_top_term": "strawberry",
+    "to_top_term": "cherry",
+    "from_support": 0.5862,
+    "to_support": 0.5257,
+    "term_change": true,
+    "mid_min_strength": 2.546,
+    "dist2d": 1.804,
+    "dir": "backward",
+    "dir_from": 27,
+    "dir_to": 6,
+    "lift_diff": -0.225
+   },
+   {
+    "from": 7,
+    "to": 9,
+    "samples": [
+     {
+      "x": 5.2785,
+      "y": 15.1846,
+      "strength": 1.848,
+      "weak": false
+     },
+     {
+      "x": 5.1437,
+      "y": 15.2331,
+      "strength": 1.783,
+      "weak": false
+     },
+     {
+      "x": 4.9882,
+      "y": 15.2709,
+      "strength": 1.71,
+      "weak": false
+     },
+     {
+      "x": 4.8146,
+      "y": 15.2988,
+      "strength": 1.703,
+      "weak": false
+     },
+     {
+      "x": 4.6257,
+      "y": 15.3178,
+      "strength": 1.704,
+      "weak": false
+     },
+     {
+      "x": 4.4239,
+      "y": 15.3288,
+      "strength": 1.346,
+      "weak": false
+     },
+     {
+      "x": 4.212,
+      "y": 15.3327,
+      "strength": 1.157,
+      "weak": false
+     },
+     {
+      "x": 3.9925,
+      "y": 15.3304,
+      "strength": 1.07,
+      "weak": false
+     },
+     {
+      "x": 3.768,
+      "y": 15.323,
+      "strength": 1.092,
+      "weak": false
+     },
+     {
+      "x": 3.5411,
+      "y": 15.3113,
+      "strength": 1.252,
+      "weak": false
+     },
+     {
+      "x": 3.3146,
+      "y": 15.2962,
+      "strength": 1.43,
+      "weak": false
+     },
+     {
+      "x": 3.0909,
+      "y": 15.2787,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 2.8728,
+      "y": 15.2597,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 2.6627,
+      "y": 15.2402,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 2.4634,
+      "y": 15.221,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 2.2774,
+      "y": 15.2031,
+      "strength": 1.721,
+      "weak": false
+     },
+     {
+      "x": 2.1074,
+      "y": 15.1875,
+      "strength": 1.784,
+      "weak": false
+     },
+     {
+      "x": 1.956,
+      "y": 15.175,
+      "strength": 1.862,
+      "weak": false
+     },
+     {
+      "x": 1.8257,
+      "y": 15.1666,
+      "strength": 1.877,
+      "weak": false
+     },
+     {
+      "x": 1.7193,
+      "y": 15.1632,
+      "strength": 1.886,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.2,
+    "same_reviewer": null,
+    "from_top_term": "cherry",
+    "to_top_term": "cherry",
+    "from_support": 0.4489,
+    "to_support": 0.4731,
+    "term_change": false,
+    "mid_min_strength": 1.07,
+    "dist2d": 3.559,
+    "dir": "none",
+    "dir_from": null,
+    "dir_to": null,
+    "lift_diff": 0.09
+   },
+   {
+    "from": 7,
+    "to": 29,
+    "samples": [
+     {
+      "x": 5.2785,
+      "y": 15.1846,
+      "strength": 1.848,
+      "weak": false
+     },
+     {
+      "x": 5.3975,
+      "y": 15.1239,
+      "strength": 1.876,
+      "weak": false
+     },
+     {
+      "x": 5.5074,
+      "y": 15.0513,
+      "strength": 1.881,
+      "weak": false
+     },
+     {
+      "x": 5.6086,
+      "y": 14.9679,
+      "strength": 1.782,
+      "weak": false
+     },
+     {
+      "x": 5.7017,
+      "y": 14.8748,
+      "strength": 1.527,
+      "weak": false
+     },
+     {
+      "x": 5.787,
+      "y": 14.7732,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 5.865,
+      "y": 14.6642,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 5.9362,
+      "y": 14.549,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 6.0009,
+      "y": 14.4287,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 6.0597,
+      "y": 14.3046,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 6.113,
+      "y": 14.1776,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 6.1613,
+      "y": 14.0491,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 6.2049,
+      "y": 13.9201,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 6.2443,
+      "y": 13.7918,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 6.28,
+      "y": 13.6654,
+      "strength": 1.36,
+      "weak": false
+     },
+     {
+      "x": 6.3125,
+      "y": 13.5419,
+      "strength": 1.392,
+      "weak": false
+     },
+     {
+      "x": 6.3421,
+      "y": 13.4226,
+      "strength": 1.423,
+      "weak": false
+     },
+     {
+      "x": 6.3693,
+      "y": 13.3086,
+      "strength": 1.513,
+      "weak": false
+     },
+     {
+      "x": 6.3946,
+      "y": 13.2011,
+      "strength": 1.491,
+      "weak": false
+     },
+     {
+      "x": 6.4184,
+      "y": 13.1012,
+      "strength": 1.445,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.45,
+    "same_reviewer": null,
+    "from_top_term": "cherry",
+    "to_top_term": "cherry",
+    "from_support": 0.4489,
+    "to_support": 0.4237,
+    "term_change": false,
+    "mid_min_strength": 1.36,
+    "dist2d": 2.375,
+    "dir": "none",
+    "dir_from": null,
+    "dir_to": null,
+    "lift_diff": -0.094
+   },
+   {
+    "from": 10,
+    "to": 11,
+    "samples": [
+     {
+      "x": 12.3835,
+      "y": 6.0818,
+      "strength": 2.853,
+      "weak": false
+     },
+     {
+      "x": 12.4588,
+      "y": 5.8911,
+      "strength": 2.892,
+      "weak": false
+     },
+     {
+      "x": 12.517,
+      "y": 5.7283,
+      "strength": 2.832,
+      "weak": false
+     },
+     {
+      "x": 12.5597,
+      "y": 5.5911,
+      "strength": 2.891,
+      "weak": false
+     },
+     {
+      "x": 12.5883,
+      "y": 5.4773,
+      "strength": 2.882,
+      "weak": false
+     },
+     {
+      "x": 12.6043,
+      "y": 5.385,
+      "strength": 2.909,
+      "weak": false
+     },
+     {
+      "x": 12.6092,
+      "y": 5.3117,
+      "strength": 2.956,
+      "weak": false
+     },
+     {
+      "x": 12.6044,
+      "y": 5.2556,
+      "strength": 2.956,
+      "weak": false
+     },
+     {
+      "x": 12.5914,
+      "y": 5.2142,
+      "strength": 3.003,
+      "weak": false
+     },
+     {
+      "x": 12.5716,
+      "y": 5.1856,
+      "strength": 3.003,
+      "weak": false
+     },
+     {
+      "x": 12.5467,
+      "y": 5.1676,
+      "strength": 2.986,
+      "weak": false
+     },
+     {
+      "x": 12.5179,
+      "y": 5.1579,
+      "strength": 2.986,
+      "weak": false
+     },
+     {
+      "x": 12.4869,
+      "y": 5.1545,
+      "strength": 2.986,
+      "weak": false
+     },
+     {
+      "x": 12.455,
+      "y": 5.1552,
+      "strength": 2.986,
+      "weak": false
+     },
+     {
+      "x": 12.4237,
+      "y": 5.1578,
+      "strength": 2.953,
+      "weak": false
+     },
+     {
+      "x": 12.3946,
+      "y": 5.1602,
+      "strength": 2.953,
+      "weak": false
+     },
+     {
+      "x": 12.3691,
+      "y": 5.1602,
+      "strength": 2.953,
+      "weak": false
+     },
+     {
+      "x": 12.3486,
+      "y": 5.1557,
+      "strength": 2.953,
+      "weak": false
+     },
+     {
+      "x": 12.3347,
+      "y": 5.1445,
+      "strength": 2.907,
+      "weak": false
+     },
+     {
+      "x": 12.3287,
+      "y": 5.1244,
+      "strength": 2.907,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "cherry",
+    "to_top_term": "cherry",
+    "from_support": 0.7374,
+    "to_support": 0.7838,
+    "term_change": false,
+    "mid_min_strength": 2.909,
+    "dist2d": 0.959,
+    "dir": "forward",
+    "dir_from": 10,
+    "dir_to": 11,
+    "lift_diff": 0.172
+   },
+   {
+    "from": 24,
+    "to": 29,
+    "samples": [
+     {
+      "x": 6.1602,
+      "y": 11.5466,
+      "strength": 2.123,
+      "weak": false
+     },
+     {
+      "x": 6.1696,
+      "y": 11.591,
+      "strength": 2.123,
+      "weak": false
+     },
+     {
+      "x": 6.1835,
+      "y": 11.6421,
+      "strength": 2.091,
+      "weak": false
+     },
+     {
+      "x": 6.2012,
+      "y": 11.6995,
+      "strength": 2.091,
+      "weak": false
+     },
+     {
+      "x": 6.2221,
+      "y": 11.7626,
+      "strength": 2.024,
+      "weak": false
+     },
+     {
+      "x": 6.2454,
+      "y": 11.8311,
+      "strength": 2.061,
+      "weak": false
+     },
+     {
+      "x": 6.2704,
+      "y": 11.9046,
+      "strength": 1.996,
+      "weak": false
+     },
+     {
+      "x": 6.2963,
+      "y": 11.9824,
+      "strength": 1.886,
+      "weak": false
+     },
+     {
+      "x": 6.3225,
+      "y": 12.0643,
+      "strength": 1.714,
+      "weak": false
+     },
+     {
+      "x": 6.3481,
+      "y": 12.1497,
+      "strength": 1.819,
+      "weak": false
+     },
+     {
+      "x": 6.3726,
+      "y": 12.2383,
+      "strength": 1.626,
+      "weak": false
+     },
+     {
+      "x": 6.3951,
+      "y": 12.3295,
+      "strength": 1.429,
+      "weak": false
+     },
+     {
+      "x": 6.4149,
+      "y": 12.4229,
+      "strength": 1.273,
+      "weak": false
+     },
+     {
+      "x": 6.4314,
+      "y": 12.5181,
+      "strength": 1.18,
+      "weak": false
+     },
+     {
+      "x": 6.4437,
+      "y": 12.6146,
+      "strength": 1.153,
+      "weak": false
+     },
+     {
+      "x": 6.4512,
+      "y": 12.712,
+      "strength": 1.309,
+      "weak": false
+     },
+     {
+      "x": 6.4532,
+      "y": 12.8098,
+      "strength": 1.37,
+      "weak": false
+     },
+     {
+      "x": 6.4488,
+      "y": 12.9075,
+      "strength": 1.446,
+      "weak": false
+     },
+     {
+      "x": 6.4375,
+      "y": 13.0048,
+      "strength": 1.369,
+      "weak": false
+     },
+     {
+      "x": 6.4184,
+      "y": 13.1012,
+      "strength": 1.445,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "cherry",
+    "to_top_term": "cherry",
+    "from_support": 0.564,
+    "to_support": 0.4237,
+    "term_change": false,
+    "mid_min_strength": 1.153,
+    "dist2d": 1.576,
+    "dir": "backward",
+    "dir_from": 29,
+    "dir_to": 24,
+    "lift_diff": -0.522
+   },
+   {
+    "from": 27,
+    "to": 29,
+    "samples": [
+     {
+      "x": 7.3228,
+      "y": 12.9934,
+      "strength": 2.026,
+      "weak": false
+     },
+     {
+      "x": 7.2543,
+      "y": 12.9956,
+      "strength": 1.835,
+      "weak": false
+     },
+     {
+      "x": 7.1909,
+      "y": 12.9933,
+      "strength": 1.835,
+      "weak": false
+     },
+     {
+      "x": 7.1322,
+      "y": 12.9875,
+      "strength": 1.663,
+      "weak": false
+     },
+     {
+      "x": 7.0776,
+      "y": 12.9789,
+      "strength": 1.663,
+      "weak": false
+     },
+     {
+      "x": 7.0266,
+      "y": 12.9685,
+      "strength": 1.536,
+      "weak": false
+     },
+     {
+      "x": 6.9788,
+      "y": 12.9571,
+      "strength": 1.536,
+      "weak": false
+     },
+     {
+      "x": 6.9337,
+      "y": 12.9455,
+      "strength": 1.46,
+      "weak": false
+     },
+     {
+      "x": 6.8907,
+      "y": 12.9346,
+      "strength": 1.46,
+      "weak": false
+     },
+     {
+      "x": 6.8494,
+      "y": 12.9252,
+      "strength": 1.433,
+      "weak": false
+     },
+     {
+      "x": 6.8092,
+      "y": 12.9182,
+      "strength": 1.433,
+      "weak": false
+     },
+     {
+      "x": 6.7697,
+      "y": 12.9144,
+      "strength": 1.433,
+      "weak": false
+     },
+     {
+      "x": 6.7304,
+      "y": 12.9146,
+      "strength": 1.446,
+      "weak": false
+     },
+     {
+      "x": 6.6907,
+      "y": 12.9198,
+      "strength": 1.446,
+      "weak": false
+     },
+     {
+      "x": 6.6503,
+      "y": 12.9307,
+      "strength": 1.465,
+      "weak": false
+     },
+     {
+      "x": 6.6085,
+      "y": 12.9482,
+      "strength": 1.465,
+      "weak": false
+     },
+     {
+      "x": 6.5649,
+      "y": 12.9731,
+      "strength": 1.465,
+      "weak": false
+     },
+     {
+      "x": 6.5191,
+      "y": 13.0064,
+      "strength": 1.509,
+      "weak": false
+     },
+     {
+      "x": 6.4704,
+      "y": 13.0488,
+      "strength": 1.509,
+      "weak": false
+     },
+     {
+      "x": 6.4184,
+      "y": 13.1012,
+      "strength": 1.445,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "cherry",
+    "to_top_term": "cherry",
+    "from_support": 0.5257,
+    "to_support": 0.4237,
+    "term_change": false,
+    "mid_min_strength": 1.433,
+    "dist2d": 0.911,
+    "dir": "backward",
+    "dir_from": 29,
+    "dir_to": 27,
+    "lift_diff": -0.379
+   }
+  ]
+ },
+ {
+  "family": "black_fruit",
+  "color_key": "black_fruit",
+  "lift_min": 1.5,
+  "support_min": 0.3,
+  "branches": [
+   {
+    "from": 2,
+    "to": 8,
+    "samples": [
+     {
+      "x": 4.8062,
+      "y": 17.1188,
+      "strength": 1.555,
+      "weak": false
+     },
+     {
+      "x": 4.7801,
+      "y": 17.067,
+      "strength": 1.535,
+      "weak": false
+     },
+     {
+      "x": 4.7472,
+      "y": 17.0057,
+      "strength": 1.535,
+      "weak": false
+     },
+     {
+      "x": 4.7082,
+      "y": 16.9358,
+      "strength": 1.52,
+      "weak": false
+     },
+     {
+      "x": 4.664,
+      "y": 16.8582,
+      "strength": 1.522,
+      "weak": false
+     },
+     {
+      "x": 4.6155,
+      "y": 16.7736,
+      "strength": 1.632,
+      "weak": false
+     },
+     {
+      "x": 4.5636,
+      "y": 16.6829,
+      "strength": 1.852,
+      "weak": false
+     },
+     {
+      "x": 4.509,
+      "y": 16.5871,
+      "strength": 1.852,
+      "weak": false
+     },
+     {
+      "x": 4.4526,
+      "y": 16.4869,
+      "strength": 2.068,
+      "weak": false
+     },
+     {
+      "x": 4.3953,
+      "y": 16.3832,
+      "strength": 2.171,
+      "weak": false
+     },
+     {
+      "x": 4.3378,
+      "y": 16.2768,
+      "strength": 2.261,
+      "weak": false
+     },
+     {
+      "x": 4.2812,
+      "y": 16.1687,
+      "strength": 2.324,
+      "weak": false
+     },
+     {
+      "x": 4.2261,
+      "y": 16.0597,
+      "strength": 2.362,
+      "weak": false
+     },
+     {
+      "x": 4.1735,
+      "y": 15.9506,
+      "strength": 2.306,
+      "weak": false
+     },
+     {
+      "x": 4.1242,
+      "y": 15.8423,
+      "strength": 2.077,
+      "weak": false
+     },
+     {
+      "x": 4.0791,
+      "y": 15.7357,
+      "strength": 2.092,
+      "weak": false
+     },
+     {
+      "x": 4.0389,
+      "y": 15.6315,
+      "strength": 2.039,
+      "weak": false
+     },
+     {
+      "x": 4.0046,
+      "y": 15.5308,
+      "strength": 2.039,
+      "weak": false
+     },
+     {
+      "x": 3.977,
+      "y": 15.4343,
+      "strength": 2.023,
+      "weak": false
+     },
+     {
+      "x": 3.9569,
+      "y": 15.3428,
+      "strength": 1.941,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "blackberry",
+    "to_top_term": "blackberry",
+    "from_support": 0.495,
+    "to_support": 0.6032,
+    "term_change": false,
+    "mid_min_strength": 1.632,
+    "dist2d": 1.969,
+    "dir": "forward",
+    "dir_from": 2,
+    "dir_to": 8,
+    "lift_diff": 0.358
+   },
+   {
+    "from": 8,
+    "to": 12,
+    "samples": [
+     {
+      "x": 3.9569,
+      "y": 15.3428,
+      "strength": 1.941,
+      "weak": false
+     },
+     {
+      "x": 3.9413,
+      "y": 15.2534,
+      "strength": 1.918,
+      "weak": false
+     },
+     {
+      "x": 3.9266,
+      "y": 15.1628,
+      "strength": 1.892,
+      "weak": false
+     },
+     {
+      "x": 3.9132,
+      "y": 15.0713,
+      "strength": 1.86,
+      "weak": false
+     },
+     {
+      "x": 3.9015,
+      "y": 14.9791,
+      "strength": 1.812,
+      "weak": false
+     },
+     {
+      "x": 3.892,
+      "y": 14.8867,
+      "strength": 1.734,
+      "weak": false
+     },
+     {
+      "x": 3.8849,
+      "y": 14.7944,
+      "strength": 1.734,
+      "weak": false
+     },
+     {
+      "x": 3.8808,
+      "y": 14.7025,
+      "strength": 1.596,
+      "weak": false
+     },
+     {
+      "x": 3.8799,
+      "y": 14.6113,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 3.8827,
+      "y": 14.5211,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 3.8895,
+      "y": 14.4324,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 3.9008,
+      "y": 14.3454,
+      "strength": 1.2,
+      "weak": false
+     },
+     {
+      "x": 3.917,
+      "y": 14.2604,
+      "strength": 1.362,
+      "weak": false
+     },
+     {
+      "x": 3.9383,
+      "y": 14.1778,
+      "strength": 1.362,
+      "weak": false
+     },
+     {
+      "x": 3.9653,
+      "y": 14.098,
+      "strength": 1.557,
+      "weak": false
+     },
+     {
+      "x": 3.9983,
+      "y": 14.0212,
+      "strength": 1.603,
+      "weak": false
+     },
+     {
+      "x": 4.0376,
+      "y": 13.9477,
+      "strength": 1.634,
+      "weak": false
+     },
+     {
+      "x": 4.0838,
+      "y": 13.878,
+      "strength": 1.683,
+      "weak": false
+     },
+     {
+      "x": 4.1371,
+      "y": 13.8124,
+      "strength": 1.72,
+      "weak": false
+     },
+     {
+      "x": 4.1979,
+      "y": 13.7511,
+      "strength": 1.796,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.15,
+    "same_reviewer": null,
+    "from_top_term": "blackberry",
+    "to_top_term": "blackberry",
+    "from_support": 0.6032,
+    "to_support": 0.5707,
+    "term_change": false,
+    "mid_min_strength": 1.2,
+    "dist2d": 1.61,
+    "dir": "backward",
+    "dir_from": 12,
+    "dir_to": 8,
+    "lift_diff": -0.107
+   },
+   {
+    "from": 9,
+    "to": 15,
+    "samples": [
+     {
+      "x": 1.7193,
+      "y": 15.1632,
+      "strength": 1.602,
+      "weak": false
+     },
+     {
+      "x": 1.7405,
+      "y": 15.1288,
+      "strength": 1.602,
+      "weak": false
+     },
+     {
+      "x": 1.7634,
+      "y": 15.0865,
+      "strength": 1.562,
+      "weak": false
+     },
+     {
+      "x": 1.7882,
+      "y": 15.0373,
+      "strength": 1.562,
+      "weak": false
+     },
+     {
+      "x": 1.8149,
+      "y": 14.9818,
+      "strength": 1.514,
+      "weak": false
+     },
+     {
+      "x": 1.8436,
+      "y": 14.9212,
+      "strength": 1.514,
+      "weak": false
+     },
+     {
+      "x": 1.8743,
+      "y": 14.8562,
+      "strength": 1.483,
+      "weak": false
+     },
+     {
+      "x": 1.9071,
+      "y": 14.7877,
+      "strength": 1.435,
+      "weak": false
+     },
+     {
+      "x": 1.9421,
+      "y": 14.7167,
+      "strength": 1.435,
+      "weak": false
+     },
+     {
+      "x": 1.9794,
+      "y": 14.6439,
+      "strength": 1.395,
+      "weak": false
+     },
+     {
+      "x": 2.019,
+      "y": 14.5704,
+      "strength": 1.334,
+      "weak": false
+     },
+     {
+      "x": 2.061,
+      "y": 14.4969,
+      "strength": 1.334,
+      "weak": false
+     },
+     {
+      "x": 2.1055,
+      "y": 14.4244,
+      "strength": 1.326,
+      "weak": false
+     },
+     {
+      "x": 2.1525,
+      "y": 14.3537,
+      "strength": 1.356,
+      "weak": false
+     },
+     {
+      "x": 2.2021,
+      "y": 14.2857,
+      "strength": 1.356,
+      "weak": false
+     },
+     {
+      "x": 2.2544,
+      "y": 14.2214,
+      "strength": 1.424,
+      "weak": false
+     },
+     {
+      "x": 2.3095,
+      "y": 14.1615,
+      "strength": 1.491,
+      "weak": false
+     },
+     {
+      "x": 2.3673,
+      "y": 14.1071,
+      "strength": 1.531,
+      "weak": false
+     },
+     {
+      "x": 2.4281,
+      "y": 14.0589,
+      "strength": 1.613,
+      "weak": false
+     },
+     {
+      "x": 2.4918,
+      "y": 14.0179,
+      "strength": 1.684,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "black cherry",
+    "to_top_term": "blackberry",
+    "from_support": 0.4759,
+    "to_support": 0.535,
+    "term_change": true,
+    "mid_min_strength": 1.326,
+    "dist2d": 1.382,
+    "dir": "forward",
+    "dir_from": 9,
+    "dir_to": 15,
+    "lift_diff": 0.196
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "samples": [
+     {
+      "x": 4.1979,
+      "y": 13.7511,
+      "strength": 1.796,
+      "weak": false
+     },
+     {
+      "x": 4.1529,
+      "y": 13.7201,
+      "strength": 1.762,
+      "weak": false
+     },
+     {
+      "x": 4.0957,
+      "y": 13.6965,
+      "strength": 1.762,
+      "weak": false
+     },
+     {
+      "x": 4.0277,
+      "y": 13.6799,
+      "strength": 1.687,
+      "weak": false
+     },
+     {
+      "x": 3.9502,
+      "y": 13.6699,
+      "strength": 1.64,
+      "weak": false
+     },
+     {
+      "x": 3.8642,
+      "y": 13.6661,
+      "strength": 1.64,
+      "weak": false
+     },
+     {
+      "x": 3.7712,
+      "y": 13.668,
+      "strength": 1.629,
+      "weak": false
+     },
+     {
+      "x": 3.6724,
+      "y": 13.6751,
+      "strength": 1.685,
+      "weak": false
+     },
+     {
+      "x": 3.569,
+      "y": 13.6872,
+      "strength": 1.838,
+      "weak": false
+     },
+     {
+      "x": 3.4624,
+      "y": 13.7036,
+      "strength": 2.027,
+      "weak": false
+     },
+     {
+      "x": 3.3537,
+      "y": 13.7241,
+      "strength": 2.16,
+      "weak": false
+     },
+     {
+      "x": 3.2442,
+      "y": 13.7482,
+      "strength": 2.1,
+      "weak": false
+     },
+     {
+      "x": 3.1352,
+      "y": 13.7754,
+      "strength": 2.206,
+      "weak": false
+     },
+     {
+      "x": 3.028,
+      "y": 13.8053,
+      "strength": 2.239,
+      "weak": false
+     },
+     {
+      "x": 2.9238,
+      "y": 13.8375,
+      "strength": 2.248,
+      "weak": false
+     },
+     {
+      "x": 2.8238,
+      "y": 13.8715,
+      "strength": 2.137,
+      "weak": false
+     },
+     {
+      "x": 2.7294,
+      "y": 13.907,
+      "strength": 2.137,
+      "weak": false
+     },
+     {
+      "x": 2.6417,
+      "y": 13.9435,
+      "strength": 2.026,
+      "weak": false
+     },
+     {
+      "x": 2.5621,
+      "y": 13.9806,
+      "strength": 1.807,
+      "weak": false
+     },
+     {
+      "x": 2.4918,
+      "y": 14.0179,
+      "strength": 1.684,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "blackberry",
+    "to_top_term": "blackberry",
+    "from_support": 0.5707,
+    "to_support": 0.535,
+    "term_change": false,
+    "mid_min_strength": 1.629,
+    "dist2d": 1.727,
+    "dir": "backward",
+    "dir_from": 15,
+    "dir_to": 12,
+    "lift_diff": -0.118
+   },
+   {
+    "from": 12,
+    "to": 29,
+    "samples": [
+     {
+      "x": 4.1979,
+      "y": 13.7511,
+      "strength": 1.796,
+      "weak": false
+     },
+     {
+      "x": 4.2698,
+      "y": 13.6939,
+      "strength": 1.862,
+      "weak": false
+     },
+     {
+      "x": 4.3548,
+      "y": 13.6403,
+      "strength": 1.979,
+      "weak": false
+     },
+     {
+      "x": 4.4515,
+      "y": 13.59,
+      "strength": 2.189,
+      "weak": false
+     },
+     {
+      "x": 4.5585,
+      "y": 13.543,
+      "strength": 2.283,
+      "weak": false
+     },
+     {
+      "x": 4.6744,
+      "y": 13.4989,
+      "strength": 2.374,
+      "weak": false
+     },
+     {
+      "x": 4.7977,
+      "y": 13.4577,
+      "strength": 1.896,
+      "weak": false
+     },
+     {
+      "x": 4.9269,
+      "y": 13.4192,
+      "strength": 1.821,
+      "weak": false
+     },
+     {
+      "x": 5.0607,
+      "y": 13.3831,
+      "strength": 1.879,
+      "weak": false
+     },
+     {
+      "x": 5.1976,
+      "y": 13.3494,
+      "strength": 2.089,
+      "weak": false
+     },
+     {
+      "x": 5.3361,
+      "y": 13.3178,
+      "strength": 2.722,
+      "weak": false
+     },
+     {
+      "x": 5.4747,
+      "y": 13.2882,
+      "strength": 2.785,
+      "weak": false
+     },
+     {
+      "x": 5.6122,
+      "y": 13.2604,
+      "strength": 2.797,
+      "weak": false
+     },
+     {
+      "x": 5.7469,
+      "y": 13.2342,
+      "strength": 2.77,
+      "weak": false
+     },
+     {
+      "x": 5.8776,
+      "y": 13.2094,
+      "strength": 2.889,
+      "weak": false
+     },
+     {
+      "x": 6.0026,
+      "y": 13.1859,
+      "strength": 2.962,
+      "weak": false
+     },
+     {
+      "x": 6.1207,
+      "y": 13.1635,
+      "strength": 3.044,
+      "weak": false
+     },
+     {
+      "x": 6.2303,
+      "y": 13.1421,
+      "strength": 3.105,
+      "weak": false
+     },
+     {
+      "x": 6.33,
+      "y": 13.1213,
+      "strength": 3.14,
+      "weak": false
+     },
+     {
+      "x": 6.4184,
+      "y": 13.1012,
+      "strength": 3.063,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": "Michael Schachner",
+    "from_top_term": "blackberry",
+    "to_top_term": "plum",
+    "from_support": 0.5707,
+    "to_support": 0.9458,
+    "term_change": true,
+    "mid_min_strength": 1.821,
+    "dist2d": 2.314,
+    "dir": "forward",
+    "dir_from": 12,
+    "dir_to": 29,
+    "lift_diff": 1.241
+   },
+   {
+    "from": 15,
+    "to": 17,
+    "samples": [
+     {
+      "x": 2.4918,
+      "y": 14.0179,
+      "strength": 1.684,
+      "weak": false
+     },
+     {
+      "x": 2.505,
+      "y": 13.954,
+      "strength": 1.684,
+      "weak": false
+     },
+     {
+      "x": 2.5122,
+      "y": 13.8876,
+      "strength": 1.754,
+      "weak": false
+     },
+     {
+      "x": 2.5142,
+      "y": 13.8192,
+      "strength": 1.822,
+      "weak": false
+     },
+     {
+      "x": 2.5115,
+      "y": 13.7491,
+      "strength": 1.822,
+      "weak": false
+     },
+     {
+      "x": 2.5047,
+      "y": 13.6777,
+      "strength": 1.883,
+      "weak": false
+     },
+     {
+      "x": 2.4946,
+      "y": 13.6055,
+      "strength": 1.93,
+      "weak": false
+     },
+     {
+      "x": 2.4818,
+      "y": 13.533,
+      "strength": 1.93,
+      "weak": false
+     },
+     {
+      "x": 2.4667,
+      "y": 13.4605,
+      "strength": 1.95,
+      "weak": false
+     },
+     {
+      "x": 2.4502,
+      "y": 13.3885,
+      "strength": 1.939,
+      "weak": false
+     },
+     {
+      "x": 2.4327,
+      "y": 13.3175,
+      "strength": 1.926,
+      "weak": false
+     },
+     {
+      "x": 2.415,
+      "y": 13.2478,
+      "strength": 1.926,
+      "weak": false
+     },
+     {
+      "x": 2.3976,
+      "y": 13.1799,
+      "strength": 2.003,
+      "weak": false
+     },
+     {
+      "x": 2.3813,
+      "y": 13.1142,
+      "strength": 2.003,
+      "weak": false
+     },
+     {
+      "x": 2.3665,
+      "y": 13.0511,
+      "strength": 2.1,
+      "weak": false
+     },
+     {
+      "x": 2.3539,
+      "y": 12.9911,
+      "strength": 2.229,
+      "weak": false
+     },
+     {
+      "x": 2.3443,
+      "y": 12.9346,
+      "strength": 2.229,
+      "weak": false
+     },
+     {
+      "x": 2.3381,
+      "y": 12.8821,
+      "strength": 2.36,
+      "weak": false
+     },
+     {
+      "x": 2.336,
+      "y": 12.834,
+      "strength": 2.36,
+      "weak": false
+     },
+     {
+      "x": 2.3387,
+      "y": 12.7906,
+      "strength": 2.48,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "blackberry",
+    "to_top_term": "blackberry",
+    "from_support": 0.535,
+    "to_support": 0.7089,
+    "term_change": false,
+    "mid_min_strength": 1.883,
+    "dist2d": 1.237,
+    "dir": "forward",
+    "dir_from": 15,
+    "dir_to": 17,
+    "lift_diff": 0.575
+   },
+   {
+    "from": 16,
+    "to": 17,
+    "samples": [
+     {
+      "x": 2.6908,
+      "y": 12.467,
+      "strength": 2.598,
+      "weak": false
+     },
+     {
+      "x": 2.6695,
+      "y": 12.5252,
+      "strength": 2.586,
+      "weak": false
+     },
+     {
+      "x": 2.6475,
+      "y": 12.5722,
+      "strength": 2.586,
+      "weak": false
+     },
+     {
+      "x": 2.625,
+      "y": 12.6091,
+      "strength": 2.546,
+      "weak": false
+     },
+     {
+      "x": 2.6021,
+      "y": 12.6371,
+      "strength": 2.564,
+      "weak": false
+     },
+     {
+      "x": 2.579,
+      "y": 12.6573,
+      "strength": 2.564,
+      "weak": false
+     },
+     {
+      "x": 2.5559,
+      "y": 12.671,
+      "strength": 2.564,
+      "weak": false
+     },
+     {
+      "x": 2.533,
+      "y": 12.6794,
+      "strength": 2.564,
+      "weak": false
+     },
+     {
+      "x": 2.5105,
+      "y": 12.6835,
+      "strength": 2.577,
+      "weak": false
+     },
+     {
+      "x": 2.4884,
+      "y": 12.6847,
+      "strength": 2.577,
+      "weak": false
+     },
+     {
+      "x": 2.4672,
+      "y": 12.684,
+      "strength": 2.577,
+      "weak": false
+     },
+     {
+      "x": 2.4468,
+      "y": 12.6827,
+      "strength": 2.577,
+      "weak": false
+     },
+     {
+      "x": 2.4275,
+      "y": 12.6819,
+      "strength": 2.577,
+      "weak": false
+     },
+     {
+      "x": 2.4095,
+      "y": 12.6828,
+      "strength": 2.573,
+      "weak": false
+     },
+     {
+      "x": 2.393,
+      "y": 12.6867,
+      "strength": 2.573,
+      "weak": false
+     },
+     {
+      "x": 2.3781,
+      "y": 12.6946,
+      "strength": 2.48,
+      "weak": false
+     },
+     {
+      "x": 2.3651,
+      "y": 12.7078,
+      "strength": 2.48,
+      "weak": false
+     },
+     {
+      "x": 2.354,
+      "y": 12.7274,
+      "strength": 2.48,
+      "weak": false
+     },
+     {
+      "x": 2.3451,
+      "y": 12.7546,
+      "strength": 2.48,
+      "weak": false
+     },
+     {
+      "x": 2.3387,
+      "y": 12.7906,
+      "strength": 2.48,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "blackberry",
+    "to_top_term": "blackberry",
+    "from_support": 0.7587,
+    "to_support": 0.7089,
+    "term_change": false,
+    "mid_min_strength": 2.564,
+    "dist2d": 0.478,
+    "dir": "backward",
+    "dir_from": 17,
+    "dir_to": 16,
+    "lift_diff": -0.165
+   },
+   {
+    "from": 16,
+    "to": 18,
+    "samples": [
+     {
+      "x": 2.6908,
+      "y": 12.467,
+      "strength": 2.598,
+      "weak": false
+     },
+     {
+      "x": 2.7128,
+      "y": 12.3964,
+      "strength": 2.598,
+      "weak": false
+     },
+     {
+      "x": 2.7372,
+      "y": 12.3138,
+      "strength": 2.617,
+      "weak": false
+     },
+     {
+      "x": 2.7634,
+      "y": 12.2206,
+      "strength": 2.602,
+      "weak": false
+     },
+     {
+      "x": 2.7911,
+      "y": 12.1182,
+      "strength": 2.571,
+      "weak": false
+     },
+     {
+      "x": 2.8199,
+      "y": 12.0077,
+      "strength": 2.517,
+      "weak": false
+     },
+     {
+      "x": 2.8495,
+      "y": 11.8905,
+      "strength": 2.395,
+      "weak": false
+     },
+     {
+      "x": 2.8794,
+      "y": 11.7679,
+      "strength": 2.235,
+      "weak": false
+     },
+     {
+      "x": 2.9094,
+      "y": 11.6412,
+      "strength": 2.089,
+      "weak": false
+     },
+     {
+      "x": 2.9389,
+      "y": 11.5117,
+      "strength": 1.938,
+      "weak": false
+     },
+     {
+      "x": 2.9677,
+      "y": 11.3807,
+      "strength": 1.815,
+      "weak": false
+     },
+     {
+      "x": 2.9953,
+      "y": 11.2495,
+      "strength": 1.718,
+      "weak": false
+     },
+     {
+      "x": 3.0214,
+      "y": 11.1194,
+      "strength": 1.668,
+      "weak": false
+     },
+     {
+      "x": 3.0456,
+      "y": 10.9917,
+      "strength": 1.851,
+      "weak": false
+     },
+     {
+      "x": 3.0676,
+      "y": 10.8677,
+      "strength": 2.076,
+      "weak": false
+     },
+     {
+      "x": 3.0868,
+      "y": 10.7487,
+      "strength": 2.283,
+      "weak": false
+     },
+     {
+      "x": 3.103,
+      "y": 10.636,
+      "strength": 2.392,
+      "weak": false
+     },
+     {
+      "x": 3.1159,
+      "y": 10.5309,
+      "strength": 2.39,
+      "weak": false
+     },
+     {
+      "x": 3.1249,
+      "y": 10.4347,
+      "strength": 2.308,
+      "weak": false
+     },
+     {
+      "x": 3.1297,
+      "y": 10.3488,
+      "strength": 2.185,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "blackberry",
+    "to_top_term": "blackberry",
+    "from_support": 0.7587,
+    "to_support": 0.6632,
+    "term_change": false,
+    "mid_min_strength": 1.668,
+    "dist2d": 2.163,
+    "dir": "backward",
+    "dir_from": 18,
+    "dir_to": 16,
+    "lift_diff": -0.316
+   },
+   {
+    "from": 18,
+    "to": 32,
+    "samples": [
+     {
+      "x": 3.1297,
+      "y": 10.3488,
+      "strength": 2.185,
+      "weak": false
+     },
+     {
+      "x": 3.0814,
+      "y": 10.3292,
+      "strength": 2.185,
+      "weak": false
+     },
+     {
+      "x": 3.0387,
+      "y": 10.3007,
+      "strength": 2.185,
+      "weak": false
+     },
+     {
+      "x": 3.0014,
+      "y": 10.2643,
+      "strength": 2.09,
+      "weak": false
+     },
+     {
+      "x": 2.9689,
+      "y": 10.221,
+      "strength": 2.09,
+      "weak": false
+     },
+     {
+      "x": 2.941,
+      "y": 10.1717,
+      "strength": 2.09,
+      "weak": false
+     },
+     {
+      "x": 2.9171,
+      "y": 10.1175,
+      "strength": 2.092,
+      "weak": false
+     },
+     {
+      "x": 2.8968,
+      "y": 10.0594,
+      "strength": 2.173,
+      "weak": false
+     },
+     {
+      "x": 2.8798,
+      "y": 9.9982,
+      "strength": 2.173,
+      "weak": false
+     },
+     {
+      "x": 2.8657,
+      "y": 9.9351,
+      "strength": 2.275,
+      "weak": false
+     },
+     {
+      "x": 2.854,
+      "y": 9.8709,
+      "strength": 2.275,
+      "weak": false
+     },
+     {
+      "x": 2.8443,
+      "y": 9.8067,
+      "strength": 2.314,
+      "weak": false
+     },
+     {
+      "x": 2.8363,
+      "y": 9.7435,
+      "strength": 2.246,
+      "weak": false
+     },
+     {
+      "x": 2.8294,
+      "y": 9.6822,
+      "strength": 2.246,
+      "weak": false
+     },
+     {
+      "x": 2.8234,
+      "y": 9.6239,
+      "strength": 2.155,
+      "weak": false
+     },
+     {
+      "x": 2.8177,
+      "y": 9.5694,
+      "strength": 2.155,
+      "weak": false
+     },
+     {
+      "x": 2.8121,
+      "y": 9.5199,
+      "strength": 1.934,
+      "weak": false
+     },
+     {
+      "x": 2.806,
+      "y": 9.4762,
+      "strength": 1.934,
+      "weak": false
+     },
+     {
+      "x": 2.7991,
+      "y": 9.4394,
+      "strength": 1.934,
+      "weak": false
+     },
+     {
+      "x": 2.7909,
+      "y": 9.4105,
+      "strength": 1.697,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": "Roger Voss",
+    "from_top_term": "blackberry",
+    "to_top_term": "black currant",
+    "from_support": 0.6632,
+    "to_support": 0.5436,
+    "term_change": true,
+    "mid_min_strength": 2.09,
+    "dist2d": 0.998,
+    "dir": "backward",
+    "dir_from": 32,
+    "dir_to": 18,
+    "lift_diff": -0.396
+   },
+   {
+    "from": 18,
+    "to": 38,
+    "samples": [
+     {
+      "x": 3.1297,
+      "y": 10.3488,
+      "strength": 2.185,
+      "weak": false
+     },
+     {
+      "x": 3.1866,
+      "y": 10.3596,
+      "strength": 2.193,
+      "weak": false
+     },
+     {
+      "x": 3.2537,
+      "y": 10.3628,
+      "strength": 2.186,
+      "weak": false
+     },
+     {
+      "x": 3.3299,
+      "y": 10.3591,
+      "strength": 2.186,
+      "weak": false
+     },
+     {
+      "x": 3.4138,
+      "y": 10.3494,
+      "strength": 2.163,
+      "weak": false
+     },
+     {
+      "x": 3.5041,
+      "y": 10.3343,
+      "strength": 2.127,
+      "weak": false
+     },
+     {
+      "x": 3.5997,
+      "y": 10.3146,
+      "strength": 2.089,
+      "weak": false
+     },
+     {
+      "x": 3.6992,
+      "y": 10.291,
+      "strength": 2.059,
+      "weak": false
+     },
+     {
+      "x": 3.8014,
+      "y": 10.2642,
+      "strength": 1.936,
+      "weak": false
+     },
+     {
+      "x": 3.905,
+      "y": 10.2351,
+      "strength": 1.911,
+      "weak": false
+     },
+     {
+      "x": 4.0087,
+      "y": 10.2042,
+      "strength": 1.863,
+      "weak": false
+     },
+     {
+      "x": 4.1114,
+      "y": 10.1725,
+      "strength": 1.797,
+      "weak": false
+     },
+     {
+      "x": 4.2117,
+      "y": 10.1405,
+      "strength": 1.715,
+      "weak": false
+     },
+     {
+      "x": 4.3084,
+      "y": 10.1091,
+      "strength": 1.659,
+      "weak": false
+     },
+     {
+      "x": 4.4002,
+      "y": 10.079,
+      "strength": 1.626,
+      "weak": false
+     },
+     {
+      "x": 4.4859,
+      "y": 10.0509,
+      "strength": 1.534,
+      "weak": false
+     },
+     {
+      "x": 4.5641,
+      "y": 10.0256,
+      "strength": 1.534,
+      "weak": false
+     },
+     {
+      "x": 4.6337,
+      "y": 10.0038,
+      "strength": 1.533,
+      "weak": false
+     },
+     {
+      "x": 4.6933,
+      "y": 9.9862,
+      "strength": 1.545,
+      "weak": false
+     },
+     {
+      "x": 4.7418,
+      "y": 9.9736,
+      "strength": 1.545,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "blackberry",
+    "to_top_term": "plum",
+    "from_support": 0.6632,
+    "to_support": 0.4579,
+    "term_change": true,
+    "mid_min_strength": 1.626,
+    "dist2d": 1.655,
+    "dir": "backward",
+    "dir_from": 38,
+    "dir_to": 18,
+    "lift_diff": -0.68
+   },
+   {
+    "from": 27,
+    "to": 29,
+    "samples": [
+     {
+      "x": 7.3228,
+      "y": 12.9934,
+      "strength": 1.526,
+      "weak": false
+     },
+     {
+      "x": 7.2955,
+      "y": 12.9974,
+      "strength": 1.526,
+      "weak": false
+     },
+     {
+      "x": 7.2616,
+      "y": 13.0036,
+      "strength": 1.736,
+      "weak": false
+     },
+     {
+      "x": 7.222,
+      "y": 13.0116,
+      "strength": 1.805,
+      "weak": false
+     },
+     {
+      "x": 7.1773,
+      "y": 13.021,
+      "strength": 1.805,
+      "weak": false
+     },
+     {
+      "x": 7.1283,
+      "y": 13.0315,
+      "strength": 2.06,
+      "weak": false
+     },
+     {
+      "x": 7.0759,
+      "y": 13.0428,
+      "strength": 2.06,
+      "weak": false
+     },
+     {
+      "x": 7.0206,
+      "y": 13.0545,
+      "strength": 2.332,
+      "weak": false
+     },
+     {
+      "x": 6.9634,
+      "y": 13.0663,
+      "strength": 2.332,
+      "weak": false
+     },
+     {
+      "x": 6.9049,
+      "y": 13.0778,
+      "strength": 2.596,
+      "weak": false
+     },
+     {
+      "x": 6.846,
+      "y": 13.0887,
+      "strength": 2.814,
+      "weak": false
+     },
+     {
+      "x": 6.7873,
+      "y": 13.0985,
+      "strength": 2.814,
+      "weak": false
+     },
+     {
+      "x": 6.7296,
+      "y": 13.1071,
+      "strength": 2.958,
+      "weak": false
+     },
+     {
+      "x": 6.6737,
+      "y": 13.114,
+      "strength": 3.073,
+      "weak": false
+     },
+     {
+      "x": 6.6204,
+      "y": 13.1189,
+      "strength": 3.136,
+      "weak": false
+     },
+     {
+      "x": 6.5704,
+      "y": 13.1215,
+      "strength": 3.136,
+      "weak": false
+     },
+     {
+      "x": 6.5244,
+      "y": 13.1213,
+      "strength": 3.157,
+      "weak": false
+     },
+     {
+      "x": 6.4832,
+      "y": 13.1181,
+      "strength": 3.157,
+      "weak": false
+     },
+     {
+      "x": 6.4476,
+      "y": 13.1115,
+      "strength": 3.157,
+      "weak": false
+     },
+     {
+      "x": 6.4184,
+      "y": 13.1012,
+      "strength": 3.063,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "black cherry",
+    "to_top_term": "plum",
+    "from_support": 0.4991,
+    "to_support": 0.9458,
+    "term_change": true,
+    "mid_min_strength": 2.06,
+    "dist2d": 0.911,
+    "dir": "forward",
+    "dir_from": 27,
+    "dir_to": 29,
+    "lift_diff": 1.478
+   },
+   {
+    "from": 28,
+    "to": 29,
+    "samples": [
+     {
+      "x": 6.3408,
+      "y": 12.5246,
+      "strength": 1.757,
+      "weak": false
+     },
+     {
+      "x": 6.342,
+      "y": 12.5422,
+      "strength": 1.757,
+      "weak": false
+     },
+     {
+      "x": 6.3416,
+      "y": 12.5644,
+      "strength": 1.757,
+      "weak": false
+     },
+     {
+      "x": 6.34,
+      "y": 12.5906,
+      "strength": 1.964,
+      "weak": false
+     },
+     {
+      "x": 6.3376,
+      "y": 12.6201,
+      "strength": 1.964,
+      "weak": false
+     },
+     {
+      "x": 6.3346,
+      "y": 12.6526,
+      "strength": 1.964,
+      "weak": false
+     },
+     {
+      "x": 6.3314,
+      "y": 12.6874,
+      "strength": 1.964,
+      "weak": false
+     },
+     {
+      "x": 6.3282,
+      "y": 12.724,
+      "strength": 2.254,
+      "weak": false
+     },
+     {
+      "x": 6.3256,
+      "y": 12.7618,
+      "strength": 2.254,
+      "weak": false
+     },
+     {
+      "x": 6.3236,
+      "y": 12.8003,
+      "strength": 2.581,
+      "weak": false
+     },
+     {
+      "x": 6.3228,
+      "y": 12.8389,
+      "strength": 2.581,
+      "weak": false
+     },
+     {
+      "x": 6.3234,
+      "y": 12.8771,
+      "strength": 2.581,
+      "weak": false
+     },
+     {
+      "x": 6.3257,
+      "y": 12.9143,
+      "strength": 2.859,
+      "weak": false
+     },
+     {
+      "x": 6.3301,
+      "y": 12.95,
+      "strength": 2.859,
+      "weak": false
+     },
+     {
+      "x": 6.3369,
+      "y": 12.9836,
+      "strength": 2.859,
+      "weak": false
+     },
+     {
+      "x": 6.3465,
+      "y": 13.0146,
+      "strength": 3.063,
+      "weak": false
+     },
+     {
+      "x": 6.359,
+      "y": 13.0424,
+      "strength": 3.063,
+      "weak": false
+     },
+     {
+      "x": 6.375,
+      "y": 13.0664,
+      "strength": 3.063,
+      "weak": false
+     },
+     {
+      "x": 6.3947,
+      "y": 13.0862,
+      "strength": 3.063,
+      "weak": false
+     },
+     {
+      "x": 6.4184,
+      "y": 13.1012,
+      "strength": 3.063,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": "Michael Schachner",
+    "from_top_term": "blackberry",
+    "to_top_term": "plum",
+    "from_support": 0.5,
+    "to_support": 0.9458,
+    "term_change": true,
+    "mid_min_strength": 1.964,
+    "dist2d": 0.582,
+    "dir": "forward",
+    "dir_from": 28,
+    "dir_to": 29,
+    "lift_diff": 1.475
+   }
+  ]
+ },
+ {
+  "family": "white_fruit",
+  "color_key": "white_fruit",
+  "lift_min": 1.5,
+  "support_min": 0.3,
+  "branches": [
+   {
+    "from": 1,
+    "to": 4,
+    "samples": [
+     {
+      "x": 10.6507,
+      "y": 4.8716,
+      "strength": 2.876,
+      "weak": false
+     },
+     {
+      "x": 10.5782,
+      "y": 4.8984,
+      "strength": 2.891,
+      "weak": false
+     },
+     {
+      "x": 10.4853,
+      "y": 4.9285,
+      "strength": 2.853,
+      "weak": false
+     },
+     {
+      "x": 10.3747,
+      "y": 4.9618,
+      "strength": 2.82,
+      "weak": false
+     },
+     {
+      "x": 10.2489,
+      "y": 4.9981,
+      "strength": 2.761,
+      "weak": false
+     },
+     {
+      "x": 10.1105,
+      "y": 5.0374,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 9.9622,
+      "y": 5.0795,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 9.8066,
+      "y": 5.1243,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 9.6462,
+      "y": 5.1717,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 9.4838,
+      "y": 5.2215,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 9.3218,
+      "y": 5.2735,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 9.1629,
+      "y": 5.3278,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 9.0097,
+      "y": 5.3841,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 8.8648,
+      "y": 5.4423,
+      "strength": 2.691,
+      "weak": false
+     },
+     {
+      "x": 8.7308,
+      "y": 5.5022,
+      "strength": 2.68,
+      "weak": false
+     },
+     {
+      "x": 8.6104,
+      "y": 5.5639,
+      "strength": 2.651,
+      "weak": false
+     },
+     {
+      "x": 8.5061,
+      "y": 5.627,
+      "strength": 2.63,
+      "weak": false
+     },
+     {
+      "x": 8.4205,
+      "y": 5.6916,
+      "strength": 2.64,
+      "weak": false
+     },
+     {
+      "x": 8.3563,
+      "y": 5.7574,
+      "strength": 2.625,
+      "weak": false
+     },
+     {
+      "x": 8.316,
+      "y": 5.8244,
+      "strength": 2.625,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.4,
+    "same_reviewer": null,
+    "from_top_term": "apple",
+    "to_top_term": "citrus",
+    "from_support": 0.8841,
+    "to_support": 0.7857,
+    "term_change": true,
+    "mid_min_strength": 2.68,
+    "dist2d": 2.522,
+    "dir": "backward",
+    "dir_from": 4,
+    "dir_to": 1,
+    "lift_diff": -0.316
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "samples": [
+     {
+      "x": 9.6089,
+      "y": 7.4366,
+      "strength": 2.723,
+      "weak": false
+     },
+     {
+      "x": 9.5531,
+      "y": 7.3521,
+      "strength": 2.677,
+      "weak": false
+     },
+     {
+      "x": 9.4852,
+      "y": 7.2659,
+      "strength": 2.609,
+      "weak": false
+     },
+     {
+      "x": 9.407,
+      "y": 7.1782,
+      "strength": 2.531,
+      "weak": false
+     },
+     {
+      "x": 9.3205,
+      "y": 7.0892,
+      "strength": 2.453,
+      "weak": false
+     },
+     {
+      "x": 9.2276,
+      "y": 6.9994,
+      "strength": 2.396,
+      "weak": false
+     },
+     {
+      "x": 9.1301,
+      "y": 6.909,
+      "strength": 2.439,
+      "weak": false
+     },
+     {
+      "x": 9.03,
+      "y": 6.8184,
+      "strength": 2.512,
+      "weak": false
+     },
+     {
+      "x": 8.9292,
+      "y": 6.7278,
+      "strength": 2.585,
+      "weak": false
+     },
+     {
+      "x": 8.8296,
+      "y": 6.6376,
+      "strength": 2.738,
+      "weak": false
+     },
+     {
+      "x": 8.733,
+      "y": 6.548,
+      "strength": 2.58,
+      "weak": false
+     },
+     {
+      "x": 8.6414,
+      "y": 6.4595,
+      "strength": 2.381,
+      "weak": false
+     },
+     {
+      "x": 8.5567,
+      "y": 6.3723,
+      "strength": 2.402,
+      "weak": false
+     },
+     {
+      "x": 8.4807,
+      "y": 6.2866,
+      "strength": 2.481,
+      "weak": false
+     },
+     {
+      "x": 8.4155,
+      "y": 6.2029,
+      "strength": 2.518,
+      "weak": false
+     },
+     {
+      "x": 8.3628,
+      "y": 6.1215,
+      "strength": 2.588,
+      "weak": false
+     },
+     {
+      "x": 8.3246,
+      "y": 6.0426,
+      "strength": 2.612,
+      "weak": false
+     },
+     {
+      "x": 8.3028,
+      "y": 5.9666,
+      "strength": 2.584,
+      "weak": false
+     },
+     {
+      "x": 8.2993,
+      "y": 5.8937,
+      "strength": 2.591,
+      "weak": false
+     },
+     {
+      "x": 8.316,
+      "y": 5.8244,
+      "strength": 2.625,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "apple",
+    "to_top_term": "citrus",
+    "from_support": 0.8206,
+    "to_support": 0.7857,
+    "term_change": true,
+    "mid_min_strength": 2.381,
+    "dist2d": 2.067,
+    "dir": "backward",
+    "dir_from": 4,
+    "dir_to": 3,
+    "lift_diff": -0.112
+   },
+   {
+    "from": 3,
+    "to": 5,
+    "samples": [
+     {
+      "x": 9.6089,
+      "y": 7.4366,
+      "strength": 2.723,
+      "weak": false
+     },
+     {
+      "x": 9.6582,
+      "y": 7.5208,
+      "strength": 2.74,
+      "weak": false
+     },
+     {
+      "x": 9.7079,
+      "y": 7.6067,
+      "strength": 2.775,
+      "weak": false
+     },
+     {
+      "x": 9.7575,
+      "y": 7.6937,
+      "strength": 2.829,
+      "weak": false
+     },
+     {
+      "x": 9.8065,
+      "y": 7.7817,
+      "strength": 2.849,
+      "weak": false
+     },
+     {
+      "x": 9.8545,
+      "y": 7.8702,
+      "strength": 2.862,
+      "weak": false
+     },
+     {
+      "x": 9.9011,
+      "y": 7.959,
+      "strength": 2.922,
+      "weak": false
+     },
+     {
+      "x": 9.9458,
+      "y": 8.0478,
+      "strength": 2.922,
+      "weak": false
+     },
+     {
+      "x": 9.9883,
+      "y": 8.1362,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 10.028,
+      "y": 8.2239,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 10.0646,
+      "y": 8.3107,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 10.0976,
+      "y": 8.3961,
+      "strength": 2.286,
+      "weak": false
+     },
+     {
+      "x": 10.1266,
+      "y": 8.4799,
+      "strength": 2.286,
+      "weak": false
+     },
+     {
+      "x": 10.1512,
+      "y": 8.5617,
+      "strength": 2.297,
+      "weak": false
+     },
+     {
+      "x": 10.1708,
+      "y": 8.6412,
+      "strength": 2.362,
+      "weak": false
+     },
+     {
+      "x": 10.1852,
+      "y": 8.7182,
+      "strength": 2.417,
+      "weak": false
+     },
+     {
+      "x": 10.1938,
+      "y": 8.7922,
+      "strength": 2.417,
+      "weak": false
+     },
+     {
+      "x": 10.1962,
+      "y": 8.8631,
+      "strength": 2.47,
+      "weak": false
+     },
+     {
+      "x": 10.192,
+      "y": 8.9304,
+      "strength": 2.529,
+      "weak": false
+     },
+     {
+      "x": 10.1807,
+      "y": 8.9938,
+      "strength": 2.529,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.15,
+    "same_reviewer": null,
+    "from_top_term": "apple",
+    "to_top_term": "peach",
+    "from_support": 0.8206,
+    "to_support": 0.8211,
+    "term_change": true,
+    "mid_min_strength": 2.286,
+    "dist2d": 1.659,
+    "dir": "none",
+    "dir_from": null,
+    "dir_to": null,
+    "lift_diff": 0.001
+   },
+   {
+    "from": 5,
+    "to": 23,
+    "samples": [
+     {
+      "x": 10.1807,
+      "y": 8.9938,
+      "strength": 2.529,
+      "weak": false
+     },
+     {
+      "x": 10.1609,
+      "y": 9.0547,
+      "strength": 2.678,
+      "weak": false
+     },
+     {
+      "x": 10.1318,
+      "y": 9.1143,
+      "strength": 2.678,
+      "weak": false
+     },
+     {
+      "x": 10.0944,
+      "y": 9.1725,
+      "strength": 2.734,
+      "weak": false
+     },
+     {
+      "x": 10.0494,
+      "y": 9.2292,
+      "strength": 2.823,
+      "weak": false
+     },
+     {
+      "x": 9.9977,
+      "y": 9.2841,
+      "strength": 2.823,
+      "weak": false
+     },
+     {
+      "x": 9.9402,
+      "y": 9.337,
+      "strength": 2.875,
+      "weak": false
+     },
+     {
+      "x": 9.8776,
+      "y": 9.3879,
+      "strength": 2.875,
+      "weak": false
+     },
+     {
+      "x": 9.8108,
+      "y": 9.4365,
+      "strength": 2.92,
+      "weak": false
+     },
+     {
+      "x": 9.7407,
+      "y": 9.4826,
+      "strength": 2.922,
+      "weak": false
+     },
+     {
+      "x": 9.6681,
+      "y": 9.5261,
+      "strength": 2.922,
+      "weak": false
+     },
+     {
+      "x": 9.5939,
+      "y": 9.5668,
+      "strength": 2.754,
+      "weak": false
+     },
+     {
+      "x": 9.5189,
+      "y": 9.6044,
+      "strength": 2.69,
+      "weak": false
+     },
+     {
+      "x": 9.4439,
+      "y": 9.639,
+      "strength": 2.691,
+      "weak": false
+     },
+     {
+      "x": 9.3698,
+      "y": 9.6701,
+      "strength": 2.69,
+      "weak": false
+     },
+     {
+      "x": 9.2974,
+      "y": 9.6978,
+      "strength": 2.727,
+      "weak": false
+     },
+     {
+      "x": 9.2276,
+      "y": 9.7218,
+      "strength": 2.769,
+      "weak": false
+     },
+     {
+      "x": 9.1612,
+      "y": 9.7418,
+      "strength": 2.769,
+      "weak": false
+     },
+     {
+      "x": 9.099,
+      "y": 9.7579,
+      "strength": 2.824,
+      "weak": false
+     },
+     {
+      "x": 9.042,
+      "y": 9.7697,
+      "strength": 2.824,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "peach",
+    "to_top_term": "lime",
+    "from_support": 0.8211,
+    "to_support": 0.861,
+    "term_change": true,
+    "mid_min_strength": 2.69,
+    "dist2d": 1.378,
+    "dir": "forward",
+    "dir_from": 5,
+    "dir_to": 23,
+    "lift_diff": 0.129
+   },
+   {
+    "from": 20,
+    "to": 25,
+    "samples": [
+     {
+      "x": 8.5429,
+      "y": 10.7397,
+      "strength": 2.948,
+      "weak": false
+     },
+     {
+      "x": 8.5257,
+      "y": 10.7171,
+      "strength": 2.948,
+      "weak": false
+     },
+     {
+      "x": 8.504,
+      "y": 10.6902,
+      "strength": 2.977,
+      "weak": false
+     },
+     {
+      "x": 8.4784,
+      "y": 10.6593,
+      "strength": 2.977,
+      "weak": false
+     },
+     {
+      "x": 8.4493,
+      "y": 10.625,
+      "strength": 2.977,
+      "weak": false
+     },
+     {
+      "x": 8.4175,
+      "y": 10.5876,
+      "strength": 2.977,
+      "weak": false
+     },
+     {
+      "x": 8.3833,
+      "y": 10.5475,
+      "strength": 2.975,
+      "weak": false
+     },
+     {
+      "x": 8.3474,
+      "y": 10.5051,
+      "strength": 2.975,
+      "weak": false
+     },
+     {
+      "x": 8.3103,
+      "y": 10.4609,
+      "strength": 3.017,
+      "weak": false
+     },
+     {
+      "x": 8.2725,
+      "y": 10.4152,
+      "strength": 2.971,
+      "weak": false
+     },
+     {
+      "x": 8.2347,
+      "y": 10.3685,
+      "strength": 3.019,
+      "weak": false
+     },
+     {
+      "x": 8.1973,
+      "y": 10.3211,
+      "strength": 2.989,
+      "weak": false
+     },
+     {
+      "x": 8.161,
+      "y": 10.2735,
+      "strength": 2.989,
+      "weak": false
+     },
+     {
+      "x": 8.1262,
+      "y": 10.2261,
+      "strength": 3.021,
+      "weak": false
+     },
+     {
+      "x": 8.0936,
+      "y": 10.1793,
+      "strength": 3.003,
+      "weak": false
+     },
+     {
+      "x": 8.0636,
+      "y": 10.1334,
+      "strength": 3.012,
+      "weak": false
+     },
+     {
+      "x": 8.0369,
+      "y": 10.089,
+      "strength": 3.012,
+      "weak": false
+     },
+     {
+      "x": 8.0139,
+      "y": 10.0464,
+      "strength": 3.008,
+      "weak": false
+     },
+     {
+      "x": 7.9953,
+      "y": 10.006,
+      "strength": 2.991,
+      "weak": false
+     },
+     {
+      "x": 7.9816,
+      "y": 9.9682,
+      "strength": 2.991,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "citrus",
+    "to_top_term": "apple",
+    "from_support": 0.899,
+    "to_support": 0.9302,
+    "term_change": true,
+    "mid_min_strength": 2.971,
+    "dist2d": 0.954,
+    "dir": "forward",
+    "dir_from": 20,
+    "dir_to": 25,
+    "lift_diff": 0.1
+   },
+   {
+    "from": 22,
+    "to": 25,
+    "samples": [
+     {
+      "x": 7.0371,
+      "y": 10.5558,
+      "strength": 2.627,
+      "weak": false
+     },
+     {
+      "x": 7.0972,
+      "y": 10.5927,
+      "strength": 2.622,
+      "weak": false
+     },
+     {
+      "x": 7.1571,
+      "y": 10.6149,
+      "strength": 2.622,
+      "weak": false
+     },
+     {
+      "x": 7.2167,
+      "y": 10.6238,
+      "strength": 2.679,
+      "weak": false
+     },
+     {
+      "x": 7.2758,
+      "y": 10.6206,
+      "strength": 2.736,
+      "weak": false
+     },
+     {
+      "x": 7.3343,
+      "y": 10.6066,
+      "strength": 2.736,
+      "weak": false
+     },
+     {
+      "x": 7.3919,
+      "y": 10.5829,
+      "strength": 2.828,
+      "weak": false
+     },
+     {
+      "x": 7.4485,
+      "y": 10.5509,
+      "strength": 2.828,
+      "weak": false
+     },
+     {
+      "x": 7.5038,
+      "y": 10.5118,
+      "strength": 2.866,
+      "weak": false
+     },
+     {
+      "x": 7.5578,
+      "y": 10.4668,
+      "strength": 2.88,
+      "weak": false
+     },
+     {
+      "x": 7.6102,
+      "y": 10.4172,
+      "strength": 2.909,
+      "weak": false
+     },
+     {
+      "x": 7.6609,
+      "y": 10.3643,
+      "strength": 2.918,
+      "weak": false
+     },
+     {
+      "x": 7.7097,
+      "y": 10.3091,
+      "strength": 2.944,
+      "weak": false
+     },
+     {
+      "x": 7.7563,
+      "y": 10.2531,
+      "strength": 2.954,
+      "weak": false
+     },
+     {
+      "x": 7.8006,
+      "y": 10.1975,
+      "strength": 2.975,
+      "weak": false
+     },
+     {
+      "x": 7.8425,
+      "y": 10.1435,
+      "strength": 2.978,
+      "weak": false
+     },
+     {
+      "x": 7.8817,
+      "y": 10.0923,
+      "strength": 2.978,
+      "weak": false
+     },
+     {
+      "x": 7.918,
+      "y": 10.0452,
+      "strength": 2.991,
+      "weak": false
+     },
+     {
+      "x": 7.9514,
+      "y": 10.0034,
+      "strength": 2.991,
+      "weak": false
+     },
+     {
+      "x": 7.9816,
+      "y": 9.9682,
+      "strength": 2.991,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "pineapple",
+    "to_top_term": "apple",
+    "from_support": 0.8206,
+    "to_support": 0.9302,
+    "term_change": true,
+    "mid_min_strength": 2.736,
+    "dist2d": 1.112,
+    "dir": "forward",
+    "dir_from": 22,
+    "dir_to": 25,
+    "lift_diff": 0.353
+   },
+   {
+    "from": 22,
+    "to": 30,
+    "samples": [
+     {
+      "x": 7.0371,
+      "y": 10.5558,
+      "strength": 2.627,
+      "weak": false
+     },
+     {
+      "x": 6.9756,
+      "y": 10.5006,
+      "strength": 2.627,
+      "weak": false
+     },
+     {
+      "x": 6.9114,
+      "y": 10.4257,
+      "strength": 2.564,
+      "weak": false
+     },
+     {
+      "x": 6.8448,
+      "y": 10.3331,
+      "strength": 2.37,
+      "weak": false
+     },
+     {
+      "x": 6.776,
+      "y": 10.2252,
+      "strength": 2.245,
+      "weak": false
+     },
+     {
+      "x": 6.7055,
+      "y": 10.1041,
+      "strength": 1.725,
+      "weak": false
+     },
+     {
+      "x": 6.6334,
+      "y": 9.9722,
+      "strength": 1.361,
+      "weak": false
+     },
+     {
+      "x": 6.5602,
+      "y": 9.8315,
+      "strength": 1.844,
+      "weak": false
+     },
+     {
+      "x": 6.4861,
+      "y": 9.6844,
+      "strength": 1.831,
+      "weak": false
+     },
+     {
+      "x": 6.4114,
+      "y": 9.5331,
+      "strength": 2.284,
+      "weak": false
+     },
+     {
+      "x": 6.3364,
+      "y": 9.3798,
+      "strength": 2.515,
+      "weak": false
+     },
+     {
+      "x": 6.2615,
+      "y": 9.2266,
+      "strength": 2.75,
+      "weak": false
+     },
+     {
+      "x": 6.1869,
+      "y": 9.0759,
+      "strength": 2.845,
+      "weak": false
+     },
+     {
+      "x": 6.113,
+      "y": 8.9298,
+      "strength": 2.774,
+      "weak": false
+     },
+     {
+      "x": 6.04,
+      "y": 8.7906,
+      "strength": 2.844,
+      "weak": false
+     },
+     {
+      "x": 5.9682,
+      "y": 8.6606,
+      "strength": 2.806,
+      "weak": false
+     },
+     {
+      "x": 5.8981,
+      "y": 8.5418,
+      "strength": 2.815,
+      "weak": false
+     },
+     {
+      "x": 5.8297,
+      "y": 8.4366,
+      "strength": 2.852,
+      "weak": false
+     },
+     {
+      "x": 5.7636,
+      "y": 8.3471,
+      "strength": 2.865,
+      "weak": false
+     },
+     {
+      "x": 5.7,
+      "y": 8.2757,
+      "strength": 2.815,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "pineapple",
+    "to_top_term": "peach",
+    "from_support": 0.8206,
+    "to_support": 0.8514,
+    "term_change": true,
+    "mid_min_strength": 1.361,
+    "dist2d": 2.643,
+    "dir": "none",
+    "dir_from": null,
+    "dir_to": null,
+    "lift_diff": 0.099
+   },
+   {
+    "from": 23,
+    "to": 26,
+    "samples": [
+     {
+      "x": 9.042,
+      "y": 9.7697,
+      "strength": 2.824,
+      "weak": false
+     },
+     {
+      "x": 8.9873,
+      "y": 9.7748,
+      "strength": 2.859,
+      "weak": false
+     },
+     {
+      "x": 8.9319,
+      "y": 9.7715,
+      "strength": 2.859,
+      "weak": false
+     },
+     {
+      "x": 8.8761,
+      "y": 9.7607,
+      "strength": 2.894,
+      "weak": false
+     },
+     {
+      "x": 8.82,
+      "y": 9.7434,
+      "strength": 2.928,
+      "weak": false
+     },
+     {
+      "x": 8.7639,
+      "y": 9.7206,
+      "strength": 2.928,
+      "weak": false
+     },
+     {
+      "x": 8.7081,
+      "y": 9.6933,
+      "strength": 2.961,
+      "weak": false
+     },
+     {
+      "x": 8.6529,
+      "y": 9.6623,
+      "strength": 2.961,
+      "weak": false
+     },
+     {
+      "x": 8.5984,
+      "y": 9.6287,
+      "strength": 2.989,
+      "weak": false
+     },
+     {
+      "x": 8.5449,
+      "y": 9.5934,
+      "strength": 2.989,
+      "weak": false
+     },
+     {
+      "x": 8.4926,
+      "y": 9.5574,
+      "strength": 3.015,
+      "weak": false
+     },
+     {
+      "x": 8.4419,
+      "y": 9.5216,
+      "strength": 3.041,
+      "weak": false
+     },
+     {
+      "x": 8.393,
+      "y": 9.4871,
+      "strength": 3.066,
+      "weak": false
+     },
+     {
+      "x": 8.346,
+      "y": 9.4547,
+      "strength": 3.066,
+      "weak": false
+     },
+     {
+      "x": 8.3013,
+      "y": 9.4255,
+      "strength": 3.103,
+      "weak": false
+     },
+     {
+      "x": 8.2591,
+      "y": 9.4004,
+      "strength": 3.103,
+      "weak": false
+     },
+     {
+      "x": 8.2196,
+      "y": 9.3803,
+      "strength": 3.103,
+      "weak": false
+     },
+     {
+      "x": 8.1832,
+      "y": 9.3663,
+      "strength": 3.094,
+      "weak": false
+     },
+     {
+      "x": 8.1499,
+      "y": 9.3592,
+      "strength": 3.094,
+      "weak": false
+     },
+     {
+      "x": 8.1202,
+      "y": 9.3602,
+      "strength": 3.094,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "lime",
+    "to_top_term": "apple",
+    "from_support": 0.861,
+    "to_support": 0.9716,
+    "term_change": true,
+    "mid_min_strength": 2.928,
+    "dist2d": 1.009,
+    "dir": "forward",
+    "dir_from": 23,
+    "dir_to": 26,
+    "lift_diff": 0.356
+   },
+   {
+    "from": 25,
+    "to": 26,
+    "samples": [
+     {
+      "x": 7.9816,
+      "y": 9.9682,
+      "strength": 2.991,
+      "weak": false
+     },
+     {
+      "x": 7.9713,
+      "y": 9.931,
+      "strength": 2.983,
+      "weak": false
+     },
+     {
+      "x": 7.9628,
+      "y": 9.8923,
+      "strength": 2.983,
+      "weak": false
+     },
+     {
+      "x": 7.956,
+      "y": 9.8524,
+      "strength": 2.983,
+      "weak": false
+     },
+     {
+      "x": 7.9511,
+      "y": 9.8117,
+      "strength": 2.979,
+      "weak": false
+     },
+     {
+      "x": 7.9481,
+      "y": 9.7706,
+      "strength": 2.979,
+      "weak": false
+     },
+     {
+      "x": 7.9469,
+      "y": 9.7294,
+      "strength": 2.983,
+      "weak": false
+     },
+     {
+      "x": 7.9476,
+      "y": 9.6886,
+      "strength": 2.983,
+      "weak": false
+     },
+     {
+      "x": 7.9503,
+      "y": 9.6485,
+      "strength": 2.983,
+      "weak": false
+     },
+     {
+      "x": 7.9551,
+      "y": 9.6094,
+      "strength": 2.994,
+      "weak": false
+     },
+     {
+      "x": 7.9618,
+      "y": 9.5718,
+      "strength": 2.994,
+      "weak": false
+     },
+     {
+      "x": 7.9706,
+      "y": 9.536,
+      "strength": 2.994,
+      "weak": false
+     },
+     {
+      "x": 7.9816,
+      "y": 9.5024,
+      "strength": 3.01,
+      "weak": false
+     },
+     {
+      "x": 7.9946,
+      "y": 9.4714,
+      "strength": 3.01,
+      "weak": false
+     },
+     {
+      "x": 8.0099,
+      "y": 9.4433,
+      "strength": 3.049,
+      "weak": false
+     },
+     {
+      "x": 8.0274,
+      "y": 9.4186,
+      "strength": 3.069,
+      "weak": false
+     },
+     {
+      "x": 8.0471,
+      "y": 9.3975,
+      "strength": 3.069,
+      "weak": false
+     },
+     {
+      "x": 8.0691,
+      "y": 9.3805,
+      "strength": 3.069,
+      "weak": false
+     },
+     {
+      "x": 8.0935,
+      "y": 9.3679,
+      "strength": 3.069,
+      "weak": false
+     },
+     {
+      "x": 8.1202,
+      "y": 9.3602,
+      "strength": 3.094,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "apple",
+    "to_top_term": "apple",
+    "from_support": 0.9302,
+    "to_support": 0.9716,
+    "term_change": false,
+    "mid_min_strength": 2.979,
+    "dist2d": 0.624,
+    "dir": "forward",
+    "dir_from": 25,
+    "dir_to": 26,
+    "lift_diff": 0.133
+   },
+   {
+    "from": 30,
+    "to": 31,
+    "samples": [
+     {
+      "x": 5.7,
+      "y": 8.2757,
+      "strength": 2.815,
+      "weak": false
+     },
+     {
+      "x": 5.6371,
+      "y": 8.2198,
+      "strength": 2.867,
+      "weak": false
+     },
+     {
+      "x": 5.5735,
+      "y": 8.1752,
+      "strength": 2.814,
+      "weak": false
+     },
+     {
+      "x": 5.5093,
+      "y": 8.1407,
+      "strength": 2.843,
+      "weak": false
+     },
+     {
+      "x": 5.4449,
+      "y": 8.1155,
+      "strength": 2.843,
+      "weak": false
+     },
+     {
+      "x": 5.3806,
+      "y": 8.0986,
+      "strength": 2.806,
+      "weak": false
+     },
+     {
+      "x": 5.3167,
+      "y": 8.0891,
+      "strength": 2.806,
+      "weak": false
+     },
+     {
+      "x": 5.2536,
+      "y": 8.0861,
+      "strength": 2.775,
+      "weak": false
+     },
+     {
+      "x": 5.1916,
+      "y": 8.0886,
+      "strength": 2.75,
+      "weak": false
+     },
+     {
+      "x": 5.1309,
+      "y": 8.0956,
+      "strength": 2.75,
+      "weak": false
+     },
+     {
+      "x": 5.0719,
+      "y": 8.1063,
+      "strength": 2.719,
+      "weak": false
+     },
+     {
+      "x": 5.0149,
+      "y": 8.1196,
+      "strength": 2.719,
+      "weak": false
+     },
+     {
+      "x": 4.9603,
+      "y": 8.1347,
+      "strength": 2.665,
+      "weak": false
+     },
+     {
+      "x": 4.9083,
+      "y": 8.1507,
+      "strength": 2.665,
+      "weak": false
+     },
+     {
+      "x": 4.8593,
+      "y": 8.1664,
+      "strength": 2.568,
+      "weak": false
+     },
+     {
+      "x": 4.8135,
+      "y": 8.1811,
+      "strength": 2.463,
+      "weak": false
+     },
+     {
+      "x": 4.7713,
+      "y": 8.1938,
+      "strength": 2.285,
+      "weak": false
+     },
+     {
+      "x": 4.733,
+      "y": 8.2036,
+      "strength": 2.285,
+      "weak": false
+     },
+     {
+      "x": 4.699,
+      "y": 8.2094,
+      "strength": 2.285,
+      "weak": false
+     },
+     {
+      "x": 4.6695,
+      "y": 8.2104,
+      "strength": 2.053,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "peach",
+    "to_top_term": "apple",
+    "from_support": 0.8514,
+    "to_support": 0.6051,
+    "term_change": true,
+    "mid_min_strength": 2.568,
+    "dist2d": 1.033,
+    "dir": "backward",
+    "dir_from": 31,
+    "dir_to": 30,
+    "lift_diff": -0.793
+   }
+  ]
+ },
+ {
+  "family": "oak",
+  "color_key": "oak",
+  "lift_min": 1.5,
+  "support_min": 0.3,
+  "branches": [
+   {
+    "from": 16,
+    "to": 37,
+    "samples": [
+     {
+      "x": 2.6908,
+      "y": 12.467,
+      "strength": 1.778,
+      "weak": false
+     },
+     {
+      "x": 2.7426,
+      "y": 12.3855,
+      "strength": 1.775,
+      "weak": false
+     },
+     {
+      "x": 2.7971,
+      "y": 12.2885,
+      "strength": 1.802,
+      "weak": false
+     },
+     {
+      "x": 2.8548,
+      "y": 12.1774,
+      "strength": 1.816,
+      "weak": false
+     },
+     {
+      "x": 2.9162,
+      "y": 12.0538,
+      "strength": 1.747,
+      "weak": false
+     },
+     {
+      "x": 2.9817,
+      "y": 11.9191,
+      "strength": 1.768,
+      "weak": false
+     },
+     {
+      "x": 3.0519,
+      "y": 11.7747,
+      "strength": 1.586,
+      "weak": false
+     },
+     {
+      "x": 3.1273,
+      "y": 11.6221,
+      "strength": 1.45,
+      "weak": false
+     },
+     {
+      "x": 3.2084,
+      "y": 11.4628,
+      "strength": 1.756,
+      "weak": false
+     },
+     {
+      "x": 3.2956,
+      "y": 11.2982,
+      "strength": 2.348,
+      "weak": false
+     },
+     {
+      "x": 3.3894,
+      "y": 11.1298,
+      "strength": 2.526,
+      "weak": false
+     },
+     {
+      "x": 3.4905,
+      "y": 10.9589,
+      "strength": 2.267,
+      "weak": false
+     },
+     {
+      "x": 3.5992,
+      "y": 10.7872,
+      "strength": 1.58,
+      "weak": false
+     },
+     {
+      "x": 3.716,
+      "y": 10.6159,
+      "strength": 1.404,
+      "weak": false
+     },
+     {
+      "x": 3.8415,
+      "y": 10.4467,
+      "strength": 1.477,
+      "weak": false
+     },
+     {
+      "x": 3.9762,
+      "y": 10.2809,
+      "strength": 1.592,
+      "weak": false
+     },
+     {
+      "x": 4.1206,
+      "y": 10.12,
+      "strength": 1.624,
+      "weak": false
+     },
+     {
+      "x": 4.2751,
+      "y": 9.9654,
+      "strength": 1.598,
+      "weak": false
+     },
+     {
+      "x": 4.4402,
+      "y": 9.8186,
+      "strength": 1.595,
+      "weak": false
+     },
+     {
+      "x": 4.6165,
+      "y": 9.6811,
+      "strength": 1.545,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "oak",
+    "to_top_term": "oak",
+    "from_support": 0.5233,
+    "to_support": 0.4928,
+    "term_change": false,
+    "mid_min_strength": 1.404,
+    "dist2d": 3.387,
+    "dir": "backward",
+    "dir_from": 37,
+    "dir_to": 16,
+    "lift_diff": -0.1
+   }
+  ]
+ },
+ {
+  "family": "floral",
+  "color_key": "floral",
+  "lift_min": 1.5,
+  "support_min": 0.3,
+  "branches": []
+ },
+ {
+  "family": "earth_herb",
+  "color_key": "earth_herb",
+  "lift_min": 1.5,
+  "support_min": 0.3,
+  "branches": [
+   {
+    "from": 8,
+    "to": 29,
+    "samples": [
+     {
+      "x": 3.9569,
+      "y": 15.3428,
+      "strength": 1.597,
+      "weak": false
+     },
+     {
+      "x": 4.0304,
+      "y": 15.275,
+      "strength": 1.596,
+      "weak": false
+     },
+     {
+      "x": 4.1201,
+      "y": 15.1907,
+      "strength": 1.568,
+      "weak": false
+     },
+     {
+      "x": 4.2241,
+      "y": 15.092,
+      "strength": 1.503,
+      "weak": false
+     },
+     {
+      "x": 4.3409,
+      "y": 14.9806,
+      "strength": 1.41,
+      "weak": false
+     },
+     {
+      "x": 4.4686,
+      "y": 14.8586,
+      "strength": 1.305,
+      "weak": false
+     },
+     {
+      "x": 4.6054,
+      "y": 14.7278,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 4.7497,
+      "y": 14.5902,
+      "strength": null,
+      "weak": true
+     },
+     {
+      "x": 4.8996,
+      "y": 14.4476,
+      "strength": 1.173,
+      "weak": false
+     },
+     {
+      "x": 5.0533,
+      "y": 14.302,
+      "strength": 1.236,
+      "weak": false
+     },
+     {
+      "x": 5.2093,
+      "y": 14.1554,
+      "strength": 1.392,
+      "weak": false
+     },
+     {
+      "x": 5.3655,
+      "y": 14.0095,
+      "strength": 1.371,
+      "weak": false
+     },
+     {
+      "x": 5.5204,
+      "y": 13.8663,
+      "strength": 1.131,
+      "weak": false
+     },
+     {
+      "x": 5.6722,
+      "y": 13.7278,
+      "strength": 1.057,
+      "weak": false
+     },
+     {
+      "x": 5.8191,
+      "y": 13.5958,
+      "strength": 1.087,
+      "weak": false
+     },
+     {
+      "x": 5.9593,
+      "y": 13.4723,
+      "strength": 1.38,
+      "weak": false
+     },
+     {
+      "x": 6.0911,
+      "y": 13.3592,
+      "strength": 1.581,
+      "weak": false
+     },
+     {
+      "x": 6.2127,
+      "y": 13.2583,
+      "strength": 1.584,
+      "weak": false
+     },
+     {
+      "x": 6.3224,
+      "y": 13.1717,
+      "strength": 1.532,
+      "weak": false
+     },
+     {
+      "x": 6.4184,
+      "y": 13.1012,
+      "strength": 1.493,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.1,
+    "same_reviewer": null,
+    "from_top_term": "pepper",
+    "to_top_term": "herbal",
+    "from_support": 0.5459,
+    "to_support": 0.5559,
+    "term_change": true,
+    "mid_min_strength": 1.057,
+    "dist2d": 3.329,
+    "dir": "none",
+    "dir_from": null,
+    "dir_to": null,
+    "lift_diff": 0.029
+   },
+   {
+    "from": 21,
+    "to": 27,
+    "samples": [
+     {
+      "x": 8.2537,
+      "y": 11.7714,
+      "strength": 1.608,
+      "weak": false
+     },
+     {
+      "x": 8.2267,
+      "y": 11.8083,
+      "strength": 1.608,
+      "weak": false
+     },
+     {
+      "x": 8.1948,
+      "y": 11.854,
+      "strength": 1.588,
+      "weak": false
+     },
+     {
+      "x": 8.1586,
+      "y": 11.9076,
+      "strength": 1.588,
+      "weak": false
+     },
+     {
+      "x": 8.1184,
+      "y": 11.968,
+      "strength": 1.615,
+      "weak": false
+     },
+     {
+      "x": 8.0746,
+      "y": 12.0341,
+      "strength": 1.574,
+      "weak": false
+     },
+     {
+      "x": 8.0277,
+      "y": 12.105,
+      "strength": 1.608,
+      "weak": false
+     },
+     {
+      "x": 7.978,
+      "y": 12.1796,
+      "strength": 1.642,
+      "weak": false
+     },
+     {
+      "x": 7.9261,
+      "y": 12.2569,
+      "strength": 1.642,
+      "weak": false
+     },
+     {
+      "x": 7.8723,
+      "y": 12.3358,
+      "strength": 1.636,
+      "weak": false
+     },
+     {
+      "x": 7.817,
+      "y": 12.4155,
+      "strength": 1.666,
+      "weak": false
+     },
+     {
+      "x": 7.7607,
+      "y": 12.4948,
+      "strength": 1.674,
+      "weak": false
+     },
+     {
+      "x": 7.7038,
+      "y": 12.5727,
+      "strength": 1.674,
+      "weak": false
+     },
+     {
+      "x": 7.6466,
+      "y": 12.6482,
+      "strength": 1.814,
+      "weak": false
+     },
+     {
+      "x": 7.5897,
+      "y": 12.7202,
+      "strength": 1.993,
+      "weak": false
+     },
+     {
+      "x": 7.5334,
+      "y": 12.7879,
+      "strength": 1.967,
+      "weak": false
+     },
+     {
+      "x": 7.4781,
+      "y": 12.85,
+      "strength": 2.056,
+      "weak": false
+     },
+     {
+      "x": 7.4243,
+      "y": 12.9057,
+      "strength": 2.141,
+      "weak": false
+     },
+     {
+      "x": 7.3724,
+      "y": 12.9538,
+      "strength": 2.068,
+      "weak": false
+     },
+     {
+      "x": 7.3228,
+      "y": 12.9934,
+      "strength": 2.068,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "herb",
+    "to_top_term": "licorice",
+    "from_support": 0.5604,
+    "to_support": 0.7451,
+    "term_change": true,
+    "mid_min_strength": 1.574,
+    "dist2d": 1.536,
+    "dir": "forward",
+    "dir_from": 21,
+    "dir_to": 27,
+    "lift_diff": 0.528
+   },
+   {
+    "from": 27,
+    "to": 29,
+    "samples": [
+     {
+      "x": 7.3228,
+      "y": 12.9934,
+      "strength": 2.068,
+      "weak": false
+     },
+     {
+      "x": 7.2767,
+      "y": 13.0226,
+      "strength": 2.099,
+      "weak": false
+     },
+     {
+      "x": 7.2342,
+      "y": 13.0411,
+      "strength": 2.026,
+      "weak": false
+     },
+     {
+      "x": 7.1949,
+      "y": 13.0504,
+      "strength": 2.026,
+      "weak": false
+     },
+     {
+      "x": 7.1579,
+      "y": 13.0519,
+      "strength": 1.971,
+      "weak": false
+     },
+     {
+      "x": 7.1227,
+      "y": 13.0469,
+      "strength": 1.971,
+      "weak": false
+     },
+     {
+      "x": 7.0884,
+      "y": 13.037,
+      "strength": 1.971,
+      "weak": false
+     },
+     {
+      "x": 7.0544,
+      "y": 13.0235,
+      "strength": 1.918,
+      "weak": false
+     },
+     {
+      "x": 7.0201,
+      "y": 13.0079,
+      "strength": 1.918,
+      "weak": false
+     },
+     {
+      "x": 6.9846,
+      "y": 12.9916,
+      "strength": 1.925,
+      "weak": false
+     },
+     {
+      "x": 6.9474,
+      "y": 12.9759,
+      "strength": 1.865,
+      "weak": false
+     },
+     {
+      "x": 6.9077,
+      "y": 12.9624,
+      "strength": 1.865,
+      "weak": false
+     },
+     {
+      "x": 6.8649,
+      "y": 12.9524,
+      "strength": 1.865,
+      "weak": false
+     },
+     {
+      "x": 6.8182,
+      "y": 12.9474,
+      "strength": 1.779,
+      "weak": false
+     },
+     {
+      "x": 6.767,
+      "y": 12.9488,
+      "strength": 1.779,
+      "weak": false
+     },
+     {
+      "x": 6.7105,
+      "y": 12.958,
+      "strength": 1.679,
+      "weak": false
+     },
+     {
+      "x": 6.6481,
+      "y": 12.9764,
+      "strength": 1.588,
+      "weak": false
+     },
+     {
+      "x": 6.5791,
+      "y": 13.0054,
+      "strength": 1.557,
+      "weak": false
+     },
+     {
+      "x": 6.5027,
+      "y": 13.0466,
+      "strength": 1.509,
+      "weak": false
+     },
+     {
+      "x": 6.4184,
+      "y": 13.1012,
+      "strength": 1.493,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": null,
+    "from_top_term": "licorice",
+    "to_top_term": "herbal",
+    "from_support": 0.7451,
+    "to_support": 0.5559,
+    "term_change": true,
+    "mid_min_strength": 1.779,
+    "dist2d": 0.911,
+    "dir": "backward",
+    "dir_from": 29,
+    "dir_to": 27,
+    "lift_diff": -0.54
+   },
+   {
+    "from": 28,
+    "to": 29,
+    "samples": [
+     {
+      "x": 6.3408,
+      "y": 12.5246,
+      "strength": 1.669,
+      "weak": false
+     },
+     {
+      "x": 6.3464,
+      "y": 12.5392,
+      "strength": 1.677,
+      "weak": false
+     },
+     {
+      "x": 6.3583,
+      "y": 12.5528,
+      "strength": 1.677,
+      "weak": false
+     },
+     {
+      "x": 6.3754,
+      "y": 12.5659,
+      "strength": 1.677,
+      "weak": false
+     },
+     {
+      "x": 6.3965,
+      "y": 12.579,
+      "strength": 1.677,
+      "weak": false
+     },
+     {
+      "x": 6.4205,
+      "y": 12.5927,
+      "strength": 1.664,
+      "weak": false
+     },
+     {
+      "x": 6.4462,
+      "y": 12.6073,
+      "strength": 1.688,
+      "weak": false
+     },
+     {
+      "x": 6.4725,
+      "y": 12.6233,
+      "strength": 1.688,
+      "weak": false
+     },
+     {
+      "x": 6.4983,
+      "y": 12.6412,
+      "strength": 1.688,
+      "weak": false
+     },
+     {
+      "x": 6.5224,
+      "y": 12.6616,
+      "strength": 1.688,
+      "weak": false
+     },
+     {
+      "x": 6.5436,
+      "y": 12.6848,
+      "strength": 1.688,
+      "weak": false
+     },
+     {
+      "x": 6.5609,
+      "y": 12.7113,
+      "strength": 1.699,
+      "weak": false
+     },
+     {
+      "x": 6.573,
+      "y": 12.7417,
+      "strength": 1.699,
+      "weak": false
+     },
+     {
+      "x": 6.5789,
+      "y": 12.7763,
+      "strength": 1.699,
+      "weak": false
+     },
+     {
+      "x": 6.5774,
+      "y": 12.8158,
+      "strength": 1.645,
+      "weak": false
+     },
+     {
+      "x": 6.5673,
+      "y": 12.8605,
+      "strength": 1.645,
+      "weak": false
+     },
+     {
+      "x": 6.5475,
+      "y": 12.9109,
+      "strength": 1.525,
+      "weak": false
+     },
+     {
+      "x": 6.5168,
+      "y": 12.9675,
+      "strength": 1.525,
+      "weak": false
+     },
+     {
+      "x": 6.4742,
+      "y": 13.0307,
+      "strength": 1.509,
+      "weak": false
+     },
+     {
+      "x": 6.4184,
+      "y": 13.1012,
+      "strength": 1.493,
+      "weak": false
+     }
+    ],
+    "weak_share": 0.0,
+    "same_reviewer": "Michael Schachner",
+    "from_top_term": "herbal",
+    "to_top_term": "herbal",
+    "from_support": 0.6203,
+    "to_support": 0.5559,
+    "term_change": false,
+    "mid_min_strength": 1.645,
+    "dist2d": 0.582,
+    "dir": "backward",
+    "dir_from": 29,
+    "dir_to": 28,
+    "lift_diff": -0.183
+   }
+  ]
+ }
+]

@@ -1,0 +1,529 @@
+[
+ {
+  "source": 0,
+  "target": 34,
+  "terms": [
+   "wood"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.2234
+  ],
+  "kind": "shared",
+  "weight": 0.2234,
+  "dist2d": 5.471
+ },
+ {
+  "source": 0,
+  "target": 35,
+  "terms": [
+   "wood"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.2418
+  ],
+  "kind": "shared",
+  "weight": 0.2418,
+  "dist2d": 5.13
+ },
+ {
+  "source": 1,
+  "target": 26,
+  "terms": [
+   "pear"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.2609
+  ],
+  "kind": "shared",
+  "weight": 0.2609,
+  "dist2d": 5.153
+ },
+ {
+  "source": 3,
+  "target": 22,
+  "terms": [
+   "pineapple"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.2537
+  ],
+  "kind": "to-node",
+  "weight": 0.2537,
+  "dist2d": 4.043
+ },
+ {
+  "source": 5,
+  "target": 7,
+  "terms": [
+   "blend"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.3789
+  ],
+  "kind": "shared",
+  "weight": 0.3789,
+  "dist2d": 7.897
+ },
+ {
+  "source": 5,
+  "target": 15,
+  "terms": [
+   "blend"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.3789
+  ],
+  "kind": "to-node",
+  "weight": 0.3789,
+  "dist2d": 9.185
+ },
+ {
+  "source": 7,
+  "target": 8,
+  "terms": [
+   "syrah"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.4964
+  ],
+  "kind": "to-node",
+  "weight": 0.4964,
+  "dist2d": 1.331
+ },
+ {
+  "source": 7,
+  "target": 15,
+  "terms": [
+   "blend"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.601
+  ],
+  "kind": "to-node",
+  "weight": 0.601,
+  "dist2d": 3.021
+ },
+ {
+  "source": 8,
+  "target": 16,
+  "terms": [
+   "blackberry"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.3922
+  ],
+  "kind": "shared",
+  "weight": 0.3922,
+  "dist2d": 3.142
+ },
+ {
+  "source": 8,
+  "target": 17,
+  "terms": [
+   "blackberry"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.3922
+  ],
+  "kind": "shared",
+  "weight": 0.3922,
+  "dist2d": 3.022
+ },
+ {
+  "source": 8,
+  "target": 18,
+  "terms": [
+   "blackberry"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.3922
+  ],
+  "kind": "to-node",
+  "weight": 0.3922,
+  "dist2d": 5.062
+ },
+ {
+  "source": 10,
+  "target": 11,
+  "terms": [
+   "pinot noir",
+   "silky"
+  ],
+  "term_kinds": [
+   "to-node",
+   "to-node"
+  ],
+  "term_weights": [
+   0.9607,
+   0.2256
+  ],
+  "kind": "to-node",
+  "weight": 0.9607,
+  "dist2d": 0.959
+ },
+ {
+  "source": 12,
+  "target": 21,
+  "terms": [
+   "berry"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.3309
+  ],
+  "kind": "shared",
+  "weight": 0.3309,
+  "dist2d": 4.513
+ },
+ {
+  "source": 12,
+  "target": 28,
+  "terms": [
+   "berry"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.337
+  ],
+  "kind": "to-node",
+  "weight": 0.337,
+  "dist2d": 2.469
+ },
+ {
+  "source": 12,
+  "target": 29,
+  "terms": [
+   "berry"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.337
+  ],
+  "kind": "shared",
+  "weight": 0.337,
+  "dist2d": 2.314
+ },
+ {
+  "source": 15,
+  "target": 16,
+  "terms": [
+   "cabernet sauvignon"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.9465
+  ],
+  "kind": "to-node",
+  "weight": 0.9465,
+  "dist2d": 1.564
+ },
+ {
+  "source": 15,
+  "target": 17,
+  "terms": [
+   "cabernet sauvignon"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.9465
+  ],
+  "kind": "shared",
+  "weight": 0.9465,
+  "dist2d": 1.237
+ },
+ {
+  "source": 9,
+  "target": 15,
+  "terms": [
+   "merlot"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.5303
+  ],
+  "kind": "to-node",
+  "weight": 0.5303,
+  "dist2d": 1.382
+ },
+ {
+  "source": 16,
+  "target": 17,
+  "terms": [
+   "cabernet sauvignon",
+   "blackberry",
+   "currant"
+  ],
+  "term_kinds": [
+   "to-node",
+   "shared",
+   "shared"
+  ],
+  "term_weights": [
+   0.9684,
+   0.4367,
+   0.2975
+  ],
+  "kind": "to-node",
+  "weight": 0.9684,
+  "dist2d": 0.478
+ },
+ {
+  "source": 16,
+  "target": 18,
+  "terms": [
+   "blackberry"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.4971
+  ],
+  "kind": "to-node",
+  "weight": 0.4971,
+  "dist2d": 2.163
+ },
+ {
+  "source": 17,
+  "target": 18,
+  "terms": [
+   "blackberry"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.4367
+  ],
+  "kind": "to-node",
+  "weight": 0.4367,
+  "dist2d": 2.567
+ },
+ {
+  "source": 18,
+  "target": 34,
+  "terms": [
+   "age"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.2743
+  ],
+  "kind": "to-node",
+  "weight": 0.2743,
+  "dist2d": 1.814
+ },
+ {
+  "source": 18,
+  "target": 35,
+  "terms": [
+   "age"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.2743
+  ],
+  "kind": "shared",
+  "weight": 0.2743,
+  "dist2d": 1.887
+ },
+ {
+  "source": 20,
+  "target": 22,
+  "terms": [
+   "apple"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.2556
+  ],
+  "kind": "shared",
+  "weight": 0.2556,
+  "dist2d": 1.517
+ },
+ {
+  "source": 20,
+  "target": 25,
+  "terms": [
+   "apple",
+   "citrus"
+  ],
+  "term_kinds": [
+   "to-node",
+   "to-node"
+  ],
+  "term_weights": [
+   0.3434,
+   0.3265
+  ],
+  "kind": "to-node",
+  "weight": 0.3434,
+  "dist2d": 0.954
+ },
+ {
+  "source": 21,
+  "target": 28,
+  "terms": [
+   "berry"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.3309
+  ],
+  "kind": "to-node",
+  "weight": 0.3309,
+  "dist2d": 2.056
+ },
+ {
+  "source": 21,
+  "target": 29,
+  "terms": [
+   "berry"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.3309
+  ],
+  "kind": "shared",
+  "weight": 0.3309,
+  "dist2d": 2.266
+ },
+ {
+  "source": 22,
+  "target": 24,
+  "terms": [
+   "sweet"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.201
+  ],
+  "kind": "shared",
+  "weight": 0.201,
+  "dist2d": 1.323
+ },
+ {
+  "source": 22,
+  "target": 25,
+  "terms": [
+   "apple"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.2556
+  ],
+  "kind": "to-node",
+  "weight": 0.2556,
+  "dist2d": 1.112
+ },
+ {
+  "source": 23,
+  "target": 25,
+  "terms": [
+   "lime"
+  ],
+  "term_kinds": [
+   "shared"
+  ],
+  "term_weights": [
+   0.2177
+  ],
+  "kind": "shared",
+  "weight": 0.2177,
+  "dist2d": 1.079
+ },
+ {
+  "source": 28,
+  "target": 29,
+  "terms": [
+   "berry"
+  ],
+  "term_kinds": [
+   "to-node"
+  ],
+  "term_weights": [
+   0.3956
+  ],
+  "kind": "to-node",
+  "weight": 0.3956,
+  "dist2d": 0.582
+ },
+ {
+  "source": 34,
+  "target": 35,
+  "terms": [
+   "age",
+   "wood"
+  ],
+  "term_kinds": [
+   "to-node",
+   "shared"
+  ],
+  "term_weights": [
+   0.6543,
+   0.2234
+  ],
+  "kind": "to-node",
+  "weight": 0.6543,
+  "dist2d": 0.367
+ }
+]

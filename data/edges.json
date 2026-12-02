@@ -1,0 +1,839 @@
+[
+ {
+  "source": 1,
+  "target": 26,
+  "kind": "taste",
+  "terms": [
+   "pear"
+  ],
+  "weight": 4.467,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 5.153,
+  "term_reviews": [
+   {
+    "word": "pear",
+    "term": "pear",
+    "review_a": {
+     "id": 4957,
+     "taster": "Paul Gregutt",
+     "country": "US",
+     "variety": "Pinot Gris",
+     "text": "Light pear and apple flavors, with a dash of melon, comprise this simple, pleasantly acidic white wine."
+    },
+    "review_b": {
+     "id": 7353,
+     "taster": "Matt Kettmann",
+     "country": "US",
+     "variety": "Chardonnay",
+     "text": "It's soft and lush on the palate, with baked nectarine and poached pear."
+    }
+   }
+  ]
+ },
+ {
+  "source": 2,
+  "target": 8,
+  "kind": "taste",
+  "terms": [
+   "pepper"
+  ],
+  "weight": 2.849,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 1.969,
+  "term_reviews": [
+   {
+    "word": "pepper",
+    "term": "pepper",
+    "review_a": {
+     "id": 11537,
+     "taster": null,
+     "country": "US",
+     "variety": "Zinfandel",
+     "text": "Shows Zin's wild nature, with a brawny, briary texture that frames flavors of wild red and back berries, pepper, red licorice, cola, chocolate and vanilla smoke."
+    },
+    "review_b": {
+     "id": 4275,
+     "taster": null,
+     "country": "US",
+     "variety": "Syrah",
+     "text": "The cool-climate origins of this wine are revealed immediately in the freshly crushed black and white pepper aromas."
+    }
+   }
+  ]
+ },
+ {
+  "source": 2,
+  "target": 27,
+  "kind": "taste",
+  "terms": [
+   "pepper"
+  ],
+  "weight": 2.849,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 4.832,
+  "term_reviews": [
+   {
+    "word": "pepper",
+    "term": "pepper",
+    "review_a": {
+     "id": 7819,
+     "taster": "Virginie Boone",
+     "country": "US",
+     "variety": "Red Blend",
+     "text": "Expansive with fresh, juicy blackberry, coffee and leather notes, it has black pepper and cinnamon accents that contribute extra verve to the robust body and fleshy ripeness."
+    },
+    "review_b": {
+     "id": 15885,
+     "taster": "Kerin O’Keefe",
+     "country": "Italy",
+     "variety": "Red Blend",
+     "text": "The easygoing palate offers tart cherry, white pepper and an orange peel note alongside lithe tannins and bright acidity."
+    }
+   }
+  ]
+ },
+ {
+  "source": 3,
+  "target": 22,
+  "kind": "taste",
+  "terms": [
+   "pineapple"
+  ],
+  "weight": 7.16,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 4.043,
+  "term_reviews": [
+   {
+    "word": "pineapple",
+    "term": "pineappl",
+    "review_a": {
+     "id": 25697,
+     "taster": null,
+     "country": "US",
+     "variety": "Chardonnay",
+     "text": "It's strong in acidity, with honeyed, creamy flavors of kiwi fruit, limes, pineapples and vanilla."
+    },
+    "review_b": {
+     "id": 3703,
+     "taster": null,
+     "country": "Australia",
+     "variety": "Chardonnay",
+     "text": "Aromas of buttered toast and roasted nuts lead the way, but they're bolstered by ample pineapple and citrus flavors on the palate."
+    }
+   }
+  ]
+ },
+ {
+  "source": 3,
+  "target": 16,
+  "kind": "taste",
+  "terms": [
+   "oak"
+  ],
+  "weight": 2.221,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 8.554,
+  "term_reviews": [
+   {
+    "word": "oak",
+    "term": "oak",
+    "review_a": {
+     "id": 10193,
+     "taster": null,
+     "country": "Australia",
+     "variety": "Chardonnay",
+     "text": "Tropical fruit and toasty oak flavors are easily carried by a lush, full-bodied delivery system that seems to unfold kaleidoscopically on the palate, finishing long and multilayered."
+    },
+    "review_b": {
+     "id": 24174,
+     "taster": null,
+     "country": "US",
+     "variety": "Cabernet Sauvignon",
+     "text": "Thoroughly dry, it tastes of red and black currants, smoky oak and peppery, dusty Asian spices."
+    }
+   }
+  ]
+ },
+ {
+  "source": 3,
+  "target": 17,
+  "kind": "taste",
+  "terms": [
+   "oak"
+  ],
+  "weight": 2.221,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 9.029,
+  "term_reviews": [
+   {
+    "word": "oak",
+    "term": "oak",
+    "review_a": {
+     "id": 12700,
+     "taster": null,
+     "country": "US",
+     "variety": "Chardonnay",
+     "text": "New French oak dominates this Chardonnay, giving buttered toast, vanilla bean and butterscotch flavors the starring role."
+    },
+    "review_b": {
+     "id": 29981,
+     "taster": "Michael Schachner",
+     "country": "Spain",
+     "variety": "Cabernet Sauvignon",
+     "text": "Because it's not like a Napa, Washington or Chilean Cabernet that oozes cassis, plum and sweet French oak."
+    }
+   }
+  ]
+ },
+ {
+  "source": 8,
+  "target": 27,
+  "kind": "taste",
+  "terms": [
+   "pepper"
+  ],
+  "weight": 3.246,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 4.105,
+  "term_reviews": [
+   {
+    "word": "pepper",
+    "term": "pepper",
+    "review_a": {
+     "id": 19673,
+     "taster": null,
+     "country": "US",
+     "variety": "Syrah",
+     "text": "The cherries and cocoa are married to pepper and sweet tobacco in this dry, rich wine."
+    },
+    "review_b": {
+     "id": 8402,
+     "taster": "Kerin O’Keefe",
+     "country": "Italy",
+     "variety": "Nebbiolo",
+     "text": "The solid palate shows red berry, clove and white pepper while somewhat grainy tannins provide an assertive framework and a mouth-drying finish."
+    }
+   }
+  ]
+ },
+ {
+  "source": 10,
+  "target": 11,
+  "kind": "taste",
+  "terms": [
+   "silky",
+   "cola",
+   "raspberry"
+  ],
+  "weight": 8.721,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 0.959,
+  "term_reviews": [
+   {
+    "word": "silky",
+    "term": "silki",
+    "review_a": {
+     "id": 20706,
+     "taster": null,
+     "country": "US",
+     "variety": "Pinot Noir",
+     "text": "Here's a dry, silky, elegant young Pinot Noir for drinking now."
+    },
+    "review_b": {
+     "id": 27718,
+     "taster": null,
+     "country": "US",
+     "variety": "Pinot Noir",
+     "text": "It's silky in the mouth, despite some firm tannins, with subtle, complex raspberry, red currant, tobacco, mushroom, balsam and spice flavors."
+    }
+   },
+   {
+    "word": "cola",
+    "term": "cola",
+    "review_a": {
+     "id": 5637,
+     "taster": null,
+     "country": "New Zealand",
+     "variety": "Pinot Noir",
+     "text": "A credible effort in what was not an easy vintage for Marlborough Pinot Noir, Forrest Estate's 2004 is a light, silky-textured wine with scents of mushroom and earth followed up by flavors of cherry a"
+    },
+    "review_b": {
+     "id": 27995,
+     "taster": null,
+     "country": "US",
+     "variety": "Pinot Noir",
+     "text": "Offers up layers of cherries, cola, pomegranates, mushrooms, Indian spices and minerals, not to mention a deft touch of sweet, smoky oak."
+    }
+   },
+   {
+    "word": "raspberry",
+    "term": "raspberri",
+    "review_a": {
+     "id": 5456,
+     "taster": null,
+     "country": "US",
+     "variety": "Pinot Noir",
+     "text": "With its flamboyant raspberries, cherries, licorice, bacon and smoky sandalwood, it should evolve into quite an interesting wine after 2011, if you can keep your hands off it."
+    },
+    "review_b": {
+     "id": 12476,
+     "taster": null,
+     "country": "US",
+     "variety": "Pinot Noir",
+     "text": "So deliciously forward in raspberries and cherries, you're tempted to drink it now, and that's fine."
+    }
+   }
+  ]
+ },
+ {
+  "source": 13,
+  "target": 26,
+  "kind": "taste",
+  "terms": [
+   "mineral"
+  ],
+  "weight": 3.514,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 6.769,
+  "term_reviews": [
+   {
+    "word": "mineral",
+    "term": "miner",
+    "review_a": {
+     "id": 22816,
+     "taster": "Roger Voss",
+     "country": "France",
+     "variety": "Chardonnay",
+     "text": "From Grand Cru vineyards in the Côte des Blancs, this fresh and fruity wine is now at its peak of crispness and minerality."
+    },
+    "review_b": {
+     "id": 27996,
+     "taster": null,
+     "country": "Italy",
+     "variety": "Kerner",
+     "text": "The palate offers sweet white peach and pink grapefruit accented with nutmeg and mineral."
+    }
+   }
+  ]
+ },
+ {
+  "source": 13,
+  "target": 23,
+  "kind": "taste",
+  "terms": [
+   "mineral"
+  ],
+  "weight": 3.514,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 7.763,
+  "term_reviews": [
+   {
+    "word": "mineral",
+    "term": "miner",
+    "review_a": {
+     "id": 3917,
+     "taster": "Michael Schachner",
+     "country": "Chile",
+     "variety": "Red Blend",
+     "text": "Earth, minty spice, ripe berry, minerality and smoky aromas cover the bases."
+    },
+    "review_b": {
+     "id": 23522,
+     "taster": null,
+     "country": "Germany",
+     "variety": "Riesling",
+     "text": "Relatively plump and succulent for a “Dry Riesling”, with honeyed, musky notes that accent ripe peach and dusty mineral flavors."
+    }
+   }
+  ]
+ },
+ {
+  "source": 16,
+  "target": 32,
+  "kind": "taste",
+  "terms": [
+   "currant"
+  ],
+  "weight": 4.83,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 3.058,
+  "term_reviews": [
+   {
+    "word": "currant",
+    "term": "currant",
+    "review_a": {
+     "id": 5453,
+     "taster": null,
+     "country": "US",
+     "variety": "Cabernet Sauvignon",
+     "text": "This Cab is soft and lush with cherry, red currant and anise flavors that linger long into a spicy finish."
+    },
+    "review_b": {
+     "id": 13279,
+     "taster": null,
+     "country": "US",
+     "variety": "Cabernet Sauvignon",
+     "text": "It's quite good, showing a crisp spine of acidity that firms and tones the ripe black currant, cherry liqueur and cedar flavors."
+    }
+   }
+  ]
+ },
+ {
+  "source": 16,
+  "target": 17,
+  "kind": "taste",
+  "terms": [
+   "currant",
+   "oak"
+  ],
+  "weight": 4.707,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 0.478,
+  "term_reviews": [
+   {
+    "word": "currant",
+    "term": "currant",
+    "review_a": {
+     "id": 16780,
+     "taster": null,
+     "country": "US",
+     "variety": "Cabernet Sauvignon",
+     "text": "It's a little on the coarse side, but shows lots of extraction to the blackberries and black currants."
+    },
+    "review_b": {
+     "id": 9398,
+     "taster": null,
+     "country": "US",
+     "variety": "Cabernet Sauvignon",
+     "text": "It shows a dry, distinguished tannin structure and the concentration of flavors typical of this warm, low-yielding region, with black currant intensity."
+    }
+   },
+   {
+    "word": "oak",
+    "term": "oak",
+    "review_a": {
+     "id": 14347,
+     "taster": null,
+     "country": "US",
+     "variety": "Cabernet Sauvignon",
+     "text": "Way too sweet in ripe, jammy cherry-berry fruit and caramelized oak, resulting in a Cabernet that tastes like the wine equivalent of a granola candy bar."
+    },
+    "review_b": {
+     "id": 466,
+     "taster": null,
+     "country": "US",
+     "variety": "Cabernet Sauvignon",
+     "text": "It's rich and jammy with blackberries, blueberries, cherries and mocha, along with a good overlay of oak."
+    }
+   }
+  ]
+ },
+ {
+  "source": 17,
+  "target": 32,
+  "kind": "taste",
+  "terms": [
+   "currant"
+  ],
+  "weight": 4.707,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 3.41,
+  "term_reviews": [
+   {
+    "word": "currant",
+    "term": "currant",
+    "review_a": {
+     "id": 28096,
+     "taster": null,
+     "country": "US",
+     "variety": "Cabernet Sauvignon",
+     "text": "There are subtle notes of tomato leaf, bark and earth, along with black currant and blackberry fruit."
+    },
+    "review_b": {
+     "id": 28882,
+     "taster": null,
+     "country": "US",
+     "variety": "Pinot Noir",
+     "text": "It's a little light and not an ager, but offers complex, satisfying waves of red cherries and currants, cola, bacon, sandalwood and peppery spices."
+    }
+   }
+  ]
+ },
+ {
+  "source": 20,
+  "target": 23,
+  "kind": "taste",
+  "terms": [
+   "lemon"
+  ],
+  "weight": 4.276,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 1.091,
+  "term_reviews": [
+   {
+    "word": "lemon",
+    "term": "lemon",
+    "review_a": {
+     "id": 10229,
+     "taster": null,
+     "country": "Spain",
+     "variety": "Albariño",
+     "text": "The flavors of just-ripe bananas and Meyer lemon are true, while the mouthfeel is both smooth and refreshing."
+    },
+    "review_b": {
+     "id": 27087,
+     "taster": "Anna Lee C. Iijima",
+     "country": "Germany",
+     "variety": "Riesling",
+     "text": "Crisp green apple and lemon flavors are mouthwatering and juicy, leading to a pleasantly bitter lime pith finish."
+    }
+   }
+  ]
+ },
+ {
+  "source": 20,
+  "target": 26,
+  "kind": "taste",
+  "terms": [
+   "lemon"
+  ],
+  "weight": 4.276,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 1.443,
+  "term_reviews": [
+   {
+    "word": "lemon",
+    "term": "lemon",
+    "review_a": {
+     "id": 21519,
+     "taster": "Anne Krebiehl MW",
+     "country": "Austria",
+     "variety": "Grüner Veltliner",
+     "text": "The nose gives nothing away apart from the slightest lemon zest flavors."
+    },
+    "review_b": {
+     "id": 21798,
+     "taster": "Anne Krebiehl MW",
+     "country": "France",
+     "variety": "Pinot Gris",
+     "text": "Lifted notes of chamomile and marzipan, of pear, beeswax and dried lemon zests are already present."
+    }
+   }
+  ]
+ },
+ {
+  "source": 22,
+  "target": 30,
+  "kind": "taste",
+  "terms": [
+   "sweet"
+  ],
+  "weight": 2.041,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 2.643,
+  "term_reviews": [
+   {
+    "word": "sweet",
+    "term": "sweet",
+    "review_a": {
+     "id": 17887,
+     "taster": null,
+     "country": "US",
+     "variety": "Chardonnay",
+     "text": "It's wonderfully creamy and spicy, and while it seemingly tastes as sweet as a pastry, the finish is dry."
+    },
+    "review_b": {
+     "id": 8029,
+     "taster": null,
+     "country": "Chile",
+     "variety": "Muscat",
+     "text": "A musky and tasty sweet wine with a bit of botrytis on the nose and palate."
+    }
+   }
+  ]
+ },
+ {
+  "source": 22,
+  "target": 23,
+  "kind": "taste",
+  "terms": [
+   "sweet"
+  ],
+  "weight": 2.014,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 2.153,
+  "term_reviews": [
+   {
+    "word": "sweet",
+    "term": "sweet",
+    "review_a": {
+     "id": 16360,
+     "taster": null,
+     "country": "US",
+     "variety": "Chardonnay",
+     "text": "Finishes slightly sweet."
+    },
+    "review_b": {
+     "id": 28921,
+     "taster": "Anna Lee C. Iijima",
+     "country": "US",
+     "variety": "Riesling",
+     "text": "Pretty and perfumed with green florals accented with fennel and lemon peel notes, this semisweet Riesling has a bit of sugary sweetness on the midpalate, but finishes clean with a refreshingly citrusy"
+    }
+   }
+  ]
+ },
+ {
+  "source": 23,
+  "target": 25,
+  "kind": "taste",
+  "terms": [
+   "lime"
+  ],
+  "weight": 4.78,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 1.079,
+  "term_reviews": [
+   {
+    "word": "lime",
+    "term": "lime",
+    "review_a": {
+     "id": 19281,
+     "taster": null,
+     "country": "Germany",
+     "variety": "Riesling",
+     "text": "The palate is laden with ripe stonefruits accented with hints of white pepper and lime zest."
+    },
+    "review_b": {
+     "id": 3952,
+     "taster": null,
+     "country": "Argentina",
+     "variety": "Torrontés",
+     "text": "Peachy aromas are friendly, while the palate has a good feel to it along with green flavors of melon, lime and fresh veggies."
+    }
+   }
+  ]
+ },
+ {
+  "source": 23,
+  "target": 26,
+  "kind": "taste",
+  "terms": [
+   "lemon",
+   "mineral"
+  ],
+  "weight": 4.363,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 1.009,
+  "term_reviews": [
+   {
+    "word": "lemon",
+    "term": "lemon",
+    "review_a": {
+     "id": 14076,
+     "taster": null,
+     "country": "US",
+     "variety": "Riesling",
+     "text": "A tad sugary on the attack, it gains balance on the midpalate thanks to delicate green floral tones and ample notes of bitter lemon pith."
+    },
+    "review_b": {
+     "id": 17640,
+     "taster": "Kerin O’Keefe",
+     "country": "Italy",
+     "variety": "Grillo",
+     "text": "The vibrant palate offers lemon zest, sage, dried herb and a hint of saline framed in lively acidity."
+    }
+   },
+   {
+    "word": "mineral",
+    "term": "miner",
+    "review_a": {
+     "id": 25953,
+     "taster": null,
+     "country": "New Zealand",
+     "variety": "Riesling",
+     "text": "Lime and green apple fruit carries the palate, and finishes long, with an almost tactile sense of minerality."
+    },
+    "review_b": {
+     "id": 10568,
+     "taster": "Kerin O’Keefe",
+     "country": "Italy",
+     "variety": "Pinot Bianco",
+     "text": "A mineral closes the finish."
+    }
+   }
+  ]
+ },
+ {
+  "source": 23,
+  "target": 30,
+  "kind": "taste",
+  "terms": [
+   "sweet"
+  ],
+  "weight": 2.014,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 3.661,
+  "term_reviews": [
+   {
+    "word": "sweet",
+    "term": "sweet",
+    "review_a": {
+     "id": 24342,
+     "taster": null,
+     "country": "US",
+     "variety": "Riesling",
+     "text": "Vivacious with sweet tangerine acidity, it's structured and focused, with a finish that lingers."
+    },
+    "review_b": {
+     "id": 1215,
+     "taster": null,
+     "country": "Italy",
+     "variety": "White Blend",
+     "text": "The wine is dense and creamy on the finish and its long persistency is highly driven by its cheerful sweetness."
+    }
+   }
+  ]
+ },
+ {
+  "source": 27,
+  "target": 32,
+  "kind": "taste",
+  "terms": [
+   "firm",
+   "dark"
+  ],
+  "weight": 3.145,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 5.777,
+  "term_reviews": [
+   {
+    "word": "firm",
+    "term": "firm",
+    "review_a": {
+     "id": 28696,
+     "taster": null,
+     "country": "US",
+     "variety": "Nebbiolo",
+     "text": "The palate bears firm, chewy tannins that are buttressed by uplifting acids."
+    },
+    "review_b": {
+     "id": 16511,
+     "taster": "Roger Voss",
+     "country": "France",
+     "variety": "Bordeaux-style Red Blend",
+     "text": "From an estate just to the west of Saint-Estèphe, this wine is structured and firm."
+    }
+   },
+   {
+    "word": "dark",
+    "term": "dark",
+    "review_a": {
+     "id": 2149,
+     "taster": "Kerin O’Keefe",
+     "country": "Italy",
+     "variety": "Sangiovese",
+     "text": "This slowly opens in the glass to reveal aromas of espresso, dark spice, menthol and ripe black-skinned fruit."
+    },
+    "review_b": {
+     "id": 6957,
+     "taster": "Roger Voss",
+     "country": "France",
+     "variety": "Pinot Noir",
+     "text": "From one of the larger of the great grands crus of Vosne-Romanée and Flagey-Echézeaux, this is a dark, structured wine."
+    }
+   }
+  ]
+ },
+ {
+  "source": 27,
+  "target": 35,
+  "kind": "taste",
+  "terms": [
+   "firm"
+  ],
+  "weight": 2.945,
+  "weight_def": "min(lift_A, lift_B) of best term",
+  "dist2d": 6.613,
+  "term_reviews": [
+   {
+    "word": "firm",
+    "term": "firm",
+    "review_a": {
+     "id": 23381,
+     "taster": "Kerin O’Keefe",
+     "country": "Italy",
+     "variety": "Nebbiolo",
+     "text": "Firm, ripe tannins give it structure and a polished feel."
+    },
+    "review_b": {
+     "id": 16573,
+     "taster": null,
+     "country": "US",
+     "variety": "Cabernet Sauvignon",
+     "text": "Consistent with the rather lean house style this opens with herbal aromas set against firm, varietal cassis and blue plum fruit."
+    }
+   }
+  ]
+ },
+ {
+  "source": 16,
+  "target": 17,
+  "kind": "same-entity",
+  "terms": [
+   "cabernet sauvignon"
+  ],
+  "weight": 0.93,
+  "weight_def": "min(support_A, support_B)",
+  "term_reviews": [
+   {
+    "word": "cabernet sauvignon",
+    "term": "E:cabernet sauvignon",
+    "review_a": {
+     "id": 6322,
+     "taster": null,
+     "country": "US",
+     "variety": "Cabernet Sauvignon",
+     "text": "This 100% Cabernet is very dry, with hard tannins housing blackberry, plum, raisin and cedar flavors. It could develop bottle complexity over the years, but at this price, it's an expensive risk."
+    },
+    "review_b": {
+     "id": 9398,
+     "taster": null,
+     "country": "US",
+     "variety": "Cabernet Sauvignon",
+     "text": "). Very good wine from a winery increasingly known for its red varieties, and one of the best Cabernets ever to hail from this appellation. It shows a dry, distinguished tannin structure and the conce"
+    }
+   }
+  ]
+ },
+ {
+  "source": 10,
+  "target": 11,
+  "kind": "same-entity",
+  "terms": [
+   "pinot noir"
+  ],
+  "weight": 0.953,
+  "weight_def": "min(support_A, support_B)",
+  "term_reviews": [
+   {
+    "word": "pinot noir",
+    "term": "E:pinot noir",
+    "review_a": {
+     "id": 5208,
+     "taster": null,
+     "country": "US",
+     "variety": "Zinfandel",
+     "text": "Shows a delicate texture, almost Pinot Noir-like in lightness, yet offers a blast of berry, spice, tobacco, cola and bacon flavors that are lusty and ripe. The grapes come from the Green Valley, and t"
+    },
+    "review_b": {
+     "id": 13692,
+     "taster": null,
+     "country": "US",
+     "variety": "Pinot Noir",
+     "text": "For an $18 Oregon Pinot, you can't do much better than this well-made wine from a top-flight vintage. Brambly black cherry fruit carries a streak of cola, with ripe, moderate tannins balancing out a m"
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,319 @@
+[
+ {
+  "word": "berry",
+  "category": "descriptor",
+  "stations": [
+   21,
+   28,
+   29,
+   12
+  ],
+  "tree_edges": [
+   [
+    12,
+    29
+   ],
+   [
+    21,
+    28
+   ],
+   [
+    28,
+    29
+   ]
+  ],
+  "owner": 28,
+  "weight": 0.3956
+ },
+ {
+  "word": "blackberry",
+  "category": "descriptor",
+  "stations": [
+   18,
+   16,
+   17,
+   8
+  ],
+  "tree_edges": [
+   [
+    8,
+    17
+   ],
+   [
+    16,
+    17
+   ],
+   [
+    16,
+    18
+   ]
+  ],
+  "owner": 18,
+  "weight": 0.4971
+ },
+ {
+  "word": "age",
+  "category": "descriptor",
+  "stations": [
+   35,
+   34,
+   18
+  ],
+  "tree_edges": [
+   [
+    18,
+    34
+   ],
+   [
+    34,
+    35
+   ]
+  ],
+  "owner": 34,
+  "weight": 0.6543
+ },
+ {
+  "word": "apple",
+  "category": "descriptor",
+  "stations": [
+   22,
+   25,
+   20
+  ],
+  "tree_edges": [
+   [
+    20,
+    25
+   ],
+   [
+    22,
+    25
+   ]
+  ],
+  "owner": 25,
+  "weight": 0.3434
+ },
+ {
+  "word": "blend",
+  "category": "designation",
+  "stations": [
+   15,
+   7,
+   5
+  ],
+  "tree_edges": [
+   [
+    5,
+    7
+   ],
+   [
+    7,
+    15
+   ]
+  ],
+  "owner": 15,
+  "weight": 0.601
+ },
+ {
+  "word": "cabernet sauvignon",
+  "category": "variety",
+  "stations": [
+   16,
+   17,
+   15
+  ],
+  "tree_edges": [
+   [
+    15,
+    17
+   ],
+   [
+    16,
+    17
+   ]
+  ],
+  "owner": 16,
+  "weight": 0.9684
+ },
+ {
+  "word": "wood",
+  "category": "descriptor",
+  "stations": [
+   34,
+   35,
+   0
+  ],
+  "tree_edges": [
+   [
+    0,
+    35
+   ],
+   [
+    34,
+    35
+   ]
+  ],
+  "owner": null,
+  "weight": 0.2418
+ },
+ {
+  "word": "citrus",
+  "category": "descriptor",
+  "stations": [
+   25,
+   20
+  ],
+  "tree_edges": [
+   [
+    20,
+    25
+   ]
+  ],
+  "owner": 20,
+  "weight": 0.3265
+ },
+ {
+  "word": "currant",
+  "category": "descriptor",
+  "stations": [
+   17,
+   16
+  ],
+  "tree_edges": [
+   [
+    16,
+    17
+   ]
+  ],
+  "owner": null,
+  "weight": 0.2975
+ },
+ {
+  "word": "lime",
+  "category": "descriptor",
+  "stations": [
+   25,
+   23
+  ],
+  "tree_edges": [
+   [
+    23,
+    25
+   ]
+  ],
+  "owner": null,
+  "weight": 0.2177
+ },
+ {
+  "word": "merlot",
+  "category": "variety",
+  "stations": [
+   15,
+   9
+  ],
+  "tree_edges": [
+   [
+    9,
+    15
+   ]
+  ],
+  "owner": 9,
+  "weight": 0.5303
+ },
+ {
+  "word": "pear",
+  "category": "descriptor",
+  "stations": [
+   26,
+   1
+  ],
+  "tree_edges": [
+   [
+    1,
+    26
+   ]
+  ],
+  "owner": null,
+  "weight": 0.2609
+ },
+ {
+  "word": "pineapple",
+  "category": "descriptor",
+  "stations": [
+   22,
+   3
+  ],
+  "tree_edges": [
+   [
+    3,
+    22
+   ]
+  ],
+  "owner": 22,
+  "weight": 0.2537
+ },
+ {
+  "word": "pinot noir",
+  "category": "variety",
+  "stations": [
+   11,
+   10
+  ],
+  "tree_edges": [
+   [
+    10,
+    11
+   ]
+  ],
+  "owner": 10,
+  "weight": 0.9607
+ },
+ {
+  "word": "silky",
+  "category": "descriptor",
+  "stations": [
+   11,
+   10
+  ],
+  "tree_edges": [
+   [
+    10,
+    11
+   ]
+  ],
+  "owner": 11,
+  "weight": 0.2256
+ },
+ {
+  "word": "sweet",
+  "category": "descriptor",
+  "stations": [
+   24,
+   22
+  ],
+  "tree_edges": [
+   [
+    22,
+    24
+   ]
+  ],
+  "owner": null,
+  "weight": 0.201
+ },
+ {
+  "word": "syrah",
+  "category": "variety",
+  "stations": [
+   8,
+   7
+  ],
+  "tree_edges": [
+   [
+    7,
+    8
+   ]
+  ],
+  "owner": 8,
+  "weight": 0.4964
+ }
+]
